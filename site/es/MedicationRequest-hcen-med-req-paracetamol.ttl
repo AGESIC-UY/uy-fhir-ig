@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,85 +8,82 @@
 
 <http://fhir.hcen.gub.uy/MedicationRequest/hcen-med-req-paracetamol> a fhir:MedicationRequest ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "hcen-med-req-paracetamol"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ]
-  ] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:intent [ fhir:v "order"] ; # 
-  fhir:medication [
-     a fhir:CodeableConcept ;
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-med-req-paracetamol"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Fármaco: 1 comprimido de paracetamol 650 mg. Vía de administración: vía oral. Cantidad: 1 comprimido. Frecuencia: cada 8 horas. Tomar con alimentos. Duración: 5 días. Observaciones: suspender en caso de alguna reacción adversa.</p></div>"
+  ] ;
+  fhir:MedicationRequest.status [ fhir:value "active"] ;
+  fhir:MedicationRequest.intent [ fhir:value "order"] ;
+  fhir:MedicationRequest.medicationCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
        a sct:20921000179102 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "20921000179102" ] ;
-       fhir:display [ fhir:v "Paracetamol 650 mg comprimido" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
-     fhir:reference [ fhir:v "Patient/hcen-paciente-gonzalez" ]
-  ] ; # 
-  fhir:requester [
-     fhir:l <http://fhir.hcen.gub.uy/PractitionerRole/hcen-rol-traumatologia-sousa> ;
-     fhir:reference [ fhir:v "PractitionerRole/hcen-rol-traumatologia-sousa" ]
-  ] ; # 
-  fhir:note ( [
-     fhir:text [ fhir:v "Suspender en caso de alguna reacción adversa" ]
-  ] ) ; # 
-  fhir:dosageInstruction ( [
-     fhir:text [ fhir:v "1 comprimido de paracetamol 650 mg, vía oral, cada 8 horas durante 5 días, tomar con alimentos" ] ;
-     fhir:patientInstruction [ fhir:v "Tomar con alimentos" ] ;
-     fhir:timing [
-       fhir:repeat [
-         fhir:bounds [
-           a fhir:Duration ;
-           fhir:value [ fhir:v "5"^^xsd:decimal ] ;
-           fhir:unit [ fhir:v "días" ] ;
-           fhir:system [
-             fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-             fhir:l <http://unitsofmeasure.org>
-           ] ;
-           fhir:code [ fhir:v "d" ]
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "20921000179102" ] ;
+       fhir:Coding.display [ fhir:value "Paracetamol 650 mg comprimido (producto)" ]
+     ]
+  ] ;
+  fhir:MedicationRequest.subject [
+     fhir:link <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
+     fhir:Reference.reference [ fhir:value "Patient/hcen-paciente-gonzalez" ]
+  ] ;
+  fhir:MedicationRequest.requester [
+     fhir:link <http://fhir.hcen.gub.uy/PractitionerRole/hcen-rol-traumatologia-sousa> ;
+     fhir:Reference.reference [ fhir:value "PractitionerRole/hcen-rol-traumatologia-sousa" ]
+  ] ;
+  fhir:MedicationRequest.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Suspender en caso de alguna reacción adversa" ]
+  ] ;
+  fhir:MedicationRequest.dosageInstruction [
+     fhir:index -1 ;
+     fhir:Dosage.text [ fhir:value "1 comprimido de paracetamol 650 mg, vía oral, cada 8 horas durante 5 días, tomar con alimentos" ] ;
+     fhir:Dosage.patientInstruction [ fhir:value "Tomar con alimentos" ] ;
+     fhir:Dosage.timing [
+       fhir:Timing.repeat [
+         fhir:Timing.repeat.boundsDuration [
+           fhir:Quantity.value [ fhir:value "5"^^xsd:decimal ] ;
+           fhir:Quantity.unit [ fhir:value "días" ] ;
+           fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+           fhir:Quantity.code [ fhir:value "d" ]
          ] ;
-         fhir:frequency [ fhir:v "1"^^xsd:positiveInteger ] ;
-         fhir:period [ fhir:v "8"^^xsd:decimal ] ;
-         fhir:periodUnit [ fhir:v "h" ]
+         fhir:Timing.repeat.frequency [ fhir:value "1"^^xsd:positiveInteger ] ;
+         fhir:Timing.repeat.period [ fhir:value "8"^^xsd:decimal ] ;
+         fhir:Timing.repeat.periodUnit [ fhir:value "h" ]
        ]
      ] ;
-     fhir:route [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration>
-         ] ;
-         fhir:code [ fhir:v "PO" ] ;
-         fhir:display [ fhir:v "Swallow, oral" ]
-       ] )
-     ] ;
-     fhir:doseAndRate ( [
-       fhir:dose [
-         a fhir:Quantity ;
-         fhir:value [ fhir:v "1"^^xsd:decimal ] ;
-         fhir:unit [ fhir:v "comprimido" ] ;
-         fhir:system [
-           fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-           fhir:l <http://unitsofmeasure.org>
-         ] ;
-         fhir:code [ fhir:v "{comprimido}" ]
+     fhir:Dosage.route [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" ] ;
+         fhir:Coding.code [ fhir:value "PO" ] ;
+         fhir:Coding.display [ fhir:value "Swallow, oral" ]
        ]
-     ] )
-  ] ) . # 
+     ] ;
+     fhir:Dosage.doseAndRate [
+       fhir:index -1 ;
+       fhir:Dosage.doseAndRate.doseQuantity [
+         fhir:Quantity.value [ fhir:value "1"^^xsd:decimal ] ;
+         fhir:Quantity.unit [ fhir:value "comprimido" ] ;
+         fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+         fhir:Quantity.code [ fhir:value "{comprimido}" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/MedicationRequest/hcen-med-req-paracetamol.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

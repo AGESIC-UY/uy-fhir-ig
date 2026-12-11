@@ -17,7 +17,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"List_hcen-cnu-conjunto-envio\"> </a><p>Envío a HCEN de la hoja de consulta no urgente de María Laura González Pereira, realizado por Martín Andrés Rodríguez Silva en ASSE el 07/10/2026.</p><p>Entidad de origen del envío: intermediario ilustrativo, OID sintético urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001.</p></div>"
       },
       "extension" : [{
         "url" : "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id",
@@ -29,7 +30,7 @@
           "coding" : [{
             "system" : "http://snomed.info/sct",
             "code" : "6821000179104",
-            "display" : "hoja de consulta no urgente centralizada - policlínica"
+            "display" : "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"
           }]
         }
       },
@@ -95,7 +96,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"DocumentReference_hcen-cnu-referencia\"> </a><p>Hoja de consulta no urgente de María Laura González Pereira (MRN 1873455), servicio de medicina general, 07/10/2026 10:05–10:25. Autor: Martín Andrés Rodríguez Silva, ASSE. Documento urn:oid:2.16.858.2.10001442.67430.20261007103112.1.</p></div>"
       },
       "extension" : [{
         "url" : "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id",
@@ -132,14 +134,13 @@
         "coding" : [{
           "system" : "http://snomed.info/sct",
           "code" : "6821000179104",
-          "display" : "hoja de consulta no urgente centralizada - policlínica"
+          "display" : "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"
         }]
       },
       "category" : [{
         "coding" : [{
           "system" : "http://loinc.org",
-          "code" : "34108-1",
-          "display" : "hoja de consulta no urgente"
+          "code" : "34108-1"
         }]
       }],
       "subject" : {
@@ -158,7 +159,7 @@
         "coding" : [{
           "system" : "http://terminology.hl7.org/CodeSystem/v3-Confidentiality",
           "code" : "N",
-          "display" : "normal"
+          "display" : "Normal"
         }]
       }],
       "content" : [{
@@ -178,7 +179,7 @@
         "format" : {
           "system" : "http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode",
           "code" : "urn:ihe:iti:xds:2017:mimeTypeSufficient",
-          "display" : "mimeType Sufficient"
+          "display" : "MimeType Sufficient"
         }
       }],
       "context" : {
@@ -190,14 +191,14 @@
           "coding" : [{
             "system" : "http://snomed.info/sct",
             "code" : "33022008",
-            "display" : "Hospital-based outpatient department"
+            "display" : "Departamento de atención ambulatoria dependiente de institución hospitalaria"
           }]
         },
         "practiceSetting" : {
           "coding" : [{
             "system" : "http://snomed.info/sct",
             "code" : "700232004",
-            "display" : "servicio de medicina general"
+            "display" : "Servicio de medicina general"
           }]
         },
         "sourcePatientInfo" : {
@@ -236,7 +237,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Hoja de Consulta No Urgente</b> — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.</p><p>Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).</p><p>Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.</p></div>"
           },
           "identifier" : {
             "use" : "usual",
@@ -247,8 +249,7 @@
           "type" : {
             "coding" : [{
               "system" : "http://loinc.org",
-              "code" : "34108-1",
-              "display" : "hoja de consulta no urgente"
+              "code" : "34108-1"
             }]
           },
           "subject" : {
@@ -271,12 +272,12 @@
             "code" : {
               "coding" : [{
                 "system" : "http://loinc.org",
-                "code" : "10154-3",
-                "display" : "Motivo de consulta"
+                "code" : "10154-3"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Palpitaciones de una semana de evolución.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f"
@@ -287,12 +288,12 @@
             "code" : {
               "coding" : [{
                 "system" : "http://loinc.org",
-                "code" : "11450-4",
-                "display" : "Diagnostico"
+                "code" : "11450-4"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae"
@@ -303,12 +304,12 @@
             "code" : {
               "coding" : [{
                 "system" : "http://loinc.org",
-                "code" : "47519-4",
-                "display" : "Procedimientos relevantes realizados"
+                "code" : "47519-4"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052"
@@ -323,11 +324,12 @@
               "coding" : [{
                 "system" : "http://snomed.info/sct",
                 "code" : "258081000179106",
-                "display" : "Tratamiento no farmacológico indicado al final de la asistencia"
+                "display" : "Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Dieta hiposódica.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93"
@@ -338,12 +340,12 @@
             "code" : {
               "coding" : [{
                 "system" : "http://loinc.org",
-                "code" : "29305-0",
-                "display" : "Tratamiento farmacológico indicado al final de la asistencia"
+                "code" : "29305-0"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac"
@@ -354,12 +356,12 @@
             "code" : {
               "coding" : [{
                 "system" : "http://loinc.org",
-                "code" : "18776-5",
-                "display" : "Instrucciones de seguimiento"
+                "code" : "18776-5"
               }]
             },
             "text" : {
-              "status" : "generated"
+              "status" : "generated",
+              "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"
             },
             "entry" : [{
               "reference" : "urn:uuid:79e57a47-caf1-554e-8243-07111da97309"
@@ -377,7 +379,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"
           },
           "extension" : [{
             "extension" : [{
@@ -396,7 +399,7 @@
                 "coding" : [{
                   "system" : "http://loinc.org",
                   "code" : "76689-9",
-                  "display" : "Sex assigned at birth"
+                  "display" : "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"
                 }]
               }
             }],
@@ -478,26 +481,27 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.</p></div>"
           },
           "status" : "finished",
           "class" : {
             "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
             "code" : "AMB",
-            "display" : "ambulatory"
+            "display" : "Ambulatory"
           },
           "type" : [{
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "6821000179104",
-              "display" : "hoja de consulta no urgente centralizada - policlínica"
+              "display" : "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"
             }]
           }],
           "serviceType" : {
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "700232004",
-              "display" : "servicio de medicina general"
+              "display" : "Servicio de medicina general"
             }]
           },
           "subject" : {
@@ -530,7 +534,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"
           },
           "active" : true,
           "period" : {
@@ -548,14 +553,14 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "59058001",
-              "display" : "médico general"
+              "display" : "Médico general"
             }]
           }],
           "specialty" : [{
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "394802001",
-              "display" : "medicina general"
+              "display" : "Medicina general"
             }]
           }]
         }
@@ -570,7 +575,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"
           },
           "identifier" : [{
             "type" : {
@@ -615,7 +621,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"
           },
           "identifier" : [{
             "use" : "official",
@@ -664,20 +671,21 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Motivo de consulta: palpitaciones.</p></div>"
           },
           "category" : [{
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "7611000179107",
-              "display" : "motivo de consulta"
+              "display" : "Descripción del motivo de consulta (entidad observable)"
             }]
           }],
           "code" : {
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "80313002",
-              "display" : "palpitaciones (hallazgo)"
+              "display" : "Palpitaciones"
             }]
           },
           "subject" : {
@@ -695,7 +703,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"
           },
           "clinicalStatus" : {
             "coding" : [{
@@ -715,14 +724,14 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "439401001",
-              "display" : "Diagnostico"
+              "display" : "Diagnóstico"
             }]
           }],
           "code" : {
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "38341003",
-              "display" : "hipertensión arterial (trastorno)"
+              "display" : "Hipertensión arterial"
             }]
           },
           "subject" : {
@@ -740,14 +749,15 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal.</p></div>"
           },
           "status" : "completed",
           "code" : {
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "29303009",
-              "display" : "procedimiento electrocardiográfico (procedimiento)"
+              "display" : "Procedimiento electrocardiográfico"
             }]
           },
           "subject" : {
@@ -757,7 +767,7 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "280413001",
-              "display" : "resultado normal"
+              "display" : "Resultado normal"
             }]
           }
         }
@@ -772,14 +782,15 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"
           },
           "status" : "completed",
           "code" : {
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "46973005",
-              "display" : "medir la presión arterial (procedimiento)"
+              "display" : "Medir la presión arterial"
             }]
           },
           "subject" : {
@@ -789,7 +800,7 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "280415008",
-              "display" : "resultado anormal"
+              "display" : "Resultado anormal"
             }]
           },
           "note" : [{
@@ -807,7 +818,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Indicación: dieta hiposódica.</p></div>"
           },
           "status" : "active",
           "intent" : "plan",
@@ -815,7 +827,7 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "386619000",
-              "display" : "Low sodium diet"
+              "display" : "Dieta hiposódica"
             }]
           },
           "subject" : {
@@ -834,7 +846,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"
           },
           "status" : "active",
           "intent" : "order",
@@ -842,7 +855,7 @@
             "coding" : [{
               "system" : "http://snomed.info/sct",
               "code" : "318853004",
-              "display" : "Enalapril maleate 10 mg oral tablet"
+              "display" : "Maleato de enalapril 10 mg comprimido oral"
             }]
           },
           "subject" : {
@@ -893,7 +906,8 @@
           },
           "language" : "es",
           "text" : {
-            "status" : "generated"
+            "status" : "generated",
+            "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"
           },
           "status" : "active",
           "intent" : "plan",
@@ -920,7 +934,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Patient_hcen-paciente-gonzalez\"> </a><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"
       },
       "extension" : [{
         "extension" : [{
@@ -938,8 +953,7 @@
           "valueCodeableConcept" : {
             "coding" : [{
               "system" : "http://loinc.org",
-              "code" : "76689-9",
-              "display" : "Sex assigned at birth"
+              "code" : "76689-9"
             }]
           }
         }],
@@ -1025,7 +1039,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Practitioner_hcen-profesional-rodriguez\"> </a><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"
       },
       "identifier" : [{
         "type" : {
@@ -1074,7 +1089,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"PractitionerRole_hcen-rol-medicina-general-rodriguez-asse\"> </a><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"
       },
       "active" : true,
       "period" : {
@@ -1092,14 +1108,14 @@
         "coding" : [{
           "system" : "http://snomed.info/sct",
           "code" : "59058001",
-          "display" : "médico general"
+          "display" : "Médico general"
         }]
       }],
       "specialty" : [{
         "coding" : [{
           "system" : "http://snomed.info/sct",
           "code" : "394802001",
-          "display" : "medicina general"
+          "display" : "Medicina general"
         }]
       }]
     },
@@ -1118,7 +1134,8 @@
       },
       "language" : "es",
       "text" : {
-        "status" : "generated"
+        "status" : "generated",
+        "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Organization_hcen-organizacion-asse\"> </a><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"
       },
       "identifier" : [{
         "use" : "official",

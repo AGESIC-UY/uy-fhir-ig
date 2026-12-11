@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,36 +8,42 @@
 
 <http://fhir.hcen.gub.uy/Procedure/hcen-procedimiento-oxigeno> a fhir:Procedure ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "hcen-procedimiento-oxigeno"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ]
-  ] ; # 
-  fhir:status [ fhir:v "completed"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-procedimiento-oxigeno"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Indicación/recomendación: administración de oxígeno.</p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
        a sct:258061000179103 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "258061000179103" ] ;
-       fhir:display [ fhir:v "Indicación/recomendación" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
-     fhir:reference [ fhir:v "Patient/hcen-paciente-gonzalez" ]
-  ] ; # 
-  fhir:note ( [
-     fhir:text [ fhir:v "Administración de oxígeno" ]
-  ] ) . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "258061000179103" ] ;
+       fhir:Coding.display [ fhir:value "Indicación no farmacológica (entidad observable)" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
+     fhir:Reference.reference [ fhir:value "Patient/hcen-paciente-gonzalez" ]
+  ] ;
+  fhir:Procedure.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Administración de oxígeno" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Procedure/hcen-procedimiento-oxigeno.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

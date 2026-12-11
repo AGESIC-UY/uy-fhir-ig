@@ -10,7 +10,7 @@
 <html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>example-hcen-provide-document-bundle-cnu-asse - XML Representation - Guía de Implementación FHIR de Uruguay v0.2.0</title>
+    <title>example-hcen-provide-document-bundle-cnu-asse - XML Representation - Guía de Implementación FHIR de Uruguay v0.2.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -187,6 +187,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -202,12 +203,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"9.97"}
     h3,h4,h5,h6{--heading-prefix:"9.97"}</style>
@@ -241,7 +241,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - Borrador para pruebas de implementación
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
 
 
             </span>
@@ -273,7 +273,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <a href="index.html">Inicio</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Cómo usar esta guía
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -292,7 +292,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Core Uruguay
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -317,7 +317,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Guía HCEN
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -369,7 +369,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Recursos
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -416,7 +416,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 7" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.hcen.gub.uy/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Compilación local de desarrollo (v0.2.1) generada mediante las herramientas de compilación FHIR (HL7® FHIR® Standard). Consultá el <a href='http://fhir.hcen.gub.uy/history.html'>Directorio de versiones publicadas</a></p><!--EndReleaseHeader-->
 
 
 
@@ -477,43 +477,44 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">Bundle</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-provide-document-bundle-cnu-asse&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-provide-document-bundle-cnu-asse&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
              <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-provide-document-bundle&quot;/&gt;
-  &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;transaction&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.timestamp">timestamp</a> <a href="http://hl7.org/fhir/R4/datatypes.html#instant">value</a>=&quot;2026-10-07T10:31:40-03:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/list.html#List">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/list.html#List">List</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#List.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-conjunto-envio&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#List.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-conjunto-envio&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#List.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#List.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#List.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#List.text">text</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;List_hcen-cnu-conjunto-envio&quot;&gt; &lt;/a&gt;&lt;p&gt;Envío a HCEN de la hoja de consulta no urgente de María Laura González Pereira, realizado por Martín Andrés Rodríguez Silva en ASSE el 07/10/2026.&lt;/p&gt;&lt;p&gt;Entidad de origen del envío: intermediario ilustrativo, OID sintético urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001.&lt;/p&gt;&lt;/div&gt;<a name="end-xhtml"></a>
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueOid</a> <a href="http://hl7.org/fhir/R4/datatypes.html#oid">value</a>=&quot;urn:oid:2.16.858.2.10000675.73183.1&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-designationType&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;6821000179104&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                       <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hoja de consulta no urgente centralizada - policlínica&quot;/&gt;
+                       <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Hoja de consulta no urgente centralizada - policlínica (elemento de registro)&quot;/&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-sourceId&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueIdentifier</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
@@ -527,7 +528,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueIdentifier</a>&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#List.extension">extension</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/list.html#List.identifier">identifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
@@ -573,30 +574,31 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference">DocumentReference</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#DocumentReference.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-referencia&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#DocumentReference.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-referencia&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#DocumentReference.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#DocumentReference.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.text">text</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;DocumentReference_hcen-cnu-referencia&quot;&gt; &lt;/a&gt;&lt;p&gt;Hoja de consulta no urgente de María Laura González Pereira (MRN 1873455), servicio de medicina general, 07/10/2026 10:05–10:25. Autor: Martín Andrés Rodríguez Silva, ASSE. Documento urn:oid:2.16.858.2.10001442.67430.20261007103112.1.&lt;/p&gt;&lt;/div&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueOid</a> <a href="http://hl7.org/fhir/R4/datatypes.html#oid">value</a>=&quot;urn:oid:2.16.858.2.10000675.73183.1&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-repository-id&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueIdentifier</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.858.2.10001442.71867.1&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueIdentifier</a>&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-scanned-document&quot;&gt;
           &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueBoolean</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DocumentReference.extension">extension</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.masterIdentifier">masterIdentifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;usual&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
@@ -619,14 +621,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;6821000179104&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                     <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hoja de consulta no urgente centralizada - policlínica&quot;/&gt;
+                     <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Hoja de consulta no urgente centralizada - policlínica (elemento de registro)&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.type">type</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.category">category</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34108-1&quot;/&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hoja de consulta no urgente&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.category">category</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.subject">subject</a>&gt;
@@ -647,18 +648,18 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>
                     <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://terminology.hl7.org/CodeSystem/v3-Confidentiality&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;N&quot;/&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;normal&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Normal&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.securityLabel">securityLabel</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.content">content</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.content.attachment">attachment</a>&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Attachment.extension">extension</a>
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-binary-resource-id&quot;&gt;
               &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
                            <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;https://asse.example.org/fhir/Binary/hcen-cda-consulta-no-urgente&quot;/&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>&gt;
-            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Attachment.extension">extension</a>&gt;
+            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Attachment#Attachment.contentType">contentType</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;application/fhir+json&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Attachment#Attachment.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es-UY&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Attachment#Attachment.url">url</a>
@@ -670,7 +671,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>
                     <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;urn:ihe:iti:xds:2017:mimeTypeSufficient&quot;/&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;mimeType Sufficient&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;MimeType Sufficient&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.content.format">format</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.content">content</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.context">context</a>&gt;
@@ -682,14 +683,15 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;33022008&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Hospital-based outpatient department&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
+                       <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Departamento de atención ambulatoria dependiente de institución hospitalaria&quot;/&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.context.facilityType">facilityType</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.context.practiceSetting">practiceSetting</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;700232004&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;servicio de medicina general&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Servicio de medicina general&quot;/&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.context.practiceSetting">practiceSetting</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/documentreference.html#DocumentReference.context.sourcePatientInfo">sourcePatientInfo</a>&gt;
@@ -707,12 +709,12 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">Bundle</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-medicina-general-bundle&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-medicina-general-bundle&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.identifier">identifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;usual&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
@@ -724,15 +726,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition">Composition</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Composition.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-composicion&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Composition.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-composicion&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Composition.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Composition.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Composition.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Composition.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;&lt;b&gt;Hoja de Consulta No Urgente&lt;/b&gt; — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.&lt;/p&gt;&lt;p&gt;Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).&lt;/p&gt;&lt;p&gt;Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.identifier">identifier</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;usual&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
@@ -744,7 +747,6 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34108-1&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hoja de consulta no urgente&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.type">type</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.subject">subject</a>&gt;
@@ -772,11 +774,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;10154-3&quot;/&gt;
-                    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Motivo de consulta&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Palpitaciones de una semana de evolución.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -789,11 +791,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;11450-4&quot;/&gt;
-                    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Diagnostico&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -806,11 +808,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;47519-4&quot;/&gt;
-                    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Procedimientos relevantes realizados&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -829,11 +831,12 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;258081000179106&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                             <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Tratamiento no farmacológico indicado al final de la asistencia&quot;/&gt;
+                             <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Dieta hiposódica.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -847,12 +850,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;29305-0&quot;/&gt;
-                    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                             <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Tratamiento farmacológico indicado al final de la asistencia&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -865,11 +867,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;18776-5&quot;/&gt;
-                    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Instrucciones de seguimiento&quot;/&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+                  &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>
@@ -883,18 +885,19 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient">Patient</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-paciente-gonzalez&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-paciente-gonzalez&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.extension">extension</a>
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;&lt;b&gt;María Laura González Pereira&lt;/b&gt;&lt;/p&gt;&lt;p&gt;MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.&lt;/p&gt;&lt;p&gt;Sexo asignado al nacer: femenino. Sexo administrativo: femenino.&lt;/p&gt;&lt;p&gt;Fecha de nacimiento: 1987-03-14.&lt;/p&gt;&lt;p&gt;Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.&lt;/p&gt;&lt;p&gt;Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender&quot;&gt;
-                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;value&quot;&gt;
+                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;value&quot;&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>
@@ -903,17 +906,18 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Female&quot;/&gt;
                     &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
-                &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>&gt;
-                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;type&quot;&gt;
+                &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;type&quot;&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;76689-9&quot;/&gt;
-                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Sex assigned at birth&quot;/&gt;
+                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
+                               <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:&quot;/&gt;
                     &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
-                &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.extension">extension</a>&gt;
+                &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;usual&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
@@ -945,14 +949,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;María Laura González Pereira&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;González Pereira&quot;&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                              <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;González&quot;/&gt;
-                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                              <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Pereira&quot;/&gt;
-                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
+                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;María&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Laura&quot;/&gt;
@@ -986,35 +990,36 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">Encounter</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-encuentro&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Encounter.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-encuentro&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Encounter.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;finished&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.class">class</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>
                         <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;AMB&quot;/&gt;
-                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;ambulatory&quot;/&gt;
+                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Ambulatory&quot;/&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.class">class</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.type">type</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;6821000179104&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                           <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hoja de consulta no urgente centralizada - policlínica&quot;/&gt;
+                           <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Hoja de consulta no urgente centralizada - policlínica (elemento de registro)&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.type">type</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.serviceType">serviceType</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;700232004&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;servicio de medicina general&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Servicio de medicina general&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.serviceType">serviceType</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>&gt;
@@ -1045,15 +1050,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">PractitionerRole</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-rol-medicina-general-rodriguez-asse&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-rol-medicina-general-rodriguez-asse&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.active">active</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.period">period</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2018-03-01&quot;/&gt;
@@ -1072,14 +1078,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;59058001&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;médico general&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Médico general&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.specialty">specialty</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;394802001&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;medicina general&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medicina general&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.specialty">specialty</a>&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">PractitionerRole</a>&gt;
@@ -1089,15 +1095,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">Practitioner</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-profesional-rodriguez&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-profesional-rodriguez&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;&lt;b&gt;Martín Andrés Rodríguez Silva&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cédula de identidad: 38700001.&lt;/p&gt;&lt;p&gt;Sexo administrativo: masculino.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.identifier">identifier</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
@@ -1115,14 +1122,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Martín Andrés Rodríguez Silva&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Rodríguez Silva&quot;&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                              <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Rodríguez&quot;/&gt;
-                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                              <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Silva&quot;/&gt;
-                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
+                  &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Martín&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Andrés&quot;/&gt;
@@ -1136,15 +1143,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization">Organization</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-organizacion-asse&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-organizacion-asse&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;&lt;b&gt;Administración de los Servicios de Salud del Estado (ASSE)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Identificador de la institución: urn:oid:2.16.858.0.0.2.1.&lt;/p&gt;&lt;p&gt;Tipo: prestador de servicios de salud.&lt;/p&gt;&lt;p&gt;Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.&lt;/p&gt;&lt;p&gt;Teléfono: +598 2486 5008.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization.identifier">identifier</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
@@ -1190,27 +1198,29 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition">Condition</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-motivo-consulta&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-motivo-consulta&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Motivo de consulta: palpitaciones.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.category">category</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;7611000179107&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;motivo de consulta&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
+                           <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Descripción del motivo de consulta (entidad observable)&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/condition.html#Condition.category">category</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;80313002&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;palpitaciones (hallazgo)&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Palpitaciones&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/condition.html#Condition.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>&gt;
@@ -1224,15 +1234,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition">Condition</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-diagnostico&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-diagnostico&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.clinicalStatus">clinicalStatus</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>
@@ -1253,14 +1264,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;439401001&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Diagnostico&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Diagnóstico&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/condition.html#Condition.category">category</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;38341003&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;hipertensión arterial (trastorno)&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Hipertensión arterial&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/condition.html#Condition.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>&gt;
@@ -1274,22 +1285,22 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">Procedure</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-procedimiento-ecg&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-procedimiento-ecg&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Electrocardiograma: resultado normal.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;completed&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;29303009&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
-                           <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;procedimiento electrocardiográfico (procedimiento)&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Procedimiento electrocardiográfico&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.subject">subject</a>&gt;
@@ -1300,7 +1311,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;280413001&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;resultado normal&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Resultado normal&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.outcome">outcome</a>&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">Procedure</a>&gt;
@@ -1310,21 +1321,22 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">Procedure</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-procedimiento-presion-arterial&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-procedimiento-presion-arterial&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;completed&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;46973005&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;medir la presión arterial (procedimiento)&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medir la presión arterial&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.subject">subject</a>&gt;
@@ -1335,7 +1347,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;280415008&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;resultado anormal&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Resultado anormal&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.outcome">outcome</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.note">note</a>&gt;
@@ -1348,22 +1360,23 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">ServiceRequest</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-indicacion-dieta&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-indicacion-dieta&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Indicación: dieta hiposódica.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.intent">intent</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;plan&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.code">code</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;386619000&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Low sodium diet&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Dieta hiposódica&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.code">code</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.subject">subject</a>&gt;
@@ -1379,22 +1392,24 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest">MedicationRequest</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-prescripcion-enalapril&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-prescripcion-enalapril&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.intent">intent</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;order&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.medication_x_">medicationCodeableConcept</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;318853004&quot;/&gt;
-                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Enalapril maleate 10 mg oral tablet&quot;/&gt;
+                  &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>
+                           <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Maleato de enalapril 10 mg comprimido oral&quot;/&gt;
                 &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.medication_x_">medicationCodeableConcept</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.subject">subject</a>&gt;
@@ -1412,10 +1427,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Dosage#Dosage.timing">timing</a>&gt;
                   &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat">repeat</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.bounds_x_">boundsDuration</a>&gt;
-                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#decimal">value</a>=&quot;30&quot;/&gt;
-                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.unit">unit</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;días&quot;/&gt;
-                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://unitsofmeasure.org&quot;/&gt;
-                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;d&quot;/&gt;
+                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#decimal">value</a>=&quot;30&quot;/&gt;
+                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.unit">unit</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;días&quot;/&gt;
+                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://unitsofmeasure.org&quot;/&gt;
+                      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;d&quot;/&gt;
                     &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.bounds_x_">boundsDuration</a>&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.frequency">frequency</a> <a href="http://hl7.org/fhir/R4/datatypes.html#positiveInt">value</a>=&quot;1&quot;/&gt;
                     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.period">period</a> <a href="http://hl7.org/fhir/R4/datatypes.html#decimal">value</a>=&quot;12&quot;/&gt;
@@ -1444,15 +1459,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:79e57a47-caf1-554e-8243-07111da97309&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">resource</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">ServiceRequest</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-seguimiento&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-cnu-seguimiento&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                          <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+              &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>&gt;
+                &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;
+              &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.intent">intent</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;plan&quot;/&gt;
               &lt;<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.subject">subject</a>&gt;
@@ -1476,18 +1492,19 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient">Patient</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-paciente-gonzalez&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-paciente-gonzalez&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.extension">extension</a>
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;Patient_hcen-paciente-gonzalez&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;María Laura González Pereira&lt;/b&gt;&lt;/p&gt;&lt;p&gt;MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.&lt;/p&gt;&lt;p&gt;Sexo asignado al nacer: femenino. Sexo administrativo: femenino.&lt;/p&gt;&lt;p&gt;Fecha de nacimiento: 1987-03-14.&lt;/p&gt;&lt;p&gt;Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.&lt;/p&gt;&lt;p&gt;Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.&lt;/p&gt;&lt;/div&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender&quot;&gt;
-          &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;value&quot;&gt;
+          &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;value&quot;&gt;
             &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://hl7.org/fhir/administrative-gender&quot;/&gt;
@@ -1495,17 +1512,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Female&quot;/&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
-          &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>&gt;
-          &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;type&quot;&gt;
+          &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;type&quot;&gt;
             &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
               &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://loinc.org&quot;/&gt;
                 &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;76689-9&quot;/&gt;
-                &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Sex assigned at birth&quot;/&gt;
               &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
             &lt;/<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>&gt;
-          &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.extension">extension</a>&gt;
+          &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;usual&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
@@ -1535,14 +1551,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;María Laura González Pereira&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;González Pereira&quot;&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;&gt;
               &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;González&quot;/&gt;
-            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;&gt;
               &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Pereira&quot;/&gt;
-            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
+            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;María&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Laura&quot;/&gt;
@@ -1580,15 +1596,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">Practitioner</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-profesional-rodriguez&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-profesional-rodriguez&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>&gt;
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;Practitioner_hcen-profesional-rodriguez&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Martín Andrés Rodríguez Silva&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cédula de identidad: 38700001.&lt;/p&gt;&lt;p&gt;Sexo administrativo: masculino.&lt;/p&gt;&lt;/div&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.identifier">identifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
@@ -1605,14 +1622,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Martín Andrés Rodríguez Silva&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Rodríguez Silva&quot;&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;&gt;
               &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Rodríguez&quot;/&gt;
-            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>
+            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>
                        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">url</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;&gt;
               &lt;<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Silva&quot;/&gt;
-            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>&gt;
+            &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Martín&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Andrés&quot;/&gt;
@@ -1630,15 +1647,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">PractitionerRole</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-rol-medicina-general-rodriguez-asse&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-rol-medicina-general-rodriguez-asse&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">text</a>&gt;
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;PractitionerRole_hcen-rol-medicina-general-rodriguez-asse&quot;&gt; &lt;/a&gt;&lt;p&gt;Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.&lt;/p&gt;&lt;/div&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.active">active</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.period">period</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2018-03-01&quot;/&gt;
@@ -1655,14 +1673,14 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;59058001&quot;/&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;médico general&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Médico general&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.code">code</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.specialty">specialty</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://snomed.info/sct&quot;/&gt;
             &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;394802001&quot;/&gt;
-            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;medicina general&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medicina general&quot;/&gt;
           &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
         &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.specialty">specialty</a>&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">PractitionerRole</a>&gt;
@@ -1676,15 +1694,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     &lt;<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization">resource</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization">Organization</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-organizacion-asse&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;hcen-organizacion-asse&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>
                    <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">meta</a>&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Organization.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">text</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">text</a>&gt;
+          &lt;div xml:lang=&quot;es-UY&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;es-UY&quot;&gt;&lt;a name=&quot;Organization_hcen-organizacion-asse&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Administración de los Servicios de Salud del Estado (ASSE)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Identificador de la institución: urn:oid:2.16.858.0.0.2.1.&lt;/p&gt;&lt;p&gt;Tipo: prestador de servicios de salud.&lt;/p&gt;&lt;p&gt;Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.&lt;/p&gt;&lt;p&gt;Teléfono: +598 2486 5008.&lt;/p&gt;&lt;/div&gt;
+        &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/organization.html#Organization.identifier">identifier</a>&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;official&quot;/&gt;
           &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>&gt;
@@ -1759,10 +1778,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
           IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
-          Paquete fhir.uy#0.2.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generado 
-  <span title="2026-10-28 18:02:00 -0300">
-    2026-10-28
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

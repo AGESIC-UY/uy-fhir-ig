@@ -1,0 +1,11 @@
+"Id","rim"
+"",""
+"Binary","Entity. Role, or Act
+ED"
+"Binary.id",""
+"Binary.meta",""
+"Binary.implicitRules",""
+"Binary.language",""
+"Binary.contentType","ED.mediaType"
+"Binary.securityContext","n/a"
+"Binary.data","ED.data"

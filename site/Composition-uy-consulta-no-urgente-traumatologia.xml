@@ -19,7 +19,6 @@
     <coding>
       <system value="http://loinc.org"/>
       <code value="34108-1"/>
-      <display value="Hoja de consulta no urgente"/>
     </coding>
   </type>
   <subject>
@@ -43,7 +42,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="10154-3"/>
-        <display value="Motivo de consulta"/>
       </coding>
     </code>
     <text>
@@ -59,7 +57,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="11450-4"/>
-        <display value="Diagnostico"/>
       </coding>
     </code>
     <text>
@@ -75,7 +72,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="47519-4"/>
-        <display value="Procedimientos relevantes realizados"/>
       </coding>
     </code>
     <text>
@@ -91,7 +87,7 @@
       <coding>
         <system value="http://snomed.info/sct"/>
         <code value="258071000179109"/>
-        <display value="Tratamiento no farmacológico realizado durante la asistencia"/>
+        <display value="Sección correspondiente a tratamiento no farmacológico realizado durante la asistencia (elemento de registro)"/>
       </coding>
     </code>
     <text>
@@ -107,7 +103,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="19011-6"/>
-        <display value="Tratamiento farmacológico realizado durante la asistencia"/>
       </coding>
     </code>
     <text>
@@ -123,7 +118,7 @@
       <coding>
         <system value="http://snomed.info/sct"/>
         <code value="258081000179106"/>
-        <display value="Tratamiento no farmacológico indicado al final de la asistencia"/>
+        <display value="Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)"/>
       </coding>
     </code>
     <text>
@@ -139,7 +134,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="29305-0"/>
-        <display value="Tratamiento farmacológico indicado al final de la asistencia"/>
       </coding>
     </code>
     <text>
@@ -155,7 +149,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="18776-5"/>
-        <display value="Instrucciones de seguimiento"/>
       </coding>
     </code>
     <text>

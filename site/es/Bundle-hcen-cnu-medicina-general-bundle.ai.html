@@ -1,0 +1,491 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>example-hcen-cnu-medicina-general-bundle - Guía de Implementación FHIR de Uruguay v0.2.1</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Diseño aprobado: Limpio, menú Guías, cabecera institucional compacta. -->
+<style type="text/css">
+:root {
+  --ig-status-text-color:#003580;
+  --navbar-bg-color:#0057b8;
+  --footer-bg-color:#163959;
+  --footer-container-bg-color:#163959;
+  --stripe-bg-color:#c89d49;
+  --btn-hover-color:#0057b8;
+  --btn-active-color:#002b6e;
+  --btn-text-color:#fff;
+  --btn-gradient-start-color:#0057b8;
+  --btn-gradient-end-color:#003580;
+  --btn-gradient-start-color-alpha:#0057b8;
+  --btn-gradient-end-color-alpha:#003580;
+  --link-color:#175c91;
+  --link-hover-color:#103957;
+  --publish-box-bg-color:#fff4cf;
+  --publish-box-border:1px solid #e2bd61;
+  --toc-box-bg-color:#f5f8fc;
+  --toc-box-border:1px solid #d9e3ee;
+  --footer-text-color:#fff;
+  --footer-hyperlink-text-color:#fff;
+  --footer-highlight-text-color:#f8c94f;
+}
+body { font-family:'Segoe UI',Arial,sans-serif; font-size:15px; line-height:1.65; background:#f4f7fb; color:#24374a; }
+h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1.25; }
+
+/* Cabecera: imágenes junto al HTML, también en output/es/. */
+.uy-core-header {
+  box-sizing:border-box; display:flex; align-items:center; justify-content:space-between;
+  width:100%; gap:16px; padding:10px 22px; line-height:1.35; text-decoration:none;
+  position:relative; isolation:isolate; overflow:hidden; color:#fff;
+  background:linear-gradient(110deg,#002b6e,#0057b8 70%,#0072ce);
+  border-bottom:3px solid #f5a623; font-family:'Segoe UI',Arial,sans-serif;
+}
+.uy-core-header::before { content:''; position:absolute; z-index:-1; inset:0 0 0 50%; pointer-events:none; background:url('header-network.svg') right center / auto 100% no-repeat; }
+.uy-brand { display:flex; align-items:center; gap:14px; min-width:0; color:#fff; text-decoration:none; }
+.uy-brand:hover,.uy-brand:focus { color:#fff; text-decoration:none; }
+.uy-brand:focus-visible { outline:3px solid #f5a623; outline-offset:3px; }
+.uy-logos { display:flex; justify-content:center; align-items:center; flex-shrink:0; width:112px; height:52px; gap:10px; }
+.uy-core-header img { display:block; object-fit:contain; }
+.uy-fhir-logo { width:40px; height:48px; }
+.uy-health-logo { width:52px; height:52px; border-radius:8px; }
+.uy-title { display:block; font-size:22px; font-weight:650; line-height:1.2; letter-spacing:.2px; }
+.uy-subtitle { display:block; font-size:12px; margin-top:3px; color:#e3efff; }
+.uy-identity { display:flex; align-items:center; gap:14px; flex-shrink:0; }
+.uy-site-search { display:flex; align-items:stretch; margin-left:auto; min-width:230px; max-width:380px; flex:1 1 300px; overflow:hidden; border:1px solid #d9e3ee; border-radius:6px; background:#fff; }
+.uy-site-search input { min-width:0; width:100%; height:36px; padding:7px 12px; color:#24374a; background:transparent; border:0; border-radius:0; box-shadow:none; }
+.uy-site-search input::placeholder { color:#607489; }
+.uy-site-search button { display:grid; place-items:center; width:40px; height:36px; padding:0; color:#163959; background:#f5a623; border:0; border-left:1px solid #d89216; border-radius:0; }
+.uy-site-search button:hover { color:#002b6e; background:#f8c94f; }
+.uy-site-search button svg { width:19px; height:19px; fill:currentColor; }
+.uy-site-search:focus-within { outline:3px solid #f5a623; outline-offset:2px; }
+.uy-flag { width:37px; height:32px; }
+.uy-badges { display:flex; flex-direction:column; gap:4px; text-align:center; font-weight:600; border-left:1px solid #ffffff50; padding-left:14px; }
+.uy-badges span { padding:2px 8px; font-size:10px; border:1px solid #ffffff60; border-radius:20px; color:#fff; background:#ffffff18; }
+.uy-badges span:last-child { color:#163959; background:#fff5dc; border-color:#e5c780; }
+
+/* Menú inspirado en guias-implementacion. */
+.navbar .nav > li > a { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; padding:10px 12px; color:#fff; text-shadow:none; box-shadow:none; }
+.navbar-inverse,#segment-navbar > .container { background:#0057b8; }
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus,
+.navbar-inverse .navbar-nav > .open > a { background:#002b6e; color:#fff; }
+.navbar .dropdown-menu { background:#fff; border:1px solid #d2dce8; border-radius:0; padding:5px 0; box-shadow:0 6px 12px rgba(0,0,0,.175); }
+.navbar .dropdown-menu > li > a { padding:6px 20px; color:#333; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; }
+.navbar .dropdown-menu > li > a:hover,
+.navbar .dropdown-menu > li > a:focus,
+.navbar .dropdown-menu > .active > a { background:#357ebd linear-gradient(to bottom,#428bca,#357ebd); color:#fff; }
+.navbar a:focus-visible { outline:2px solid #f5a623; outline-offset:-2px; }
+.navbar-inverse .navbar-toggle { border-color:#fff; }
+.navbar-inverse .navbar-toggle:hover,.navbar-inverse .navbar-toggle:focus { background:#002b6e; }
+.navbar-inverse .navbar-nav > .dropdown > a .caret { border-top-color:#fff; border-bottom-color:#fff; }
+
+/* Contenido: 8px laterales en todos los tamaños; solo se ajusta la fila exterior. */
+#segment-content > .container { background:#fff; box-sizing:border-box; padding:28px 8px 40px; }
+#segment-content > .container > .row { margin-left:0; margin-right:0; }
+#segment-content > .container > .row > .inner-wrapper { margin-top:0; margin-bottom:0; }
+#segment-content > .container > .row > .inner-wrapper > .col-12 { padding-left:0; padding-right:0; }
+.uy-core-banner { max-width:100%; margin:16px auto 32px; }
+.uy-core-banner img { display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 8px 24px #16395920; }
+.uy-scope-figure { max-width:640px; margin:24px auto 28px; }
+.uy-scope-figure img { display:block; width:100%; height:auto; }
+.uy-scope-figure figcaption { margin-top:10px; color:#40566b; font-size:14px; line-height:1.5; text-align:center; }
+#segment-content figcaption { font-size:13px; font-weight:700; line-height:1.5; margin-top:8px; margin-bottom:24px; }
+/* Mapeos (p.ej. CDA R2): las rutas de destino son cadenas largas sin espacios;
+   se ajustan en varias líneas en vez de extender la tabla hacia la derecha. */
+#segment-content table[id$="M"] { max-width:100%; }
+#segment-content table[id$="M"] td { overflow-wrap:anywhere; word-break:break-word; }
+/* HCENConsultaNoUrgente: se oculta la columna de mapeo heredada de
+   Composition (FHIR base) que HCEN no utiliza — FiveWs Pattern Mapping
+   (6ª y última columna de esta tabla; no tiene columna XDS metadata
+   equivalent, esa es propia de perfiles de DocumentReference). No hay
+   forma de quitarla del arreglo StructureDefinition.mapping heredado
+   vía FSH. */
+#segment-content table#uy-consulta-no-urgenteM > tr > :is(th,td):nth-child(6) { display:none; }
+/* Ejemplo de HCENConsultaNoUrgente: la narrativa (Composition.text) simula un
+   documento clínico con secciones — ver Composition-hcen-cnu-ejemplo-consulta.html
+   y la pestaña Ejemplos de StructureDefinition-uy-consulta-no-urgente.html. */
+.uy-clinical-doc { max-width:760px; margin:20px 0 28px; border:1px solid #d9e3ee; border-radius:10px; overflow:hidden; box-shadow:0 4px 14px #16395912; background:#fff; }
+.uy-clinical-doc__header { margin:0; padding:16px 22px; background:linear-gradient(110deg,#002b6e,#0057b8 70%,#0072ce); border-bottom:3px solid #f5a623; }
+.uy-clinical-doc__title { margin:0; color:#fff; font-size:18px; font-weight:650; }
+.uy-clinical-doc__subtitle { margin:4px 0 0; color:#e3efff; font-size:12.5px; }
+.uy-clinical-doc__section { padding:14px 22px; border-top:1px solid #e4ebf2; }
+.uy-clinical-doc__section:first-of-type { border-top:0; }
+.uy-clinical-doc__section--patient,.uy-clinical-doc__section--encounter { background:#f5f8fc; }
+.uy-clinical-doc__section-title { margin:0 0 8px; color:#163959; font-size:13px; font-weight:650; text-transform:uppercase; letter-spacing:.4px; }
+.uy-clinical-doc__section p { margin:0; color:#24374a; line-height:1.55; }
+.uy-clinical-doc__fields { display:grid; grid-template-columns:max-content 1fr; column-gap:16px; row-gap:4px; margin:0; }
+.uy-clinical-doc__fields dt { color:#4d6073; font-weight:600; }
+.uy-clinical-doc__fields dd { margin:0; color:#24374a; }
+.uy-clinical-doc__section--followup { background:#fff8e8; }
+@media(max-width:560px) {
+  .uy-clinical-doc__fields { grid-template-columns:1fr; }
+}
+/* Tablas narrativas: opción «Líneas finas». Las tablas de jerarquía generadas conservan sus controles y estilos. */
+#segment-content table:not([class]):not([data-fhir]):not([fhir]):not([border]) { width:100%; max-width:100%; margin:14px 0 22px; border-collapse:collapse; }
+#segment-content table:not([class]):not([data-fhir]):not([fhir]):not([border]) :is(th,td) { padding:10px 13px; border:0; text-align:left; vertical-align:top; }
+#segment-content table:not([class]):not([data-fhir]):not([fhir]):not([border]) thead th { color:#163959; font-weight:650; border-bottom:1px solid #8ca4bd; }
+#segment-content table:not([class]):not([data-fhir]):not([fhir]):not([border]) tbody tr + tr > :is(th,td) { border-top:1px solid #e4ebf2; }
+/* La misma separación horizontal en tablas técnicas grid, sin alterar los árboles de perfiles del Publisher. */
+#segment-content table.grid:not([data-fhir]):not([fhir]) { border:0; border-collapse:collapse; }
+#segment-content table.grid:not([data-fhir]):not([fhir]) :is(th,td) { padding:8px 10px; border:0; border-bottom:1px solid #e4ebf2; }
+#segment-content table.grid:not([data-fhir]):not([fhir]) tr:first-child > :is(th,td) { border-bottom-color:#8ca4bd; }
+.uy-search-page { max-width:920px; margin-top:8px; padding:26px; background:linear-gradient(145deg,#f8fbff,#fff); border:1px solid #d9e3ee; border-radius:12px; box-shadow:0 5px 16px #16395912; }
+.uy-search-intro { max-width:660px; margin:0; color:#40566b; }
+.uy-search-controls { display:flex; align-items:stretch; margin:22px 0 12px; max-width:720px; overflow:hidden; border:1px solid #8ca4bd; border-radius:6px; background:#fff; }
+.uy-search-controls input { min-width:0; flex:1; padding:11px 14px; border:0; border-radius:0; font-size:16px; box-shadow:none; }
+.uy-search-controls button { display:grid; place-items:center; width:48px; padding:0; color:#163959; background:#f5a623; border:0; border-left:1px solid #d89216; border-radius:0; }
+.uy-search-controls button:hover { color:#002b6e; background:#f8c94f; }
+.uy-search-controls button svg { width:21px; height:21px; fill:currentColor; }
+.uy-search-controls:focus-within { outline:3px solid #f5a623; outline-offset:2px; }
+.uy-search-status { min-height:1.5em; margin:0; color:#4d6073; font-size:14px; }
+.uy-search-results { margin:20px 0 0; padding:0; list-style:none; }
+.uy-search-result { margin:0 0 12px; padding:16px 18px; border:1px solid #d9e3ee; border-radius:8px; background:#fff; box-shadow:0 1px 3px #1639590d; }
+.uy-search-result:hover { border-color:#9bb8d4; box-shadow:0 3px 10px #16395916; }
+.uy-search-result a { font-size:17px; font-weight:700; }
+.uy-search-result p { margin:7px 0 0; color:#3f5265; line-height:1.55; }
+#publish-box,.alert-warning { background-color:#fff4cf; border:1px solid #e2bd61; border-left:4px solid #d9a52b; border-radius:6px; padding:12px 16px; }
+@media(max-width:991px) {
+  #segment-content > .container { padding-top:24px; padding-bottom:32px; }
+}
+@media(max-width:640px) {
+  .uy-core-header { flex-wrap:wrap; padding:10px 14px; gap:10px; }
+  .uy-title { font-size:20px; }
+  .uy-subtitle { font-size:11px; }
+  .uy-logos { width:92px; gap:6px; }
+  .uy-fhir-logo { width:34px; height:42px; }
+  .uy-health-logo { width:46px; height:46px; }
+  .uy-identity { margin-left:auto; }
+  .uy-site-search { order:3; min-width:100%; max-width:none; }
+  .uy-badges { flex-direction:row; padding-left:0; border-left:0; }
+  #segment-content > .container { padding-top:20px; padding-bottom:28px; }
+  .uy-search-page { padding:20px 16px; }
+  .uy-search-controls button { width:46px; }
+}
+</style>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9.84"}
+    h3,h4,h5,h6{--heading-prefix:"9.84"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <div class="uy-core-header">
+  <a class="uy-brand" href="index.html" aria-label="FHIR Uruguay — Inicio">
+    <span class="uy-logos">
+      <img class="uy-fhir-logo" src="fhir-logo.png" alt="FHIR" width="40" height="48"/>
+      <img class="uy-health-logo" src="salud-digital-claro.svg" alt="Salud Digital" width="52" height="52"/>
+    </span>
+    <span>
+      <span class="uy-title">FHIR Uruguay</span>
+      <span class="uy-subtitle">Base nacional Core e interoperabilidad con HCEN</span>
+    </span>
+  </a>
+  <form class="uy-site-search" action="buscar.html" method="get" role="search" aria-label="Buscar en la guía">
+    <input id="uy-site-search-input" name="q" type="search" placeholder="Buscar en la guía" autocomplete="off"/>
+    <button type="submit" aria-label="Buscar">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m21 19-4.35-4.35a8 8 0 1 0-2 2L19 21l2-2ZM5 10a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"/></svg>
+    </button>
+  </form>
+  <span class="uy-identity">
+    <img class="uy-flag" src="uruguay.svg" alt="Uruguay" width="37" height="32"/>
+    <span class="uy-badges"><span>FHIR R4</span><span>Borrador</span></span>
+  </span>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
+            <br/>
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="alcance.html">Propósito y alcance</a>
+      </li>
+      <li>
+        <a href="conceptos-fhir.html">Conceptos básicos de FHIR</a>
+      </li>
+      <li>
+        <a href="como-leer.html">Cómo leer los perfiles</a>
+      </li>
+      <li>
+        <a href="conformidad.html">Convenciones y conformidad</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="introduccion.html">Introducción al Core</a>
+      </li>
+      <li>
+        <a href="identificadores.html">Identificadores y datos comunes</a>
+      </li>
+      <li>
+        <a href="perfiles.html">Perfiles nacionales</a>
+      </li>
+      <li>
+        <a href="extensiones.html">Extensiones</a>
+      </li>
+      <li>
+        <a href="terminologia.html">Terminología</a>
+      </li>
+      <li>
+        <a href="ejemplos.html">Ejemplos</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="hcen.html">Introducción</a>
+      </li>
+      <li>
+        <a href="hcen-actores.html">Actores y responsabilidades</a>
+      </li>
+      <li>
+        <a href="hcen-casos-de-uso.html">Casos de uso</a>
+      </li>
+      <li>
+        <a href="hcen-transacciones.html">Transacciones</a>
+      </li>
+      <li>
+        <a href="hcen-iti-104.html">— Registrar o actualizar pacientes</a>
+      </li>
+      <li>
+        <a href="hcen-iti-65.html">— Publicar documentos</a>
+      </li>
+      <li>
+        <a href="hcen-iti-67.html">— Consultar metadatos</a>
+      </li>
+      <li>
+        <a href="hcen-iti-68.html">— Recuperar documentos</a>
+      </li>
+      <li>
+        <a href="hcen-perfiles.html">Perfiles</a>
+      </li>
+      <li>
+        <a href="hcen-identificadores.html">Identificadores</a>
+      </li>
+      <li>
+        <a href="hcen-documentos-clinicos.html">Documentos clínicos</a>
+      </li>
+      <li>
+        <a href="hcen-extensiones.html">Extensiones</a>
+      </li>
+      <li>
+        <a href="hcen-terminologia.html">Terminología</a>
+      </li>
+      <li>
+        <a href="hcen-conformidad.html">Conformidad y capacidades</a>
+      </li>
+      <li>
+        <a href="hcen-ejemplos.html">Ejemplos de intercambio</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="artifacts.html">Índice de artefactos</a>
+      </li>
+      <li>
+        <a href="hcen-glosario.html">Glosario</a>
+      </li>
+      <li>
+        <a href="descargas.html">Descargas</a>
+      </li>
+      <li>
+        <a href="cambios.html">Historial de cambios</a>
+      </li>
+    </ul>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Resumen de artefactos</b></a></li><li><b>example-hcen-cnu-medicina-general-bundle</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-ai -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Publish Box goes here</p><!--EndReleaseHeader-->
+  
+
+
+  
+  
+  
+<pre>{&quot;resourceType&quot;:&quot;Bundle&quot;,&quot;id&quot;:&quot;hcen-cnu-medicina-general-bundle&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;identifier&quot;:{&quot;use&quot;:&quot;usual&quot;,&quot;system&quot;:&quot;urn:ietf:rfc:3986&quot;,&quot;value&quot;:&quot;urn:oid:2.16.858.2.10001442.67430.20261007103112.1&quot;},&quot;type&quot;:&quot;document&quot;,&quot;timestamp&quot;:&quot;2026-10-07T10:31:12-03:00&quot;,&quot;entry&quot;:[{&quot;fullUrl&quot;:&quot;urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Composition&quot;,&quot;id&quot;:&quot;hcen-cnu-composicion&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Composition_hcen-cnu-composicion\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Hoja de Consulta No Urgente&lt;/b&gt; — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.&lt;/p&gt;&lt;p&gt;Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).&lt;/p&gt;&lt;p&gt;Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;identifier&quot;:{&quot;use&quot;:&quot;usual&quot;,&quot;system&quot;:&quot;urn:ietf:rfc:3986&quot;,&quot;value&quot;:&quot;urn:oid:2.16.858.2.10001442.67430.20261007103112.1&quot;},&quot;status&quot;:&quot;final&quot;,&quot;type&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;34108-1&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;encounter&quot;:{&quot;reference&quot;:&quot;urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856&quot;},&quot;date&quot;:&quot;2026-10-07T10:31:12-03:00&quot;,&quot;author&quot;:[{&quot;reference&quot;:&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;}],&quot;title&quot;:&quot;Consulta no urgente&quot;,&quot;confidentiality&quot;:&quot;N&quot;,&quot;custodian&quot;:{&quot;reference&quot;:&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;},&quot;section&quot;:[{&quot;title&quot;:&quot;Motivos de consulta&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;10154-3&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Palpitaciones de una semana de evolución.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f&quot;}]},{&quot;title&quot;:&quot;Diagnósticos&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;11450-4&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae&quot;}]},{&quot;title&quot;:&quot;Procedimientos relevantes realizados&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;47519-4&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052&quot;},{&quot;reference&quot;:&quot;urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a&quot;}]},{&quot;title&quot;:&quot;Tratamiento no farmacológico indicado al final de la asistencia&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;258081000179106&quot;,&quot;display&quot;:&quot;Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Dieta hiposódica.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93&quot;}]},{&quot;title&quot;:&quot;Tratamiento farmacológico indicado al final de la asistencia&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;29305-0&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac&quot;}]},{&quot;title&quot;:&quot;Instrucciones de seguimiento&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;18776-5&quot;}]},&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot; xml:lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;entry&quot;:[{&quot;reference&quot;:&quot;urn:uuid:79e57a47-caf1-554e-8243-07111da97309&quot;}]}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Patient&quot;,&quot;id&quot;:&quot;hcen-paciente-gonzalez&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Patient_hcen-paciente-gonzalez\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;María Laura González Pereira&lt;/b&gt;&lt;/p&gt;&lt;p&gt;MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.&lt;/p&gt;&lt;p&gt;Sexo asignado al nacer: femenino. Sexo administrativo: femenino.&lt;/p&gt;&lt;p&gt;Fecha de nacimiento: 1987-03-14.&lt;/p&gt;&lt;p&gt;Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.&lt;/p&gt;&lt;p&gt;Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;extension&quot;:[{&quot;extension&quot;:[{&quot;url&quot;:&quot;value&quot;,&quot;valueCodeableConcept&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://hl7.org/fhir/administrative-gender&quot;,&quot;code&quot;:&quot;female&quot;,&quot;display&quot;:&quot;Female&quot;}]}},{&quot;url&quot;:&quot;type&quot;,&quot;valueCodeableConcept&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://loinc.org&quot;,&quot;code&quot;:&quot;76689-9&quot;,&quot;display&quot;:&quot;Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:&quot;}]}}],&quot;url&quot;:&quot;http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender&quot;}],&quot;identifier&quot;:[{&quot;use&quot;:&quot;usual&quot;,&quot;type&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v2-0203&quot;,&quot;code&quot;:&quot;MR&quot;,&quot;display&quot;:&quot;Medical record number&quot;}]},&quot;system&quot;:&quot;urn:oid:2.16.858.2.999999.72768.1&quot;,&quot;value&quot;:&quot;1873455&quot;},{&quot;use&quot;:&quot;official&quot;,&quot;type&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v2-0203&quot;,&quot;code&quot;:&quot;NI&quot;,&quot;display&quot;:&quot;National unique individual identifier&quot;}]},&quot;system&quot;:&quot;urn:oid:2.16.858.2.10000675.68909&quot;,&quot;value&quot;:&quot;45000001&quot;}],&quot;active&quot;:true,&quot;name&quot;:[{&quot;use&quot;:&quot;official&quot;,&quot;text&quot;:&quot;María Laura González Pereira&quot;,&quot;family&quot;:&quot;González Pereira&quot;,&quot;_family&quot;:{&quot;extension&quot;:[{&quot;url&quot;:&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;,&quot;valueString&quot;:&quot;González&quot;},{&quot;url&quot;:&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;,&quot;valueString&quot;:&quot;Pereira&quot;}]},&quot;given&quot;:[&quot;María&quot;,&quot;Laura&quot;]}],&quot;telecom&quot;:[{&quot;system&quot;:&quot;phone&quot;,&quot;value&quot;:&quot;+598 98 456 000&quot;,&quot;use&quot;:&quot;mobile&quot;},{&quot;system&quot;:&quot;email&quot;,&quot;value&quot;:&quot;maria.gonzalez@example.com&quot;,&quot;use&quot;:&quot;home&quot;}],&quot;gender&quot;:&quot;female&quot;,&quot;birthDate&quot;:&quot;1987-03-14&quot;,&quot;address&quot;:[{&quot;use&quot;:&quot;home&quot;,&quot;type&quot;:&quot;physical&quot;,&quot;line&quot;:[&quot;Av. Brasil 2765&quot;],&quot;city&quot;:&quot;MONTEVIDEO&quot;,&quot;district&quot;:&quot;POCITOS&quot;,&quot;state&quot;:&quot;Montevideo&quot;,&quot;postalCode&quot;:&quot;11300&quot;,&quot;country&quot;:&quot;URY&quot;}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Encounter&quot;,&quot;id&quot;:&quot;hcen-cnu-encuentro&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Encounter_hcen-cnu-encuentro\&quot;&gt; &lt;/a&gt;&lt;p&gt;Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;finished&quot;,&quot;class&quot;:{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;,&quot;code&quot;:&quot;AMB&quot;,&quot;display&quot;:&quot;Ambulatory&quot;},&quot;type&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;6821000179104&quot;,&quot;display&quot;:&quot;Hoja de consulta no urgente centralizada - policlínica (elemento de registro)&quot;}]}],&quot;serviceType&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;700232004&quot;,&quot;display&quot;:&quot;Servicio de medicina general&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;participant&quot;:[{&quot;period&quot;:{&quot;start&quot;:&quot;2026-10-07T10:31:12-03:00&quot;},&quot;individual&quot;:{&quot;reference&quot;:&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;}}],&quot;period&quot;:{&quot;start&quot;:&quot;2026-10-07T10:05:00-03:00&quot;,&quot;end&quot;:&quot;2026-10-07T10:25:00-03:00&quot;},&quot;serviceProvider&quot;:{&quot;reference&quot;:&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;}}},{&quot;fullUrl&quot;:&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;PractitionerRole&quot;,&quot;id&quot;:&quot;hcen-rol-medicina-general-rodriguez-asse&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;PractitionerRole_hcen-rol-medicina-general-rodriguez-asse\&quot;&gt; &lt;/a&gt;&lt;p&gt;Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;active&quot;:true,&quot;period&quot;:{&quot;start&quot;:&quot;2018-03-01&quot;},&quot;practitioner&quot;:{&quot;reference&quot;:&quot;urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f&quot;,&quot;display&quot;:&quot;Martín Andrés Rodríguez Silva&quot;},&quot;organization&quot;:{&quot;reference&quot;:&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;,&quot;display&quot;:&quot;ASSE&quot;},&quot;code&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;59058001&quot;,&quot;display&quot;:&quot;Médico general&quot;}]}],&quot;specialty&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;394802001&quot;,&quot;display&quot;:&quot;Medicina general&quot;}]}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Practitioner&quot;,&quot;id&quot;:&quot;hcen-profesional-rodriguez&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Practitioner_hcen-profesional-rodriguez\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Martín Andrés Rodríguez Silva&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cédula de identidad: 38700001.&lt;/p&gt;&lt;p&gt;Sexo administrativo: masculino.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;identifier&quot;:[{&quot;type&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v2-0203&quot;,&quot;code&quot;:&quot;NI&quot;,&quot;display&quot;:&quot;National unique individual identifier&quot;}]},&quot;system&quot;:&quot;urn:oid:2.16.858.2.10000675.68909&quot;,&quot;value&quot;:&quot;38700001&quot;}],&quot;active&quot;:true,&quot;name&quot;:[{&quot;use&quot;:&quot;official&quot;,&quot;text&quot;:&quot;Martín Andrés Rodríguez Silva&quot;,&quot;family&quot;:&quot;Rodríguez Silva&quot;,&quot;_family&quot;:{&quot;extension&quot;:[{&quot;url&quot;:&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido&quot;,&quot;valueString&quot;:&quot;Rodríguez&quot;},{&quot;url&quot;:&quot;http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido&quot;,&quot;valueString&quot;:&quot;Silva&quot;}]},&quot;given&quot;:[&quot;Martín&quot;,&quot;Andrés&quot;],&quot;prefix&quot;:[&quot;Dr.&quot;]}],&quot;gender&quot;:&quot;male&quot;}},{&quot;fullUrl&quot;:&quot;urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Organization&quot;,&quot;id&quot;:&quot;hcen-organizacion-asse&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Organization_hcen-organizacion-asse\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Administración de los Servicios de Salud del Estado (ASSE)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Identificador de la institución: urn:oid:2.16.858.0.0.2.1.&lt;/p&gt;&lt;p&gt;Tipo: prestador de servicios de salud.&lt;/p&gt;&lt;p&gt;Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.&lt;/p&gt;&lt;p&gt;Teléfono: +598 2486 5008.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;identifier&quot;:[{&quot;use&quot;:&quot;official&quot;,&quot;type&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v2-0203&quot;,&quot;code&quot;:&quot;XX&quot;,&quot;display&quot;:&quot;Organization identifier&quot;}]},&quot;system&quot;:&quot;urn:ietf:rfc:3986&quot;,&quot;value&quot;:&quot;urn:oid:2.16.858.0.0.2.1&quot;}],&quot;active&quot;:true,&quot;type&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/organization-type&quot;,&quot;code&quot;:&quot;prov&quot;,&quot;display&quot;:&quot;Healthcare Provider&quot;}]}],&quot;name&quot;:&quot;Administración de los Servicios de Salud del Estado&quot;,&quot;alias&quot;:[&quot;ASSE&quot;],&quot;telecom&quot;:[{&quot;system&quot;:&quot;phone&quot;,&quot;value&quot;:&quot;+598 2486 5008&quot;,&quot;use&quot;:&quot;work&quot;}],&quot;address&quot;:[{&quot;use&quot;:&quot;work&quot;,&quot;type&quot;:&quot;both&quot;,&quot;line&quot;:[&quot;Av. Luis Alberto de Herrera 3326&quot;],&quot;city&quot;:&quot;MONTEVIDEO&quot;,&quot;state&quot;:&quot;Montevideo&quot;,&quot;country&quot;:&quot;URY&quot;}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Condition&quot;,&quot;id&quot;:&quot;hcen-cnu-motivo-consulta&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Condition_hcen-cnu-motivo-consulta\&quot;&gt; &lt;/a&gt;&lt;p&gt;Motivo de consulta: palpitaciones.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;category&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;7611000179107&quot;,&quot;display&quot;:&quot;Descripción del motivo de consulta (entidad observable)&quot;}]}],&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;80313002&quot;,&quot;display&quot;:&quot;Palpitaciones&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;}}},{&quot;fullUrl&quot;:&quot;urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Condition&quot;,&quot;id&quot;:&quot;hcen-cnu-diagnostico&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Condition_hcen-cnu-diagnostico\&quot;&gt; &lt;/a&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;clinicalStatus&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/condition-clinical&quot;,&quot;code&quot;:&quot;active&quot;,&quot;display&quot;:&quot;Active&quot;}]},&quot;verificationStatus&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/condition-ver-status&quot;,&quot;code&quot;:&quot;confirmed&quot;,&quot;display&quot;:&quot;Confirmed&quot;}]},&quot;category&quot;:[{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;439401001&quot;,&quot;display&quot;:&quot;Diagnóstico&quot;}]}],&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;38341003&quot;,&quot;display&quot;:&quot;Hipertensión arterial&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;}}},{&quot;fullUrl&quot;:&quot;urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Procedure&quot;,&quot;id&quot;:&quot;hcen-cnu-procedimiento-ecg&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Procedure_hcen-cnu-procedimiento-ecg\&quot;&gt; &lt;/a&gt;&lt;p&gt;Electrocardiograma: resultado normal.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;completed&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;29303009&quot;,&quot;display&quot;:&quot;Procedimiento electrocardiográfico&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;outcome&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;280413001&quot;,&quot;display&quot;:&quot;Resultado normal&quot;}]}}},{&quot;fullUrl&quot;:&quot;urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;Procedure&quot;,&quot;id&quot;:&quot;hcen-cnu-procedimiento-presion-arterial&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Procedure_hcen-cnu-procedimiento-presion-arterial\&quot;&gt; &lt;/a&gt;&lt;p&gt;Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;completed&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;46973005&quot;,&quot;display&quot;:&quot;Medir la presión arterial&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;outcome&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;280415008&quot;,&quot;display&quot;:&quot;Resultado anormal&quot;}]},&quot;note&quot;:[{&quot;text&quot;:&quot;PA 158/96 mmHg en brazo izquierdo, en reposo.&quot;}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;ServiceRequest&quot;,&quot;id&quot;:&quot;hcen-cnu-indicacion-dieta&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;ServiceRequest_hcen-cnu-indicacion-dieta\&quot;&gt; &lt;/a&gt;&lt;p&gt;Indicación: dieta hiposódica.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;active&quot;,&quot;intent&quot;:&quot;plan&quot;,&quot;code&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;386619000&quot;,&quot;display&quot;:&quot;Dieta hiposódica&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;patientInstruction&quot;:&quot;Reducir el consumo de sal y evitar alimentos procesados&quot;}},{&quot;fullUrl&quot;:&quot;urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;MedicationRequest&quot;,&quot;id&quot;:&quot;hcen-cnu-prescripcion-enalapril&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;MedicationRequest_hcen-cnu-prescripcion-enalapril\&quot;&gt; &lt;/a&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;active&quot;,&quot;intent&quot;:&quot;order&quot;,&quot;medicationCodeableConcept&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://snomed.info/sct&quot;,&quot;code&quot;:&quot;318853004&quot;,&quot;display&quot;:&quot;Maleato de enalapril 10 mg comprimido oral&quot;}]},&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;authoredOn&quot;:&quot;2026-10-07T10:31:12-03:00&quot;,&quot;requester&quot;:{&quot;reference&quot;:&quot;urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f&quot;},&quot;dosageInstruction&quot;:[{&quot;text&quot;:&quot;1 comprimido vía oral cada 12 horas durante 30 días&quot;,&quot;timing&quot;:{&quot;repeat&quot;:{&quot;boundsDuration&quot;:{&quot;value&quot;:30,&quot;unit&quot;:&quot;días&quot;,&quot;system&quot;:&quot;http://unitsofmeasure.org&quot;,&quot;code&quot;:&quot;d&quot;},&quot;frequency&quot;:1,&quot;period&quot;:12,&quot;periodUnit&quot;:&quot;h&quot;}},&quot;route&quot;:{&quot;coding&quot;:[{&quot;system&quot;:&quot;http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration&quot;,&quot;code&quot;:&quot;PO&quot;,&quot;display&quot;:&quot;Swallow, oral&quot;}]},&quot;doseAndRate&quot;:[{&quot;doseQuantity&quot;:{&quot;value&quot;:1,&quot;unit&quot;:&quot;comprimido&quot;}}]}]}},{&quot;fullUrl&quot;:&quot;urn:uuid:79e57a47-caf1-554e-8243-07111da97309&quot;,&quot;resource&quot;:{&quot;resourceType&quot;:&quot;ServiceRequest&quot;,&quot;id&quot;:&quot;hcen-cnu-seguimiento&quot;,&quot;meta&quot;:{&quot;profile&quot;:[&quot;http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request&quot;]},&quot;language&quot;:&quot;es-UY&quot;,&quot;text&quot;:{&quot;status&quot;:&quot;generated&quot;,&quot;div&quot;:&quot;&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;ServiceRequest_hcen-cnu-seguimiento\&quot;&gt; &lt;/a&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;&quot;},&quot;status&quot;:&quot;active&quot;,&quot;intent&quot;:&quot;plan&quot;,&quot;subject&quot;:{&quot;reference&quot;:&quot;urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df&quot;},&quot;occurrenceDateTime&quot;:&quot;2026-11-06&quot;,&quot;patientInstruction&quot;:&quot;Concurrir a control el 06/11/2026 con el registro domiciliario de presión arterial&quot;}}]}</pre>
+  
+
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Índice</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

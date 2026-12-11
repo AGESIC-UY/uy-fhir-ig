@@ -1,6 +1,6 @@
 {
   "package": "fhir.uy",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "fhirVersion": "4.0.1",
   "extensions": [
     {
@@ -480,23 +480,23 @@
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics": [
       "StructureDefinition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
+    "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
       "ImplementationGuide.definition"
-    ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page",
-      "ImplementationGuide.definition.page.page.page.page"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-designationType": [
       "Bundle.entry.resource",

@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender">
     <extension url="value">
@@ -24,7 +24,7 @@
         <coding>
           <system value="http://loinc.org"/>
           <code value="76689-9"/>
-          <display value="Sex assigned at birth"/>
+          <display value="Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"/>
         </coding>
       </valueCodeableConcept>
     </extension>

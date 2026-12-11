@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,68 +8,66 @@
 
 <http://fhir.hcen.gub.uy/Condition/hcen-diagnostico-desgarro-muscular> a fhir:Condition ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "hcen-diagnostico-desgarro-muscular"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Desgarro muscular. Fecha de inicio: 22/08/2016. Estado: problema no resuelto. Grado de certeza: confirmado.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:clinicalStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/condition-clinical"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/condition-clinical>
-       ] ;
-       fhir:code [ fhir:v "active" ] ;
-       fhir:display [ fhir:v "Active" ]
-     ] )
-  ] ; # 
-  fhir:verificationStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/condition-ver-status"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/condition-ver-status>
-       ] ;
-       fhir:code [ fhir:v "confirmed" ] ;
-       fhir:display [ fhir:v "Confirmed" ]
-     ] )
-  ] ; # 
-  fhir:category ( [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-diagnostico-desgarro-muscular"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Desgarro muscular. Fecha de inicio: 22/08/2016. Estado: problema no resuelto. Grado de certeza: confirmado.</p></div>"
+  ] ;
+  fhir:Condition.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ] ;
+       fhir:Coding.display [ fhir:value "Active" ]
+     ]
+  ] ;
+  fhir:Condition.verificationStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-ver-status" ] ;
+       fhir:Coding.code [ fhir:value "confirmed" ] ;
+       fhir:Coding.display [ fhir:value "Confirmed" ]
+     ]
+  ] ;
+  fhir:Condition.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:439401001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "439401001" ] ;
-       fhir:display [ fhir:v "Diagnostico" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "439401001" ] ;
+       fhir:Coding.display [ fhir:value "Diagnóstico" ]
+     ]
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:262966007 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "262966007" ] ;
-       fhir:display [ fhir:v "Desgarro muscular" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
-     fhir:reference [ fhir:v "Patient/hcen-paciente-gonzalez" ]
-  ] ; # 
-  fhir:onset [
-     a fhir:Period ;
-     fhir:start [ fhir:v "2016-08-22"^^xsd:date ]
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "262966007" ] ;
+       fhir:Coding.display [ fhir:value "Desgarro muscular" ]
+     ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:link <http://fhir.hcen.gub.uy/Patient/hcen-paciente-gonzalez> ;
+     fhir:Reference.reference [ fhir:value "Patient/hcen-paciente-gonzalez" ]
+  ] ;
+  fhir:Condition.onsetPeriod [
+     fhir:Period.start [ fhir:value "2016-08-22"^^xsd:date ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Condition/hcen-diagnostico-desgarro-muscular.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

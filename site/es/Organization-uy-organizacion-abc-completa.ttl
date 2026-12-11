@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,125 +7,128 @@
 
 <http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc-completa> a fhir:Organization ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "uy-organizacion-abc-completa"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/uy-organization"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/uy-organization>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "XX" ] ;
-         fhir:display [ fhir:v "Organization identifier" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.0.0.2.1234" ]
-  ] ) ; # 
-  fhir:active [ fhir:v true] ; # 
-  fhir:type ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/organization-type"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/organization-type>
-       ] ;
-       fhir:code [ fhir:v "prov" ] ;
-       fhir:display [ fhir:v "Healthcare Provider" ]
-     ] )
-  ] ) ; # 
-  fhir:name [ fhir:v "Organización ABC"] ; # 
-  fhir:alias ( [ fhir:v "ABC"] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 2486 5008" ] ;
-     fhir:use [ fhir:v "work" ]
-  ] ) ; # 
-  fhir:address ( [
-     fhir:use [ fhir:v "work" ] ;
-     fhir:type [ fhir:v "both" ] ;
-     fhir:line ( [ fhir:v "Av. Luis Alberto de Herrera 1234" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:country [ fhir:v "URY" ]
-  ] ) ; # 
-  fhir:partOf [
-     fhir:identifier [
-       fhir:system [
-         fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-         fhir:l <urn:ietf:rfc:3986>
-       ] ;
-       fhir:value [ fhir:v "urn:oid:2.16.858.0.0.2.1235" ]
-     ] ;
-     fhir:display [ fhir:v "Organización AAA" ]
-  ] ; # 
-  fhir:contact ( [
-     fhir:purpose [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/contactentity-type"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/contactentity-type>
-         ] ;
-         fhir:code [ fhir:v "ADMIN" ] ;
-         fhir:display [ fhir:v "Administrative" ]
-       ] )
-     ] ;
-     fhir:name [
-       fhir:text [ fhir:v "María Fernández González" ] ;
-       fhir:family [
-         fhir:v "Fernández González" ;
-         fhir:extension ( [
-           fhir:url [
-             fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-             fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-           ] ;
-           fhir:value [
-             a fhir:String ;
-             fhir:v "Fernández"
-           ]
-         ] [
-           fhir:url [
-             fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-             fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-           ] ;
-           fhir:value [
-             a fhir:String ;
-             fhir:v "González"
-           ]
-         ] )
-       ] ;
-       fhir:given ( [ fhir:v "María" ] )
-     ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "phone" ] ;
-       fhir:value [ fhir:v "+598 99 654 321" ] ;
-       fhir:use [ fhir:v "work" ]
-     ] ) ;
-     fhir:address [
-       fhir:use [ fhir:v "home" ] ;
-       fhir:type [ fhir:v "physical" ] ;
-       fhir:text [ fhir:v "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
-       fhir:line ( [ fhir:v "Calle Falsa 1234" ] ) ;
-       fhir:city [ fhir:v "MONTEVIDEO" ] ;
-       fhir:district [ fhir:v "CIUDAD VIEJA" ] ;
-       fhir:state [ fhir:v "Montevideo" ] ;
-       fhir:postalCode [ fhir:v "11000" ] ;
-       fhir:country [ fhir:v "URY" ]
+  fhir:Resource.id [ fhir:value "uy-organizacion-abc-completa"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/uy-organization" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/uy-organization>
      ]
-  ] ) . # 
+  ] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Organización ABC</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1234.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 1234, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "XX" ] ;
+         fhir:Coding.display [ fhir:value "Organization identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.0.0.2.1234" ]
+  ] ;
+  fhir:Organization.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Organization.type [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/organization-type" ] ;
+       fhir:Coding.code [ fhir:value "prov" ] ;
+       fhir:Coding.display [ fhir:value "Healthcare Provider" ]
+     ]
+  ] ;
+  fhir:Organization.name [ fhir:value "Organización ABC"] ;
+  fhir:Organization.alias [
+     fhir:value "ABC" ;
+     fhir:index -1
+  ] ;
+  fhir:Organization.telecom [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 2486 5008" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ] ;
+  fhir:Organization.address [
+     fhir:index -1 ;
+     fhir:Address.use [ fhir:value "work" ] ;
+     fhir:Address.type [ fhir:value "both" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Luis Alberto de Herrera 1234" ;
+       fhir:index -1
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.country [ fhir:value "URY" ]
+  ] ;
+  fhir:Organization.partOf [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+       fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.0.0.2.1235" ]
+     ] ;
+     fhir:Reference.display [ fhir:value "Organización AAA" ]
+  ] ;
+  fhir:Organization.contact [
+     fhir:index -1 ;
+     fhir:Organization.contact.purpose [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/contactentity-type" ] ;
+         fhir:Coding.code [ fhir:value "ADMIN" ] ;
+         fhir:Coding.display [ fhir:value "Administrative" ]
+       ]
+     ] ;
+     fhir:Organization.contact.name [
+       fhir:HumanName.text [ fhir:value "María Fernández González" ] ;
+       fhir:HumanName.family [
+         fhir:value "Fernández González" ;
+         fhir:Element.extension [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+           fhir:Extension.valueString [ fhir:value "Fernández" ]
+         ], [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+           fhir:Extension.valueString [ fhir:value "González" ]
+         ]
+       ] ;
+       fhir:HumanName.given [
+         fhir:value "María" ;
+         fhir:index -1
+       ]
+     ] ;
+     fhir:Organization.contact.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "phone" ] ;
+       fhir:ContactPoint.value [ fhir:value "+598 99 654 321" ] ;
+       fhir:ContactPoint.use [ fhir:value "work" ]
+     ] ;
+     fhir:Organization.contact.address [
+       fhir:Address.use [ fhir:value "home" ] ;
+       fhir:Address.type [ fhir:value "physical" ] ;
+       fhir:Address.text [ fhir:value "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
+       fhir:Address.line [
+         fhir:value "Calle Falsa 1234" ;
+         fhir:index -1
+       ] ;
+       fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+       fhir:Address.district [ fhir:value "CIUDAD VIEJA" ] ;
+       fhir:Address.state [ fhir:value "Montevideo" ] ;
+       fhir:Address.postalCode [ fhir:value "11000" ] ;
+       fhir:Address.country [ fhir:value "URY" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc-completa.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

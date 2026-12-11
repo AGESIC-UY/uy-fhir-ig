@@ -10,7 +10,7 @@
 <html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>example-hcen-cnu-medicina-general-bundle - JSON Representation - Guía de Implementación FHIR de Uruguay v0.2.0</title>
+    <title>example-hcen-cnu-medicina-general-bundle - JSON Representation - Guía de Implementación FHIR de Uruguay v0.2.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -187,6 +187,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -202,12 +203,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"9.84"}
     h3,h4,h5,h6{--heading-prefix:"9.84"}</style>
@@ -241,7 +241,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - Borrador para pruebas de implementación
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
 
 
             </span>
@@ -273,7 +273,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <a href="index.html">Inicio</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Cómo usar esta guía
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -292,7 +292,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Core Uruguay
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -317,7 +317,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Guía HCEN
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -369,7 +369,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Recursos
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -416,7 +416,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.hcen.gub.uy/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Compilación local de desarrollo (v0.2.1) generada mediante las herramientas de compilación FHIR (HL7® FHIR® Standard). Consultá el <a href='http://fhir.hcen.gub.uy/history.html'>Directorio de versiones publicadas</a></p><!--EndReleaseHeader-->
 
 
 
@@ -475,15 +475,15 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
 
-  <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
+  <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a>" : "hcen-cnu-medicina-general-bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>" : {
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-medicina-general-bundle",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-      <a href="StructureDefinition-hcen-consulta-no-urgente-bundle.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle"
+      <a href="StructureDefinition-hcen-consulta-no-urgente-bundle.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle"
     ]
   },
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a>" : "es",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.identifier">identifier</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a>" : "usual",
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "urn:ietf:rfc:3986",
@@ -496,15 +496,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb",
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/composition.html">resourceType</a>" : "Composition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Composition.id">id</a>" : "hcen-cnu-composicion",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Composition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-composicion",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-uy-consulta-no-urgente.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente"
+            <a href="StructureDefinition-uy-consulta-no-urgente.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Composition.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Composition.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Composition_hcen-cnu-composicion\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Hoja de Consulta No Urgente&lt;/b&gt; — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.&lt;/p&gt;&lt;p&gt;Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).&lt;/p&gt;&lt;p&gt;Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/composition.html#Composition.identifier">identifier</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a>" : "usual",
@@ -516,8 +517,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "34108-1",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "hoja de consulta no urgente"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "34108-1"
             }
           ]
         },
@@ -545,13 +545,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "10154-3",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Motivo de consulta"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "10154-3"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Palpitaciones de una semana de evolución.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -565,13 +565,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "11450-4",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Diagnostico"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "11450-4"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -585,13 +585,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "47519-4",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Procedimientos relevantes realizados"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "47519-4"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -609,12 +609,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "258081000179106",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento no farmacológico indicado al final de la asistencia"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Dieta hiposódica.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -628,13 +629,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "29305-0",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento farmacológico indicado al final de la asistencia"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "29305-0"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -648,13 +649,13 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "18776-5",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Instrucciones de seguimiento"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "18776-5"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;"
             },
             "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
               {
@@ -669,19 +670,20 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df",
       "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a>" : "hcen-paciente-gonzalez",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-paciente-gonzalez",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-patient.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient"
+            <a href="StructureDefinition-hcen-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Patient_hcen-paciente-gonzalez\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;María Laura González Pereira&lt;/b&gt;&lt;/p&gt;&lt;p&gt;MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.&lt;/p&gt;&lt;p&gt;Sexo asignado al nacer: femenino. Sexo administrativo: femenino.&lt;/p&gt;&lt;p&gt;Fecha de nacimiento: 1987-03-14.&lt;/p&gt;&lt;p&gt;Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.&lt;/p&gt;&lt;p&gt;Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.&lt;/p&gt;&lt;/div&gt;"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>" : [
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
               {
                 "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "value",
                 "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
@@ -701,7 +703,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
                     {
                       "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
                       "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "76689-9",
-                      "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Sex assigned at birth"
+                      "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"
                     }
                   ]
                 }
@@ -747,7 +749,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a>" : "María Laura González Pereira",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>" : "González Pereira",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">_family</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>" : [
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido",
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "González"
@@ -798,21 +800,22 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "hcen-cnu-encuentro",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-encuentro",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-encounter.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter"
+            <a href="StructureDefinition-hcen-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Encounter_hcen-cnu-encuentro\&quot;&gt; &lt;/a&gt;&lt;p&gt;Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.class">class</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "AMB",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "ambulatory"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Ambulatory"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.type">type</a>" : [
           {
@@ -820,7 +823,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "6821000179104",
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "hoja de consulta no urgente centralizada - policlínica"
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"
               }
             ]
           }
@@ -830,7 +833,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "700232004",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "servicio de medicina general"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Servicio de medicina general"
             }
           ]
         },
@@ -860,15 +863,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f",
       "<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/practitionerrole.html">resourceType</a>" : "PractitionerRole",
-        "<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.id">id</a>" : "hcen-rol-medicina-general-rodriguez-asse",
-        "<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-rol-medicina-general-rodriguez-asse",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-practitioner-role.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role"
+            <a href="StructureDefinition-hcen-practitioner-role.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;PractitionerRole_hcen-rol-medicina-general-rodriguez-asse\&quot;&gt; &lt;/a&gt;&lt;p&gt;Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.active">active</a>" : true,
         "<a href="http://hl7.org/fhir/R4/practitionerrole.html#PractitionerRole.period">period</a>" : {
@@ -888,7 +892,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "59058001",
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "médico general"
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Médico general"
               }
             ]
           }
@@ -899,7 +903,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "394802001",
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "medicina general"
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Medicina general"
               }
             ]
           }
@@ -910,15 +914,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f",
       "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/practitioner.html">resourceType</a>" : "Practitioner",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">id</a>" : "hcen-profesional-rodriguez",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-profesional-rodriguez",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-practitioner.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner"
+            <a href="StructureDefinition-hcen-practitioner.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Practitioner_hcen-profesional-rodriguez\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Martín Andrés Rodríguez Silva&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cédula de identidad: 38700001.&lt;/p&gt;&lt;p&gt;Sexo administrativo: masculino.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.identifier">identifier</a>" : [
           {
@@ -942,7 +947,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.text">text</a>" : "Martín Andrés Rodríguez Silva",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>" : "Rodríguez Silva",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">_family</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>" : [
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido",
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "Rodríguez"
@@ -969,15 +974,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb",
       "<a href="http://hl7.org/fhir/R4/organization.html#Organization">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/organization.html">resourceType</a>" : "Organization",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Organization.id">id</a>" : "hcen-organizacion-asse",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-organizacion-asse",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-organization.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization"
+            <a href="StructureDefinition-hcen-organization.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Organization.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Organization_hcen-organizacion-asse\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;Administración de los Servicios de Salud del Estado (ASSE)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Identificador de la institución: urn:oid:2.16.858.0.0.2.1.&lt;/p&gt;&lt;p&gt;Tipo: prestador de servicios de salud.&lt;/p&gt;&lt;p&gt;Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.&lt;/p&gt;&lt;p&gt;Teléfono: +598 2486 5008.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/organization.html#Organization.identifier">identifier</a>" : [
           {
@@ -1036,15 +1042,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "hcen-cnu-motivo-consulta",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-motivo-consulta",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-motivo-consulta.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta"
+            <a href="StructureDefinition-hcen-motivo-consulta.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Condition_hcen-cnu-motivo-consulta\&quot;&gt; &lt;/a&gt;&lt;p&gt;Motivo de consulta: palpitaciones.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.category">category</a>" : [
           {
@@ -1052,7 +1059,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "7611000179107",
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "motivo de consulta"
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Descripción del motivo de consulta (entidad observable)"
               }
             ]
           }
@@ -1062,7 +1069,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "80313002",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "palpitaciones (hallazgo)"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Palpitaciones"
             }
           ]
         },
@@ -1075,15 +1082,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "hcen-cnu-diagnostico",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-diagnostico",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-diagnostico.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico"
+            <a href="StructureDefinition-hcen-diagnostico.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Condition_hcen-cnu-diagnostico\&quot;&gt; &lt;/a&gt;&lt;p&gt;Hipertensión arterial. Estado: activo. Certeza: confirmado.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.clinicalStatus">clinicalStatus</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
@@ -1109,7 +1117,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
               {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "439401001",
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Diagnostico"
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Diagnóstico"
               }
             ]
           }
@@ -1119,7 +1127,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "38341003",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "hipertensión arterial (trastorno)"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Hipertensión arterial"
             }
           ]
         },
@@ -1132,15 +1140,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052",
       "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/procedure.html">resourceType</a>" : "Procedure",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a>" : "hcen-cnu-procedimiento-ecg",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-procedimiento-ecg",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-procedimiento.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"
+            <a href="StructureDefinition-hcen-procedimiento.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Procedure_hcen-cnu-procedimiento-ecg\&quot;&gt; &lt;/a&gt;&lt;p&gt;Electrocardiograma: resultado normal.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>" : {
@@ -1148,7 +1157,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "29303009",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "procedimiento electrocardiográfico (procedimiento)"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Procedimiento electrocardiográfico"
             }
           ]
         },
@@ -1160,7 +1169,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "280413001",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "resultado normal"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Resultado normal"
             }
           ]
         }
@@ -1170,15 +1179,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a",
       "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/procedure.html">resourceType</a>" : "Procedure",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a>" : "hcen-cnu-procedimiento-presion-arterial",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-procedimiento-presion-arterial",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-procedimiento.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"
+            <a href="StructureDefinition-hcen-procedimiento.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;Procedure_hcen-cnu-procedimiento-presion-arterial\&quot;&gt; &lt;/a&gt;&lt;p&gt;Medición de presión arterial: 158/96 mmHg, resultado anormal.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.code">code</a>" : {
@@ -1186,7 +1196,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "46973005",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "medir la presión arterial (procedimiento)"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Medir la presión arterial"
             }
           ]
         },
@@ -1198,7 +1208,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "280415008",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "resultado anormal"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Resultado anormal"
             }
           ]
         },
@@ -1213,15 +1223,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93",
       "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/servicerequest.html">resourceType</a>" : "ServiceRequest",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.id">id</a>" : "hcen-cnu-indicacion-dieta",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-indicacion-dieta",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-service-request.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"
+            <a href="StructureDefinition-hcen-service-request.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;ServiceRequest_hcen-cnu-indicacion-dieta\&quot;&gt; &lt;/a&gt;&lt;p&gt;Indicación: dieta hiposódica.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.status">status</a>" : "active",
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.intent">intent</a>" : "plan",
@@ -1230,7 +1241,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "386619000",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Low sodium diet"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Dieta hiposódica"
             }
           ]
         },
@@ -1244,15 +1255,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac",
       "<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/medicationrequest.html">resourceType</a>" : "MedicationRequest",
-        "<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.id">id</a>" : "hcen-cnu-prescripcion-enalapril",
-        "<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-prescripcion-enalapril",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-medication-request.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request"
+            <a href="StructureDefinition-hcen-medication-request.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;MedicationRequest_hcen-cnu-prescripcion-enalapril\&quot;&gt; &lt;/a&gt;&lt;p&gt;Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.status">status</a>" : "active",
         "<a href="http://hl7.org/fhir/R4/medicationrequest.html#MedicationRequest.intent">intent</a>" : "order",
@@ -1261,7 +1273,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "318853004",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Enalapril maleate 10 mg oral tablet"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Maleato de enalapril 10 mg comprimido oral"
             }
           ]
         },
@@ -1278,10 +1290,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Dosage#Dosage.timing">timing</a>" : {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat">repeat</a>" : {
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.bounds_x_">boundsDuration</a>" : {
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.value">value</a>" : 30,
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.unit">unit</a>" : "días",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.system">system</a>" : "http://unitsofmeasure.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Duration.code">code</a>" : "d"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 30,
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.unit">unit</a>" : "días",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.system">system</a>" : "http://unitsofmeasure.org",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.code">code</a>" : "d"
                 },
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.frequency">frequency</a>" : 1,
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Timing#Timing.repeat.period">period</a>" : 12,
@@ -1313,15 +1325,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:79e57a47-caf1-554e-8243-07111da97309",
       "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/servicerequest.html">resourceType</a>" : "ServiceRequest",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.id">id</a>" : "hcen-cnu-seguimiento",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "hcen-cnu-seguimiento",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-hcen-service-request.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"
+            <a href="StructureDefinition-hcen-service-request.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.language">language</a>" : "es",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>" : {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;a name=\&quot;ServiceRequest_hcen-cnu-seguimiento\&quot;&gt; &lt;/a&gt;&lt;p&gt;Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.status">status</a>" : "active",
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.intent">intent</a>" : "plan",
@@ -1364,10 +1377,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
           IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
-          Paquete fhir.uy#0.2.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generado 
-  <span title="2026-10-28 18:02:00 -0300">
-    2026-10-28
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

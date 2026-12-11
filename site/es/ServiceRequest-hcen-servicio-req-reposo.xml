@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>Indicación/recomendación: hacer reposo durante las próximas 2 semanas.</p></div>
   </text>
   <status value="active"/>
   <intent value="plan"/>
@@ -15,7 +15,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="258061000179103"/>
-      <display value="Indicación/recomendación"/>
+      <display value="Indicación no farmacológica (entidad observable)"/>
     </coding>
   </code>
   <subject>

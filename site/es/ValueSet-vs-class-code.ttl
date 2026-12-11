@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,79 +7,94 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-class-code> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-class-code"] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-class-code</b></p><a name=\"vs-class-code\"> </a><a name=\"hcvs-class-code\"> </a><ul><li>Include these codes as defined in <a href=\"http://loinc.org\"><code>http://loinc.org</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"https://loinc.org/34098-4/\">34098-4</a></td><td>ateneo clínico</td></tr><tr><td><a href=\"https://loinc.org/51851-4/\">51851-4</a></td><td>documentación administrativa</td></tr><tr><td><a href=\"https://loinc.org/82593-5/\">82593-5</a></td><td>historial de inmunizaciones</td></tr><tr><td><a href=\"https://loinc.org/34750-0/\">34750-0</a></td><td>hoja de anestesia</td></tr><tr><td><a href=\"https://loinc.org/34108-1/\">34108-1</a></td><td>hoja de consulta no urgente</td></tr><tr><td><a href=\"https://loinc.org/34111-5/\">34111-5</a></td><td>hoja de consulta urgente</td></tr><tr><td><a href=\"https://loinc.org/34848-2/\">34848-2</a></td><td>hoja de descripción operatoria</td></tr><tr><td><a href=\"https://loinc.org/18761-7/\">18761-7</a></td><td>hoja de traslado especializado</td></tr><tr><td><a href=\"https://loinc.org/11526-1/\">11526-1</a></td><td>informe de anatomía patológica</td></tr><tr><td><a href=\"https://loinc.org/18748-4/\">18748-4</a></td><td>informe de imagenología</td></tr><tr><td><a href=\"https://loinc.org/11502-2/\">11502-2</a></td><td>informe de laboratorio</td></tr><tr><td><a href=\"https://loinc.org/28570-0/\">28570-0</a></td><td>informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)</td></tr><tr><td><a href=\"https://loinc.org/18842-5/\">18842-5</a></td><td>resumen de egreso de paciente internado</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-class-code"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-class-code>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VSclassCode"] ; # 
-  fhir:title [ fhir:v "EJE 1 — Tipo genérico de documento"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Tipo genérico de documento según la hoja ValueSets de la especificación nacional."] ; # 
-  fhir:copyright [ fhir:v "Includes LOINC® content, copyright Regenstrief Institute, Inc. and the LOINC Committee. Available under the license at https://loinc.org/terms-of-use/."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "34098-4" ] ;
-         fhir:display [ fhir:v "ateneo clínico" ]
-       ] [
-         fhir:code [ fhir:v "51851-4" ] ;
-         fhir:display [ fhir:v "documentación administrativa" ]
-       ] [
-         fhir:code [ fhir:v "82593-5" ] ;
-         fhir:display [ fhir:v "historial de inmunizaciones" ]
-       ] [
-         fhir:code [ fhir:v "34750-0" ] ;
-         fhir:display [ fhir:v "hoja de anestesia" ]
-       ] [
-         fhir:code [ fhir:v "34108-1" ] ;
-         fhir:display [ fhir:v "hoja de consulta no urgente" ]
-       ] [
-         fhir:code [ fhir:v "34111-5" ] ;
-         fhir:display [ fhir:v "hoja de consulta urgente" ]
-       ] [
-         fhir:code [ fhir:v "34848-2" ] ;
-         fhir:display [ fhir:v "hoja de descripción operatoria" ]
-       ] [
-         fhir:code [ fhir:v "18761-7" ] ;
-         fhir:display [ fhir:v "hoja de traslado especializado" ]
-       ] [
-         fhir:code [ fhir:v "11526-1" ] ;
-         fhir:display [ fhir:v "informe de anatomía patológica" ]
-       ] [
-         fhir:code [ fhir:v "18748-4" ] ;
-         fhir:display [ fhir:v "informe de imagenología" ]
-       ] [
-         fhir:code [ fhir:v "11502-2" ] ;
-         fhir:display [ fhir:v "informe de laboratorio" ]
-       ] [
-         fhir:code [ fhir:v "28570-0" ] ;
-         fhir:display [ fhir:v "informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)" ]
-       ] [
-         fhir:code [ fhir:v "18842-5" ] ;
-         fhir:display [ fhir:v "resumen de egreso de paciente internado" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-class-code"] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-class-code</b></p><a name=\"vs-class-code\"> </a><a name=\"hcvs-class-code\"> </a><ul><li>Include these codes as defined in <a href=\"http://loinc.org\"><code>http://loinc.org</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> versión Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"https://loinc.org/34098-4/\">34098-4</a></td><td>ateneo clínico</td></tr><tr><td><a href=\"https://loinc.org/51851-4/\">51851-4</a></td><td>documentación administrativa</td></tr><tr><td><a href=\"https://loinc.org/82593-5/\">82593-5</a></td><td>historial de inmunizaciones</td></tr><tr><td><a href=\"https://loinc.org/34750-0/\">34750-0</a></td><td>hoja de anestesia</td></tr><tr><td><a href=\"https://loinc.org/34108-1/\">34108-1</a></td><td>hoja de consulta no urgente</td></tr><tr><td><a href=\"https://loinc.org/34111-5/\">34111-5</a></td><td>hoja de consulta urgente</td></tr><tr><td><a href=\"https://loinc.org/34848-2/\">34848-2</a></td><td>hoja de descripción operatoria</td></tr><tr><td><a href=\"https://loinc.org/18761-7/\">18761-7</a></td><td>hoja de traslado especializado</td></tr><tr><td><a href=\"https://loinc.org/11526-1/\">11526-1</a></td><td>informe de anatomía patológica</td></tr><tr><td><a href=\"https://loinc.org/18748-4/\">18748-4</a></td><td>informe de imagenología</td></tr><tr><td><a href=\"https://loinc.org/11502-2/\">11502-2</a></td><td>informe de laboratorio</td></tr><tr><td><a href=\"https://loinc.org/28570-0/\">28570-0</a></td><td>informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)</td></tr><tr><td><a href=\"https://loinc.org/18842-5/\">18842-5</a></td><td>resumen de egreso de paciente internado</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-class-code"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VSclassCode"] ;
+  fhir:ValueSet.title [ fhir:value "EJE 1 — Tipo genérico de documento"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Tipo genérico de documento según la hoja ValueSets de la especificación nacional."] ;
+  fhir:ValueSet.copyright [ fhir:value "Includes LOINC® content, copyright Regenstrief Institute, Inc. and the LOINC Committee. Available under the license at https://loinc.org/terms-of-use/."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://loinc.org" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34098-4" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "ateneo clínico" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "51851-4" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "documentación administrativa" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "82593-5" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "historial de inmunizaciones" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34750-0" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de anestesia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34108-1" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta no urgente" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34111-5" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta urgente" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34848-2" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de descripción operatoria" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "18761-7" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de traslado especializado" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "11526-1" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de anatomía patológica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "18748-4" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de imagenología" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "11502-2" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de laboratorio" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "28570-0" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "18842-5" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso de paciente internado" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-class-code.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

@@ -10,7 +10,7 @@
 <html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Consulta no urgente - JSON Representation - Guía de Implementación FHIR de Uruguay v0.2.0</title>
+    <title>Consulta no urgente - JSON Representation - Guía de Implementación FHIR de Uruguay v0.2.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -187,6 +187,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -202,12 +203,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"9.82"}
     h3,h4,h5,h6{--heading-prefix:"9.82"}</style>
@@ -241,7 +241,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - Borrador para pruebas de implementación
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
 
 
             </span>
@@ -273,7 +273,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <a href="index.html">Inicio</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Cómo usar esta guía
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -292,7 +292,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Core Uruguay
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -317,7 +317,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Guía HCEN
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -369,7 +369,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Recursos
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -416,7 +416,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.hcen.gub.uy/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Compilación local de desarrollo (v0.2.1) generada mediante las herramientas de compilación FHIR (HL7® FHIR® Standard). Consultá el <a href='http://fhir.hcen.gub.uy/history.html'>Directorio de versiones publicadas</a></p><!--EndReleaseHeader-->
 
 
 
@@ -477,15 +477,16 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
   <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition">resourceType</a>" : "Composition",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Composition.id">id</a>" : "uy-consulta-no-urgente-traumatologia",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Composition.meta">meta</a>" : {
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "uy-consulta-no-urgente-traumatologia",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-      <a href="StructureDefinition-uy-consulta-no-urgente.html" style="color: Maroon">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente"
+      <a href="StructureDefinition-uy-consulta-no-urgente.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente"
     ]
   },
-  "<a href="http://hl7.org/fhir/R4/resource.html#Composition.language">language</a>" : "es",
-  "<a href="http://hl7.org/fhir/R4/domainresource.html#Composition.text">text</a>" : {
-    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "es",
+  "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;div class=\&quot;uy-clinical-doc\&quot;&gt;&lt;div class=\&quot;uy-clinical-doc__header\&quot;&gt;&lt;p class=\&quot;uy-clinical-doc__title\&quot;&gt;Hoja de Consulta No Urgente&lt;/p&gt;&lt;p class=\&quot;uy-clinical-doc__subtitle\&quot;&gt;Documento final — 23/08/2019 11:05 (UTC-03:00) — Administración de los Servicios de Salud del Estado (ASSE)&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section uy-clinical-doc__section--patient\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Datos del paciente&lt;/h4&gt;&lt;dl class=\&quot;uy-clinical-doc__fields\&quot;&gt;&lt;dt&gt;Nombre&lt;/dt&gt;&lt;dd&gt;María Laura González Pereira&lt;/dd&gt;&lt;dt&gt;Cédula de identidad&lt;/dt&gt;&lt;dd&gt;45000001&lt;/dd&gt;&lt;dt&gt;Identificador (MRN ficticio FHIR)&lt;/dt&gt;&lt;dd&gt;1873455&lt;/dd&gt;&lt;dt&gt;Sexo administrativo&lt;/dt&gt;&lt;dd&gt;Femenino&lt;/dd&gt;&lt;dt&gt;Fecha de nacimiento&lt;/dt&gt;&lt;dd&gt;14/03/1987&lt;/dd&gt;&lt;/dl&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section uy-clinical-doc__section--encounter\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Datos de la consulta&lt;/h4&gt;&lt;dl class=\&quot;uy-clinical-doc__fields\&quot;&gt;&lt;dt&gt;Profesional&lt;/dt&gt;&lt;dd&gt;Guillermo Sousa&lt;/dd&gt;&lt;dt&gt;Institución&lt;/dt&gt;&lt;dd&gt;Administración de los Servicios de Salud del Estado (ASSE)&lt;/dd&gt;&lt;dt&gt;Servicio&lt;/dt&gt;&lt;dd&gt;Policlínica de traumatología (consulta ambulatoria)&lt;/dd&gt;&lt;dt&gt;Fecha y hora&lt;/dt&gt;&lt;dd&gt;23/08/2019, 10:05 a 10:15&lt;/dd&gt;&lt;dt&gt;Confidencialidad&lt;/dt&gt;&lt;dd&gt;Normal&lt;/dd&gt;&lt;/dl&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Motivos de consulta&lt;/h4&gt;&lt;p&gt;Mialgia.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Diagnósticos&lt;/h4&gt;&lt;p&gt;Desgarro muscular. Fecha de inicio: 22/08/2016. Estado: problema no resuelto. Grado de certeza: confirmado.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Procedimientos&lt;/h4&gt;&lt;p&gt;Vendaje de extremidad superior. Resultado: normal. Observaciones: paciente sedado durante el procedimiento.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Tratamiento no farmacológico realizado&lt;/h4&gt;&lt;p&gt;Indicación/recomendación: administración de oxígeno.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Tratamiento farmacológico realizado&lt;/h4&gt;&lt;p&gt;Paracetamol 650 mg comprimido. Se administra 1 comprimido.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Tratamiento no farmacológico indicado al alta&lt;/h4&gt;&lt;p&gt;Hacer reposo durante las próximas 2 semanas.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Tratamiento farmacológico indicado al alta&lt;/h4&gt;&lt;p&gt;1 comprimido de paracetamol 650 mg, vía oral, cada 8 horas durante 5 días, tomar con alimentos. Suspender en caso de alguna reacción adversa.&lt;/p&gt;&lt;/div&gt;&lt;div class=\&quot;uy-clinical-doc__section uy-clinical-doc__section--followup\&quot;&gt;&lt;h4 class=\&quot;uy-clinical-doc__section-title\&quot;&gt;Instrucciones de seguimiento&lt;/h4&gt;&lt;p&gt;Próximo control: 02/09/2019 (revisión a los 10 días). Referencia al alta: consulta de atención primaria.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;"
   },
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.identifier">identifier</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.use">use</a>" : "usual",
@@ -497,27 +498,26 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
       {
         "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "34108-1",
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Hoja de consulta no urgente"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "34108-1"
       }
     ]
   },
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.subject">subject</a>" : {
-    <a href="Patient-hcen-paciente-gonzalez.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/hcen-paciente-gonzalez"
+    <a href="Patient-hcen-paciente-gonzalez.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/hcen-paciente-gonzalez"
   },
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.encounter">encounter</a>" : {
-    <a href="Encounter-hcen-encuentro-traumatologia.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/hcen-encuentro-traumatologia"
+    <a href="Encounter-hcen-encuentro-traumatologia.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/hcen-encuentro-traumatologia"
   },
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.date">date</a>" : "2019-08-23T11:05:24-03:00",
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.author">author</a>" : [
     {
-      <a href="PractitionerRole-hcen-rol-traumatologia-sousa.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "PractitionerRole/hcen-rol-traumatologia-sousa"
+      <a href="PractitionerRole-hcen-rol-traumatologia-sousa.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "PractitionerRole/hcen-rol-traumatologia-sousa"
     }
   ],
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.title">title</a>" : "Consulta no urgente",
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.confidentiality">confidentiality</a>" : "N",
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.custodian">custodian</a>" : {
-    <a href="Organization-hcen-organizacion-asse.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Organization/hcen-organizacion-asse"
+    <a href="Organization-hcen-organizacion-asse.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Organization/hcen-organizacion-asse"
   },
   "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section">section</a>" : [
     {
@@ -526,17 +526,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "10154-3",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Motivo de consulta"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "10154-3"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Descripción del motivo de consulta: mialgia.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="Condition-hcen-motivo-consulta-mialgia.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/hcen-motivo-consulta-mialgia"
+          <a href="Condition-hcen-motivo-consulta-mialgia.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/hcen-motivo-consulta-mialgia"
         }
       ]
     },
@@ -546,17 +546,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "11450-4",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Diagnostico"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "11450-4"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Desgarro muscular. Fecha de inicio: 22/08/2016. Estado del problema: problema no resuelto. Grado de certeza: confirmado.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="Condition-hcen-diagnostico-desgarro-muscular.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/hcen-diagnostico-desgarro-muscular"
+          <a href="Condition-hcen-diagnostico-desgarro-muscular.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/hcen-diagnostico-desgarro-muscular"
         }
       ]
     },
@@ -566,17 +566,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "47519-4",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Procedimientos relevantes realizados"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "47519-4"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Vendaje de extremidad superior. Resultado del procedimiento: normal. Observaciones relevantes: paciente sedado durante el procedimiento.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="Procedure-hcen-procedimiento-vendaje.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/hcen-procedimiento-vendaje"
+          <a href="Procedure-hcen-procedimiento-vendaje.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/hcen-procedimiento-vendaje"
         }
       ]
     },
@@ -587,16 +587,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "258071000179109",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento no farmacológico realizado durante la asistencia"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Sección correspondiente a tratamiento no farmacológico realizado durante la asistencia (elemento de registro)"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Indicación/recomendación: administración de oxígeno.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="Procedure-hcen-procedimiento-oxigeno.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/hcen-procedimiento-oxigeno"
+          <a href="Procedure-hcen-procedimiento-oxigeno.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/hcen-procedimiento-oxigeno"
         }
       ]
     },
@@ -606,17 +607,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "19011-6",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento farmacológico realizado durante la asistencia"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "19011-6"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Fármaco: paracetamol 650 mg comprimido. Observaciones relevantes: se administra 1 comprimido.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="MedicationAdministration-hcen-med-admin-paracetamol.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "MedicationAdministration/hcen-med-admin-paracetamol"
+          <a href="MedicationAdministration-hcen-med-admin-paracetamol.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "MedicationAdministration/hcen-med-admin-paracetamol"
         }
       ]
     },
@@ -627,16 +628,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "258081000179106",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento no farmacológico indicado al final de la asistencia"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Indicación/recomendación: hacer reposo durante las próximas 2 semanas.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="ServiceRequest-hcen-servicio-req-reposo.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/hcen-servicio-req-reposo"
+          <a href="ServiceRequest-hcen-servicio-req-reposo.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/hcen-servicio-req-reposo"
         }
       ]
     },
@@ -646,17 +648,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "29305-0",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Tratamiento farmacológico indicado al final de la asistencia"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "29305-0"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Fármaco: 1 comprimido de paracetamol 650 mg comprimido. Vía de administración: vía oral. Cantidad: 1 comprimido. Frecuencia de administración: cada 8 horas. Momento de administración: tomar con alimentos. Duración: 5 días. Observaciones relevantes: suspender en caso de alguna reacción adversa.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="MedicationRequest-hcen-med-req-paracetamol.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "MedicationRequest/hcen-med-req-paracetamol"
+          <a href="MedicationRequest-hcen-med-req-paracetamol.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "MedicationRequest/hcen-med-req-paracetamol"
         }
       ]
     },
@@ -666,17 +668,17 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "18776-5",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Instrucciones de seguimiento"
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "18776-5"
           }
         ]
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.text">text</a>" : {
-        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+        "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;es-UY\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;es-UY\&quot;&gt;&lt;p&gt;Fecha de próxima consulta: 02/09/2019. Próxima consulta: revisión a los 10 días. Referencia al alta: consulta de atención primaria.&lt;/p&gt;&lt;/div&gt;"
       },
       "<a href="http://hl7.org/fhir/R4/composition.html#Composition.section.entry">entry</a>" : [
         {
-          <a href="ServiceRequest-hcen-servicio-req-seguimiento.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/hcen-servicio-req-seguimiento"
+          <a href="ServiceRequest-hcen-servicio-req-seguimiento.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/hcen-servicio-req-seguimiento"
         }
       ]
     }
@@ -712,10 +714,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
           IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
-          Paquete fhir.uy#0.2.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generado 
-  <span title="2026-10-28 18:02:00 -0300">
-    2026-10-28
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

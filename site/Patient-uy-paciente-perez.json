@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Documento nacional de identidad: 12345678.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Documento nacional de identidad: 12345678.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"
   },
   "extension" : [{
     "extension" : [{
@@ -26,7 +26,7 @@
         "coding" : [{
           "system" : "http://loinc.org",
           "code" : "76689-9",
-          "display" : "Sex assigned at birth"
+          "display" : "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"
         }]
       }
     }],

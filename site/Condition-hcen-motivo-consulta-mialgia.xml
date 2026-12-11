@@ -13,7 +13,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="7611000179107"/>
-      <display value="motivo de consulta"/>
+      <display value="Descripción del motivo de consulta (entidad observable)"/>
     </coding>
   </category>
   <code>

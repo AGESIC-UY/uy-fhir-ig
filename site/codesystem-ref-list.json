@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-barrios-localidades-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSBarriosLocalidadesUY",
     "title" : "Sistema de códigos de barrios y localidades postales de Uruguay",
@@ -12,7 +12,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-codigos-postales-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSCodigosPostalesUY",
     "title" : "Sistema de códigos postales de Uruguay",
@@ -23,7 +23,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-departamentos-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSDepartamentosUY",
     "title" : "Sistema de códigos de departamentos de Uruguay",
@@ -34,7 +34,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-localidades-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSLocalidadesUY",
     "title" : "Localidades de Uruguay (OSE)",
@@ -102,21 +102,21 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "ValueSet-vs-sitio-administracion.html" : "Conjunto de Valores Sitio de Administración (borrador)",
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity",
-    "ValueSet-vs-type-code.html" : "EJE 2 — Tipo detallado de documento",
-    "ValueSet-vs-diagnostico-consulta.html" : "Conjunto de Valores Diagnósticos",
-    "ValueSet-vs-motivos-consulta.html" : "Conjunto de Valores Motivos de Consulta",
-    "ValueSet-vs-practice-setting.html" : "EJE 3 — Servicio médico del documento",
-    "ValueSet-vs-resultado-procedimiento.html" : "Conjunto de Valores Resultado de Procedimiento",
-    "ValueSet-vs-condition-category-cnu.html" : "Conjunto de Valores Categoría de Condition (CNU)",
-    "ValueSet-vs-rol-profesional.html" : "Conjunto de Valores Rol del Profesional",
-    "ValueSet-vs-medicamentos.html" : "Conjunto de Valores Medicamentos (borrador)",
     "ValueSet-vs-especialidad-medica.html" : "Conjunto de Valores Especialidad Médica",
-    "ValueSet-vs-tipo-procedimiento.html" : "Conjunto de Valores Tipo de Procedimiento (borrador)",
+    "ValueSet-vs-motivos-consulta.html" : "Conjunto de Valores Motivos de Consulta",
+    "ValueSet-vs-diagnostico-consulta.html" : "Conjunto de Valores Diagnósticos",
+    "ValueSet-vs-solicitud-procedimiento.html" : "Conjunto de Valores Solicitud de Procedimiento (borrador)",
     "http://hl7.org/fhir/R4/valueset-c80-facilitycodes.html" : "Facility Type Code Value Set",
-    "ValueSet-vs-procedimientos.html" : "Conjunto de Valores Procedimientos",
-    "ValueSet-vs-solicitud-procedimiento.html" : "Conjunto de Valores Solicitud de Procedimiento (borrador)"
+    "ValueSet-vs-medicamentos.html" : "Conjunto de Valores Medicamentos (borrador)",
+    "ValueSet-vs-sitio-administracion.html" : "Conjunto de Valores Sitio de Administración (borrador)",
+    "ValueSet-vs-resultado-procedimiento.html" : "Conjunto de Valores Resultado de Procedimiento",
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity",
+    "ValueSet-vs-condition-category-cnu.html" : "Conjunto de Valores Categoría de Condition (CNU)",
+    "ValueSet-vs-tipo-procedimiento.html" : "Conjunto de Valores Tipo de Procedimiento (borrador)",
+    "ValueSet-vs-practice-setting.html" : "EJE 3 — Servicio médico del documento",
+    "ValueSet-vs-rol-profesional.html" : "Conjunto de Valores Rol del Profesional",
+    "ValueSet-vs-type-code.html" : "EJE 2 — Tipo detallado de documento",
+    "ValueSet-vs-procedimientos.html" : "Conjunto de Valores Procedimientos"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/condition-clinical",
@@ -152,7 +152,7 @@
     "oids" : ["2.16.840.1.113883.4.642.4.1048"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity"
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-Confidentiality",
@@ -176,7 +176,7 @@
     "oids" : ["2.16.840.1.113883.5.1008"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity"
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",

@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"
   },
   "identifier" : [{
     "type" : {

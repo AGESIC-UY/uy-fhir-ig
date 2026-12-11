@@ -10,7 +10,7 @@
 <html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Departamentos de Uruguay - XML Representation - Guía de Implementación FHIR de Uruguay v0.2.0</title>
+    <title>Departamentos de Uruguay - XML Representation - Guía de Implementación FHIR de Uruguay v0.2.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -187,6 +187,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -202,12 +203,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"9.70"}
     h3,h4,h5,h6{--heading-prefix:"9.70"}</style>
@@ -241,7 +241,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - Borrador para pruebas de implementación
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
 
 
             </span>
@@ -273,7 +273,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <a href="index.html">Inicio</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Cómo usar esta guía
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -292,7 +292,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Core Uruguay
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -317,7 +317,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Guía HCEN
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -369,7 +369,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Recursos
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -416,7 +416,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 7" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.hcen.gub.uy/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Compilación local de desarrollo (v0.2.1) generada mediante las herramientas de compilación FHIR (HL7® FHIR® Standard). Consultá el <a href='http://fhir.hcen.gub.uy/history.html'>Directorio de versiones publicadas</a></p><!--EndReleaseHeader-->
 
 
 
@@ -476,7 +476,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
           
 
             a partir de 
-2026-10-28
+2026-12-11
 .
           
         
@@ -495,18 +495,18 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet">ValueSet</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#ValueSet.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;vs-departamentos-uy&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#ValueSet.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#ValueSet.text">text</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;vs-departamentos-uy&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;es&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
-    &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-departamentos-uy&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;vs-departamentos-uy&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcvs-departamentos-uy&quot;&gt; &lt;/a&gt;&lt;ul&gt;&lt;li&gt;Include these codes as defined in &lt;a href=&quot;CodeSystem-cs-departamentos-uy.html&quot;&gt;&lt;code&gt;http://fhir.hcen.gub.uy/CodeSystem/cs-departamentos-uy&lt;/code&gt;&lt;/a&gt;&lt;span title=&quot;Version is not explicitly stated, which means it is fixed to the version provided in this specification&quot;&gt; version &amp;#x1F4E6;0.2.0&lt;/span&gt;&lt;table class=&quot;none&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Artigas&quot;&gt;Artigas&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Artigas&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Canelones&quot;&gt;Canelones&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Canelones&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-CerroLargo&quot;&gt;Cerro Largo&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Cerro Largo&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Colonia&quot;&gt;Colonia&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Colonia&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Durazno&quot;&gt;Durazno&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Durazno&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Flores&quot;&gt;Flores&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Flores&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Florida&quot;&gt;Florida&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Florida&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Lavalleja&quot;&gt;Lavalleja&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Lavalleja&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Maldonado&quot;&gt;Maldonado&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Maldonado&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Montevideo&quot;&gt;Montevideo&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Montevideo&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Paysand.250&quot;&gt;Paysandú&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Paysandú&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-R.237oNegro&quot;&gt;Río Negro&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Río Negro&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Rivera&quot;&gt;Rivera&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Rivera&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Rocha&quot;&gt;Rocha&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Rocha&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Salto&quot;&gt;Salto&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Salto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-SanJos.233&quot;&gt;San José&lt;/a&gt;&lt;/td&gt;&lt;td&gt;San José&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Soriano&quot;&gt;Soriano&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Soriano&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Tacuaremb.243&quot;&gt;Tacuarembó&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Tacuarembó&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-TreintayTres&quot;&gt;Treinta y Tres&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Treinta y Tres&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;<a name="end-xhtml"></a>
-  &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#ValueSet.text">text</a>&gt;
+    &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-departamentos-uy&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;vs-departamentos-uy&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcvs-departamentos-uy&quot;&gt; &lt;/a&gt;&lt;ul&gt;&lt;li&gt;Include these codes as defined in &lt;a href=&quot;CodeSystem-cs-departamentos-uy.html&quot;&gt;&lt;code&gt;http://fhir.hcen.gub.uy/CodeSystem/cs-departamentos-uy&lt;/code&gt;&lt;/a&gt;&lt;span title=&quot;Version is not explicitly stated, which means it is fixed to the version provided in this specification&quot;&gt; versión &amp;#x1F4E6;0.2.1&lt;/span&gt;&lt;table class=&quot;none&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Artigas&quot;&gt;Artigas&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Artigas&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Canelones&quot;&gt;Canelones&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Canelones&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-CerroLargo&quot;&gt;Cerro Largo&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Cerro Largo&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Colonia&quot;&gt;Colonia&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Colonia&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Durazno&quot;&gt;Durazno&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Durazno&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Flores&quot;&gt;Flores&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Flores&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Florida&quot;&gt;Florida&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Florida&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Lavalleja&quot;&gt;Lavalleja&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Lavalleja&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Maldonado&quot;&gt;Maldonado&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Maldonado&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Montevideo&quot;&gt;Montevideo&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Montevideo&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Paysand.250&quot;&gt;Paysandú&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Paysandú&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-R.237oNegro&quot;&gt;Río Negro&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Río Negro&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Rivera&quot;&gt;Rivera&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Rivera&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Rocha&quot;&gt;Rocha&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Rocha&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Salto&quot;&gt;Salto&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Salto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-SanJos.233&quot;&gt;San José&lt;/a&gt;&lt;/td&gt;&lt;td&gt;San José&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Soriano&quot;&gt;Soriano&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Soriano&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-Tacuaremb.243&quot;&gt;Tacuarembó&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Tacuarembó&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-departamentos-uy.html#cs-departamentos-uy-TreintayTres&quot;&gt;Treinta y Tres&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Treinta y Tres&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;<a name="end-xhtml"></a>
+  &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.url">url</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://fhir.hcen.gub.uy/ValueSet/vs-departamentos-uy&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.2.0&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.2.1&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;VSDepartamentosUY&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Departamentos de Uruguay&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;draft&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-10-28T18:02:56-03:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-11T16:45:31-03:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;AGESIC&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.contact">contact</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;AGESIC&quot;/&gt;
@@ -629,10 +629,10 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
           IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
-          Paquete fhir.uy#0.2.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generado 
-  <span title="2026-10-28 18:02:00 -0300">
-    2026-10-28
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

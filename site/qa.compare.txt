@@ -1,0 +1,776 @@
+UruguayFHIRImplementationGuide : Validation Results
+=========================================
+
+err = 0, warn = 155, info = 169, broken links = 0
+$--
+Generated $--. FHIR version $-- for fhir.uy#$-- (canonical = http://fhir.hcen.gub.uy)
+ Build Errors : 0 / 35 / 0
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Binary-hcen-binario-cda-consulta-no-urgente : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Bundle-hcen-cnu-medicina-general-bundle : 0 / 3 / 43
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Bundle-hcen-provide-document-bundle-cnu-asse : 0 / 8 / 66
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\CodeSystem-cs-barrios-localidades-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\CodeSystem-cs-codigos-postales-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\CodeSystem-cs-departamentos-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\CodeSystem-cs-localidades-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Composition-uy-consulta-no-urgente-traumatologia : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Condition-hcen-diagnostico-desgarro-muscular : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Condition-hcen-motivo-consulta-mialgia : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Encounter-hcen-encuentro-traumatologia : 0 / 0 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ImplementationGuide-uy-fhir-ig : 0 / 3 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\MedicationAdministration-hcen-med-admin-paracetamol : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\MedicationRequest-hcen-med-req-paracetamol : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Organization-hcen-organizacion-asse : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Organization-uy-organizacion-abc : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Organization-uy-organizacion-abc-completa : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Patient-hcen-paciente-dni-ci : 0 / 3 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Patient-hcen-paciente-gonzalez : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Patient-hcen-paciente-smith : 0 / 2 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Patient-uy-paciente-perez : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Patient-uy-paciente-perez-completo : 0 / 2 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Practitioner-hcen-practitioner-sousa : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Practitioner-hcen-profesional-rodriguez : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Practitioner-uy-profesional-sanchez : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Practitioner-uy-profesional-sanchez-completo : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\PractitionerRole-hcen-rol-medicina-general-rodriguez-asse : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\PractitionerRole-hcen-rol-traumatologia-sousa : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\PractitionerRole-uy-rol-medicina-general-sanchez-abc : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Procedure-hcen-procedimiento-oxigeno : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\Procedure-hcen-procedimiento-vendaje : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ServiceRequest-hcen-servicio-req-reposo : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ServiceRequest-hcen-servicio-req-seguimiento : 0 / 0 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-amount-of-studies : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-binary-resource-id : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-by-order-of : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-funder : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-home-community-id : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-identidad-de-genero : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-practitioner-certification : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-practitioner-eno : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-primer-apellido : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-pronombres : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-repository-id : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-scanned-document : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-segundo-apellido : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-sexo-al-nacer : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-ext-telemedicine-modality : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-cda-binary : 0 / 0 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-ci-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-consulta-no-urgente-bundle : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-diagnostico : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-document-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-document-reference : 0 / 5 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-document-reference-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-dosage : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-encounter : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-medication-administration : 0 / 1 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-medication-request : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-motivo-consulta : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-mrn-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-org-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-organization : 0 / 0 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-patient : 0 / 2 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-practitioner : 0 / 0 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-practitioner-role : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-procedimiento : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-provide-document-bundle : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-service-request : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-submission-set : 0 / 0 / 3
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-submission-set-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-hcen-submission-set-unique-id-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-address : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-consulta-no-urgente : 0 / 1 / 5
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-dni-identifier : 0 / 2 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-email-contact-point : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-human-name : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-mrn-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-org-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-organization : 0 / 0 / 4
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-patient : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-phone-contact-point : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-ppn-identifier : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-practitioner : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\StructureDefinition-uy-practitioner-role : 0 / 0 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-hcen-fhir-serialization : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-barrios-localidades-uy : 0 / 2 / 4
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-class-code : 0 / 2 / 14
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-codigos-postales-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-composition-status-cnu : 0 / 2 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-condition-category-cnu : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-confidentiality-cnu : 0 / 2 / 5
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-departamentos-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-diagnostico-consulta : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-especialidad-medica : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-format-code : 0 / 1 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-localidades-uy : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-medicamentos : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-motivos-consulta : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-practice-setting : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-procedimientos : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-pronombres-uy : 0 / 2 / 4
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-resultado-procedimiento : 0 / 4 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-rol-profesional : 0 / 4 / 2
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-sexo-biologico : 0 / 2 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-sitio-administracion : 0 / 4 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-solicitud-procedimiento : 0 / 4 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-tipo-procedimiento : 0 / 4 / 1
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-type-code : 0 / 4 / 31
+ C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion\fsh-generated\resources\ValueSet-vs-via-administracion : 0 / 2 / 6
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 4 scripts or programs in sub-folders: dev/tools/validation/check-identifiers.py, dev/tools/validation/check-publication.py, dev/tools/validation/prepare-poc.py, input-cache/publisher.jar. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The IG's repository has 2 scripts or programs in its root folder (C:\Users\facundo.barquet\Documents\Proyectos\FHIR-evolucion-plataforma\GIT\guias-implementacion): _build.bat, _build.sh. These are accepted for this IG, as recorded in C:\Users\facundo.barquet\.fhir\fhir-settings.json. Their content hasn't been checked. Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here
+WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be fhir.uy
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Composition/uy-consulta-no-urgente-traumatologia.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Binary/hcen-binario-cda-consulta-no-urgente.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Bundle/hcen-cnu-medicina-general-bundle.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Condition/hcen-diagnostico-desgarro-muscular.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Encounter/hcen-encuentro-traumatologia.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource MedicationAdministration/hcen-med-admin-paracetamol.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource MedicationRequest/hcen-med-req-paracetamol.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Condition/hcen-motivo-consulta-mialgia.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Organization/hcen-organizacion-asse.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Patient/hcen-paciente-gonzalez.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Patient/hcen-paciente-smith.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/hcen-practitioner-sousa.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Procedure/hcen-procedimiento-oxigeno.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Procedure/hcen-procedimiento-vendaje.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/hcen-profesional-rodriguez.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Bundle/hcen-provide-document-bundle-cnu-asse.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource PractitionerRole/hcen-rol-medicina-general-rodriguez-asse.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource PractitionerRole/hcen-rol-traumatologia-sousa.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource ServiceRequest/hcen-servicio-req-reposo.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource ServiceRequest/hcen-servicio-req-seguimiento.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Organization/uy-organizacion-abc.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Organization/uy-organizacion-abc-completa.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Patient/uy-paciente-perez.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Patient/uy-paciente-perez-completo.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/uy-profesional-sanchez.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/uy-profesional-sanchez-completo.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource PractitionerRole/uy-rol-medicina-general-sanchez-abc.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 5: The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated\resources\Binary-hcen-binario-cda-consulta-no-urgente.json ==
+
+
+== fsh-generated\resources\Bundle-hcen-cnu-medicina-general-bundle.json ==
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[1]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[2]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[3]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[4]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[5]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[6]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[7]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[8]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[9]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[10]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[11]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[12]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+WARNING: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[1].resource/*Patient/hcen-paciente-gonzalez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[1].resource/*Patient/hcen-paciente-gonzalez*/.identifier[1].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[2].resource/*Encounter/hcen-cnu-encuentro*/.class.display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[2].resource/*Encounter/hcen-cnu-encuentro*/.class: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+WARNING: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[4].resource/*Practitioner/hcen-profesional-rodriguez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+INFORMATION: Bundle/hcen-cnu-medicina-general-bundle: Bundle.entry[11].resource/*MedicationRequest/hcen-cnu-prescripcion-enalapril*/.dosageInstruction[0].route.coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#PO for language(s) 'es-UY'. The display is 'Swallow, oral' which is a valid display for the default language
+
+
+== fsh-generated\resources\Bundle-hcen-provide-document-bundle-cnu-asse.json ==
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[0].resource/*List/hcen-cnu-conjunto-envio*/.extension[0].value.ofType(oid): El valor URL 'urn:oid:2.16.858.2.10000675.73183.1' no puede resolverse
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[1].resource/*DocumentReference/hcen-cnu-referencia*/.extension[0].value.ofType(oid): El valor URL 'urn:oid:2.16.858.2.10000675.73183.1' no puede resolverse
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[1].resource/*DocumentReference/hcen-cnu-referencia*/.securityLabel[0].coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N for language(s) 'es-UY'. The display is 'Normal' which is a valid display for the default language
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[1].resource/*DocumentReference/hcen-cnu-referencia*/.type: Ninguno de los codings provistos están en el conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), y se recomienda que los códigos provengan de este conjunto de valores ) (codes = http://snomed.info/sct#6821000179104)
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[1].resource/*DocumentReference/hcen-cnu-referencia*/.content[0].format: El Coding provisto (http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode#urn:ihe:iti:xds:2017:mimeTypeSufficient) no está en el conjunto de valores'DocumentReference Format Code Set' (http://hl7.org/fhir/ValueSet/formatcodes|4.0.1), y se recomienda que los códigos provengan de este conjunto de valores  (error message = The provided code 'http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode#urn:ihe:iti:xds:2017:mimeTypeSufficient ('MimeType Sufficient')' is not in the value set 'http://hl7.org/fhir/ValueSet/formatcodes|4.0.1')
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[1].resource/*Patient/hcen-paciente-gonzalez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[1].resource/*Patient/hcen-paciente-gonzalez*/.identifier[1].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[2].resource/*Encounter/hcen-cnu-encuentro*/.class.display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[2].resource/*Encounter/hcen-cnu-encuentro*/.class: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[4].resource/*Practitioner/hcen-profesional-rodriguez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[11].resource/*MedicationRequest/hcen-cnu-prescripcion-enalapril*/.dosageInstruction[0].route.coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#PO for language(s) 'es-UY'. The display is 'Swallow, oral' which is a valid display for the default language
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[1]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[2]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[3]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[4]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[5]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[6]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[7]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[8]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[9]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[10]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[11]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+INFORMATION: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[2].resource/*Bundle/hcen-cnu-medicina-general-bundle*/.entry[12]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle|0.2.1
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[3].resource/*Patient/hcen-paciente-gonzalez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[3].resource/*Patient/hcen-paciente-gonzalez*/.identifier[1].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+WARNING: Bundle/hcen-provide-document-bundle-cnu-asse: Bundle.entry[4].resource/*Practitioner/hcen-profesional-rodriguez*/.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+
+
+== fsh-generated\resources\CodeSystem-cs-barrios-localidades-uy.json ==
+WARNING: CodeSystem/cs-barrios-localidades-uy: CodeSystem: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource CodeSystem/cs-barrios-localidades-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\CodeSystem-cs-codigos-postales-uy.json ==
+WARNING: CodeSystem/cs-codigos-postales-uy: CodeSystem: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource CodeSystem/cs-codigos-postales-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\CodeSystem-cs-departamentos-uy.json ==
+WARNING: CodeSystem/cs-departamentos-uy: CodeSystem: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource CodeSystem/cs-departamentos-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\CodeSystem-cs-localidades-uy.json ==
+WARNING: CodeSystem/cs-localidades-uy: CodeSystem: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource CodeSystem/cs-localidades-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\Composition-uy-consulta-no-urgente-traumatologia.json ==
+
+
+== fsh-generated\resources\Condition-hcen-diagnostico-desgarro-muscular.json ==
+
+
+== fsh-generated\resources\Condition-hcen-motivo-consulta-mialgia.json ==
+
+
+== fsh-generated\resources\Encounter-hcen-encuentro-traumatologia.json ==
+INFORMATION: Encounter/hcen-encuentro-traumatologia: Encounter.class.display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+INFORMATION: Encounter/hcen-encuentro-traumatologia: Encounter.class: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB for language(s) 'es-UY'. The display is 'Ambulatory' which is a valid display for the default language
+
+
+== fsh-generated\resources\ImplementationGuide-uy-fhir-ig.json ==
+WARNING: ImplementationGuide/uy-fhir-ig: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package ihe.iti.mhd#4.2.3 released on 2025-10-31, but the most recent appropriate version is 5.0.0. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/uy-fhir-ig: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package hl7.fhir.uv.extensions.r4#5.3.0 released on 2026-05-16, but the most recent appropriate version is 5.4.1. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/uy-fhir-ig: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.terminology.r4#7.3.0 released on 2026-07-27, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
+INFORMATION: Resource: The resource ImplementationGuide/uy-fhir-ig could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\MedicationAdministration-hcen-med-admin-paracetamol.json ==
+WARNING: MedicationAdministration/hcen-med-admin-paracetamol: MedicationAdministration.dosage.dose: UCUM Codes that contain human readable annotations like {comprimido} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+
+
+== fsh-generated\resources\MedicationRequest-hcen-med-req-paracetamol.json ==
+INFORMATION: MedicationRequest/hcen-med-req-paracetamol: MedicationRequest.dosageInstruction[0].route.coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#PO for language(s) 'es-UY'. The display is 'Swallow, oral' which is a valid display for the default language
+WARNING: MedicationRequest/hcen-med-req-paracetamol: MedicationRequest.dosageInstruction[0].doseAndRate[0].dose.ofType(Quantity): UCUM Codes that contain human readable annotations like {comprimido} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+
+
+== fsh-generated\resources\Organization-hcen-organizacion-asse.json ==
+
+
+== fsh-generated\resources\Organization-uy-organizacion-abc.json ==
+
+
+== fsh-generated\resources\Organization-uy-organizacion-abc-completa.json ==
+
+
+== fsh-generated\resources\Patient-hcen-paciente-dni-ci.json ==
+WARNING: Patient/hcen-paciente-dni-ci: Patient.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Patient/hcen-paciente-dni-ci: Patient.identifier[1].system: El valor URL 'urn:oid:2.16.858.1.858.68909' no puede resolverse
+WARNING: Patient/hcen-paciente-dni-ci: Patient.identifier[2].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+
+
+== fsh-generated\resources\Patient-hcen-paciente-gonzalez.json ==
+WARNING: Patient/hcen-paciente-gonzalez: Patient.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Patient/hcen-paciente-gonzalez: Patient.identifier[1].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+
+
+== fsh-generated\resources\Patient-hcen-paciente-smith.json ==
+INFORMATION: Patient/hcen-paciente-smith: Patient.address[1]: Este elemento no coincide con ninguna partición conocida defined in the profile http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient|0.2.1
+WARNING: Patient/hcen-paciente-smith: Patient.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.999999.72768.1' no puede resolverse
+WARNING: Patient/hcen-paciente-smith: Patient.identifier[1].system: El valor URL 'urn:oid:2.16.858.1.840.68912' no puede resolverse
+
+
+== fsh-generated\resources\Patient-uy-paciente-perez.json ==
+WARNING: Patient/uy-paciente-perez: Patient.identifier[1].system: El valor URL 'urn:oid:2.16.858.1.858.68909' no puede resolverse
+
+
+== fsh-generated\resources\Patient-uy-paciente-perez-completo.json ==
+INFORMATION: Patient/uy-paciente-perez-completo: Patient.extension[1].extension[0].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://loinc.org#LA29519-8 for language(s) 'es-UY'. The display is 'She/her/her/hers/herself' which is a valid display for the default language
+WARNING: Patient/uy-paciente-perez-completo: Patient.identifier[1].system: El valor URL 'urn:oid:2.16.858.1.858.68909' no puede resolverse
+WARNING: Patient/uy-paciente-perez-completo: Patient.identifier[2].system: El valor URL 'urn:oid:2.16.858.2.858.68912' no puede resolverse
+INFORMATION: Patient/uy-paciente-perez-completo: Patient.maritalStatus.coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-MaritalStatus#M for language(s) 'es-UY'. The display is 'Married' which is a valid display for the default language
+
+
+== fsh-generated\resources\Practitioner-hcen-practitioner-sousa.json ==
+WARNING: Practitioner/hcen-practitioner-sousa: Practitioner.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+
+
+== fsh-generated\resources\Practitioner-hcen-profesional-rodriguez.json ==
+WARNING: Practitioner/hcen-profesional-rodriguez: Practitioner.identifier[0].system: El valor URL 'urn:oid:2.16.858.2.10000675.68909' no puede resolverse
+
+
+== fsh-generated\resources\Practitioner-uy-profesional-sanchez.json ==
+WARNING: Practitioner/uy-profesional-sanchez: Practitioner.identifier[0].system: El valor URL 'urn:oid:2.16.858.1.858.68909' no puede resolverse
+
+
+== fsh-generated\resources\Practitioner-uy-profesional-sanchez-completo.json ==
+WARNING: Practitioner/uy-profesional-sanchez-completo: Practitioner.identifier[0].system: El valor URL 'urn:oid:2.16.858.1.858.68909' no puede resolverse
+
+
+== fsh-generated\resources\PractitionerRole-hcen-rol-medicina-general-rodriguez-asse.json ==
+
+
+== fsh-generated\resources\PractitionerRole-hcen-rol-traumatologia-sousa.json ==
+
+
+== fsh-generated\resources\PractitionerRole-uy-rol-medicina-general-sanchez-abc.json ==
+
+
+== fsh-generated\resources\Procedure-hcen-procedimiento-oxigeno.json ==
+
+
+== fsh-generated\resources\Procedure-hcen-procedimiento-vendaje.json ==
+INFORMATION: Procedure/hcen-procedimiento-vendaje: Procedure: 53120007 ('Upper limb structure') can be on either side, but no side is given - in the code, the body site, or a laterality
+
+
+== fsh-generated\resources\ServiceRequest-hcen-servicio-req-reposo.json ==
+
+
+== fsh-generated\resources\ServiceRequest-hcen-servicio-req-seguimiento.json ==
+
+
+== fsh-generated\resources\StructureDefinition-ext-amount-of-studies.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-amount-of-studies could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-amount-of-studies'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-ext-binary-resource-id.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-binary-resource-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-by-order-of.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-by-order-of could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-by-order-of'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-ext-funder.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-funder could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-funder'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-ext-home-community-id.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-home-community-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-identidad-de-genero.json ==
+WARNING: StructureDefinition/ext-identidad-de-genero: StructureDefinition.baseDefinition: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/individual-genderIdentity'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/individual-genderIdentity' to 'http://hl7.org/fhir/StructureDefinition/individual-genderIdentity|5.4.1'
+INFORMATION: Resource: The resource StructureDefinition/ext-identidad-de-genero could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-practitioner-certification.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-practitioner-certification could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-practitioner-certification'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-ext-practitioner-eno.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-practitioner-eno could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-practitioner-eno'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-ext-primer-apellido.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-primer-apellido could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-pronombres.json ==
+WARNING: StructureDefinition/ext-pronombres: StructureDefinition.baseDefinition: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/individual-pronouns'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/individual-pronouns' to 'http://hl7.org/fhir/StructureDefinition/individual-pronouns|5.4.1'
+INFORMATION: Resource: The resource StructureDefinition/ext-pronombres could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-repository-id.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-repository-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-scanned-document.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-scanned-document could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-segundo-apellido.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-segundo-apellido could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-sexo-al-nacer.json ==
+WARNING: StructureDefinition/ext-sexo-al-nacer: StructureDefinition.baseDefinition: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender' to 'http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender|5.4.1'
+INFORMATION: Resource: The resource StructureDefinition/ext-sexo-al-nacer could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-ext-telemedicine-modality.json ==
+INFORMATION: Resource: The resource StructureDefinition/ext-telemedicine-modality could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/ext-telemedicine-modality'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-hcen-cda-binary.json ==
+INFORMATION: StructureDefinition/hcen-cda-binary: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: Resource: The resource StructureDefinition/hcen-cda-binary could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-ci-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-ci-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-consulta-no-urgente-bundle.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-consulta-no-urgente-bundle could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-diagnostico.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-diagnostico could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-document-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-document-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-document-reference.json ==
+WARNING: Perfil Document Reference HCEN.DocumentReference.content.attachment.contentType: Binding http://hl7.org/fhir/ValueSet/mimetypes|4.0.1 could not be expanded
+WARNING: StructureDefinition/hcen-document-reference: StructureDefinition.differential.element[31].binding: The definition for the element 'DocumentReference.content.attachment.contentType' binds to the value set 'http://fhir.hcen.gub.uy/ValueSet/hcen-fhir-serialization' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/hcen-document-reference: StructureDefinition.differential.element[38].binding: The definition for the element 'DocumentReference.content.format' binds to the value set 'http://fhir.hcen.gub.uy/ValueSet/vs-format-code' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/hcen-document-reference: StructureDefinition.snapshot.element[68].binding: The definition for the element 'DocumentReference.content.attachment.contentType' binds to the value set 'http://fhir.hcen.gub.uy/ValueSet/hcen-fhir-serialization' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/hcen-document-reference: StructureDefinition.snapshot.element[76].binding: The definition for the element 'DocumentReference.content.format' binds to the value set 'http://fhir.hcen.gub.uy/ValueSet/vs-format-code' which is experimental, but this structure is not labeled as experimental
+INFORMATION: Resource: The resource StructureDefinition/hcen-document-reference could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated\resources\StructureDefinition-hcen-document-reference-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-document-reference-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-dosage.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-dosage could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-encounter.json ==
+WARNING: StructureDefinition/hcen-encounter: StructureDefinition.snapshot.element[87].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0092'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.3.0), 3.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0092' to 'http://terminology.hl7.org/ValueSet/v2-0092|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/hcen-encounter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-medication-administration.json ==
+WARNING: StructureDefinition/hcen-medication-administration: StructureDefinition.snapshot.element[42].fixed.ofType(CodeableConcept): Para el tipo complejo CodeableConcept, considere usar un patrón en lugar de un valor fijo para evitar restringir la instancia más allá de lo imprescindible
+INFORMATION: Resource: The resource StructureDefinition/hcen-medication-administration could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-medication-request.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-medication-request could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-motivo-consulta.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-motivo-consulta could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-mrn-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-mrn-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-org-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-org-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-organization.json ==
+INFORMATION: StructureDefinition/hcen-organization: StructureDefinition.snapshot.element[9].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/hcen-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-patient.json ==
+WARNING: StructureDefinition/hcen-patient: StructureDefinition.snapshot.element[11].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName' to 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName|5.4.1'
+WARNING: StructureDefinition/hcen-patient: StructureDefinition.differential.element[3].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName' to 'http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName|5.4.1'
+INFORMATION: Resource: The resource StructureDefinition/hcen-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-practitioner.json ==
+INFORMATION: StructureDefinition/hcen-practitioner: StructureDefinition.snapshot.element[31].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+INFORMATION: Resource: The resource StructureDefinition/hcen-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-practitioner-role.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-practitioner-role could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-procedimiento.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-procedimiento could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-provide-document-bundle.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-provide-document-bundle could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-service-request.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-service-request could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-submission-set.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-submission-set could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated\resources\StructureDefinition-hcen-submission-set-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-submission-set-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-hcen-submission-set-unique-id-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/hcen-submission-set-unique-id-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-address.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-address could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-consulta-no-urgente.json ==
+INFORMATION: StructureDefinition/uy-consulta-no-urgente: StructureDefinition.differential.element[22].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/uy-consulta-no-urgente: StructureDefinition.snapshot.element[8].pattern.ofType(canonical): El elemento repetitivo tiene un pattern. El pattern aplicará a todas las repeticiones (esto no ha quedado claro para todos los usuarios)
+WARNING: StructureDefinition/uy-consulta-no-urgente: StructureDefinition.snapshot.element[8].pattern.ofType(canonical): El elemento repetitivo tiene un valor pattern para un tipo primitivo. EL validador DotNet no aplicará esto a todas las repeticiones. Esto es un error
+INFORMATION: StructureDefinition/uy-consulta-no-urgente: StructureDefinition.snapshot.element[59].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/uy-consulta-no-urgente could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-dni-identifier.json ==
+WARNING: StructureDefinition/uy-dni-identifier: StructureDefinition.snapshot.element[5].example[1].value.ofType(uri): El valor URL 'urn:oid:2.16.858.1.76.68909' no puede resolverse
+WARNING: StructureDefinition/uy-dni-identifier: StructureDefinition.differential.element[2].example[0].value.ofType(uri): El valor URL 'urn:oid:2.16.858.1.76.68909' no puede resolverse
+INFORMATION: Resource: The resource StructureDefinition/uy-dni-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-email-contact-point.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-email-contact-point could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-human-name.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-human-name could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-mrn-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-mrn-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-org-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-org-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-organization.json ==
+INFORMATION: StructureDefinition/uy-organization: StructureDefinition.differential.element[1].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/uy-organization: StructureDefinition.snapshot.element[9].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/uy-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-patient.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-phone-contact-point.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-phone-contact-point could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-ppn-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-ppn-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-practitioner.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-uy-practitioner-role.json ==
+INFORMATION: Resource: The resource StructureDefinition/uy-practitioner-role could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-hcen-fhir-serialization.json ==
+WARNING: Resource: The resource ValueSet/hcen-fhir-serialization should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-barrios-localidades-uy.json ==
+INFORMATION: ValueSet/vs-barrios-localidades-uy: ValueSet.compose.include[0]: The value set include has too many concepts to validate (1.819, more than the limit of 1.000), so each individual code has not been checked
+WARNING: ValueSet/vs-barrios-localidades-uy: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-barrios-localidades-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'vs-barrios-localidades-uy'): The value set expansion is too large, and only a subset has been displayed
+
+
+== fsh-generated\resources\ValueSet-vs-class-code.json ==
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'ateneo clínico' for http://loinc.org#34098-4. Valid display is one of 2 choices: 'Nota de conferencia:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'CONFERENCE EVALUATION NOTE:hallazgo:punto en el tiempo:{contexto}:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'documentación administrativa' for http://loinc.org#51851-4. Valid display is 'Nota administrativa:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'historial de inmunizaciones' for http://loinc.org#82593-5. Valid display is 'Informe resumido de inmunizaciones:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[3]: Wrong Display Name 'hoja de anestesia' for http://loinc.org#34750-0. Valid display is one of 2 choices: 'Nota:{Configuración} :Punto temporal:Tipo:Documento:Anesthesiology' (es-MX) or 'nota de evaluación y manejo:hallazgo:punto en el tiempo:{contexto}:Documento:anestesia' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[4]: Wrong Display Name 'hoja de consulta no urgente' for http://loinc.org#34108-1. Valid display is one of 2 choices: 'Nota:Paciente externo :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'evaluación y manejo:hallazgo:punto en el tiempo:paciente ambulatorio:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[5]: Wrong Display Name 'hoja de consulta urgente' for http://loinc.org#34111-5. Valid display is one of 2 choices: 'Nota:Departamento de Emergencia :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'nota de evaluación y manejo:hallazgo:punto en el tiempo:servicio de emergencias:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[6]: Wrong Display Name 'hoja de descripción operatoria' for http://loinc.org#34848-2. Valid display is one of 2 choices: 'Nota:{Configuración} :Punto temporal:Tipo:Documento:Cirugía' (es-MX) or 'nota de evaluación y manejo:hallazgo:punto en el tiempo:{contexto}:Documento:cirugía' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[7]: Wrong Display Name 'hoja de traslado especializado' for http://loinc.org#18761-7. Valid display is one of 2 choices: 'Transferir nota de resumen:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'TRANSFER SUMMARIZATION NOTE:hallazgo:punto en el tiempo:{contexto}:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[8]: Wrong Display Name 'informe de anatomía patológica' for http://loinc.org#11526-1. Valid display is one of 2 choices: 'Informe de estudio: Paciente:Punto temporal:Tipo:Documento:Pathology' (es-MX) or 'informe del estudio:hallazgo:punto en el tiempo:^paciente:Documento:patología' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[9]: Wrong Display Name 'informe de imagenología' for http://loinc.org#18748-4. Valid display is one of 2 choices: 'Informe de estudio:No especificado :Punto temporal:Tipo:Documento:Diagnostic imaging' (es-MX) or 'informe:hallazgo:punto en el tiempo:XXX:Documento:diagnóstico por imágenes' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[10]: Wrong Display Name 'informe de laboratorio' for http://loinc.org#11502-2. Valid display is one of 2 choices: 'Reporte de laboratorio: Paciente:Punto temporal:Tipo:Documento:' (es-MX) or 'informe del laboratorio.total:hallazgo:duración del encuentro:^paciente:Múltiple:' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[11]: Wrong Display Name 'informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)' for http://loinc.org#28570-0. Valid display is one of 2 choices: 'Nota de procedimiento:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'nota de procedimiento:hallazgo:punto en el tiempo:{contexto}:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-class-code: ValueSet.compose.include[0].concept[12]: Wrong Display Name 'resumen de egreso de paciente internado' for http://loinc.org#18842-5. Valid display is one of 2 choices: 'Nota de resumen de alta:{Configuración} :Punto temporal:Tipo:Documento:{Role}' (es-MX) or 'nota de resumen en el momento del alta:hallazgo:punto en el tiempo:{contexto}:Documento:{proveedor}' (es-AR) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: ValueSet/vs-class-code: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-class-code should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-codigos-postales-uy.json ==
+WARNING: ValueSet/vs-codigos-postales-uy: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-codigos-postales-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-composition-status-cnu.json ==
+INFORMATION: ValueSet/vs-composition-status-cnu: ValueSet.compose.include[0].concept[2]: El nombre de display para http://hl7.org/fhir/composition-status#entered-in-error debe ser ''Entered in Error'', no 'entered-in-error'. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: ValueSet/vs-composition-status-cnu: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-composition-status-cnu should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-condition-category-cnu.json ==
+INFORMATION: ValueSet/vs-condition-category-cnu: ValueSet.compose.include[1]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-condition-category-cnu: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-condition-category-cnu should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-condition-category-cnu'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-confidentiality-cnu.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://terminology.hl7.org/CodeSystem/v3-Confidentiality to 5.0.0 from choices of 3.0.0 (hl7.terminology.r4#6.5.0), 4.0.0 (hl7.terminology.r4#7.1.0), 5.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: ValueSet/vs-confidentiality-cnu: ValueSet.compose.include[0].concept[0]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N for language(s) 'es'. The display is 'normal' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-confidentiality-cnu: ValueSet.compose.include[0].concept[1]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#R for language(s) 'es'. The display is 'restricted' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-confidentiality-cnu: ValueSet.compose.include[0].concept[2]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#V for language(s) 'es'. The display is 'very restricted' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: ValueSet/vs-confidentiality-cnu: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-confidentiality-cnu should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-departamentos-uy.json ==
+WARNING: ValueSet/vs-departamentos-uy: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-departamentos-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-diagnostico-consulta.json ==
+INFORMATION: ValueSet/vs-diagnostico-consulta: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-diagnostico-consulta: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-diagnostico-consulta should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-diagnostico-consulta'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-especialidad-medica.json ==
+INFORMATION: ValueSet/vs-especialidad-medica: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-especialidad-medica: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-especialidad-medica should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-especialidad-medica'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-format-code.json ==
+WARNING: Resource: The resource ValueSet/vs-format-code should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-localidades-uy.json ==
+WARNING: ValueSet/vs-localidades-uy: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-localidades-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-medicamentos.json ==
+INFORMATION: ValueSet/vs-medicamentos: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-medicamentos: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-medicamentos should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-medicamentos'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-motivos-consulta.json ==
+INFORMATION: ValueSet/vs-motivos-consulta: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-motivos-consulta: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-motivos-consulta should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-motivos-consulta'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-practice-setting.json ==
+INFORMATION: ValueSet/vs-practice-setting: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-practice-setting: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-practice-setting should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-practice-setting'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-procedimientos.json ==
+INFORMATION: ValueSet/vs-procedimientos: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-procedimientos: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-procedimientos should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-procedimientos'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-pronombres-uy.json ==
+INFORMATION: ValueSet/vs-pronombres-uy: ValueSet.compose.include[0].concept[0]: There are no valid display names found for the code http://loinc.org#LA29518-0 for language(s) 'es'. The display is 'he/him/his/his/himself' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-pronombres-uy: ValueSet.compose.include[0].concept[1]: There are no valid display names found for the code http://loinc.org#LA29519-8 for language(s) 'es'. The display is 'she/her/her/hers/herself' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-pronombres-uy: ValueSet.compose.include[0].concept[2]: There are no valid display names found for the code http://loinc.org#LA29520-6 for language(s) 'es'. The display is 'they/them/their/theirs/themselves' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: ValueSet/vs-pronombres-uy: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-pronombres-uy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-resultado-procedimiento.json ==
+WARNING: ValueSet/vs-resultado-procedimiento: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-resultado-procedimiento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-resultado-procedimiento'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-rol-profesional.json ==
+INFORMATION: ValueSet/vs-rol-profesional: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://snomed.info/sct' is not known, and no terminology service supports it
+WARNING: ValueSet/vs-rol-profesional: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-rol-profesional should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-rol-profesional'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-sexo-biologico.json ==
+WARNING: ValueSet/vs-sexo-biologico: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-sexo-biologico should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-vs-sitio-administracion.json ==
+WARNING: ValueSet/vs-sitio-administracion: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-sitio-administracion should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-sitio-administracion'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-solicitud-procedimiento.json ==
+WARNING: ValueSet/vs-solicitud-procedimiento: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-solicitud-procedimiento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-solicitud-procedimiento'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-tipo-procedimiento.json ==
+WARNING: ValueSet/vs-tipo-procedimiento: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-tipo-procedimiento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-tipo-procedimiento'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-type-code.json ==
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'informe de reunión interdisciplinaria del equipo asistencial' for http://snomed.info/sct#271301000179106. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de reunión interdisciplinaria del equipo asistencial (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'datos del certificado de defunción' for http://snomed.info/sct#232911000179100. There is no known display for this code (for the language(s) 'es'), only the designation 'datos del certificado de defunción (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'datos del certificado de nacido vivo' for http://snomed.info/sct#221331000179102. There is no known display for this code (for the language(s) 'es'), only the designation 'datos del certificado de nacido vivo (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[3]: Wrong Display Name 'historia clínica previa escaneada' for http://snomed.info/sct#7081000179105. There is no known display for this code (for the language(s) 'es'), only the designation 'historia clínica previa escaneada (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[5]: Wrong Display Name 'hoja de anestesia' for http://snomed.info/sct#270081000179106. There is no known display for this code (for the language(s) 'es'), only the designation 'hoja de anestesia (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[6]: Wrong Display Name 'hoja de consulta no urgente centralizada - policlínica' for http://snomed.info/sct#6821000179104. There is no known display for this code (for the language(s) 'es'), only the designation 'hoja de consulta no urgente centralizada - policlínica (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[8]: Wrong Display Name 'registro de enfermería de paciente en policlínica' for http://snomed.info/sct#4181000179103. Valid display is one of 2 choices: 'informe de enfermería ambulatoria' (es-x-sctlang-45082800-4) or 'informe de enfermería de paciente en policlínica' (es-x-sctlang-56410001-79103) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[9]: Wrong Display Name 'registro de consulta de telemedicina' for http://snomed.info/sct#259531000179109. There is no known display for this code (for the language(s) 'es'), only the designation 'registro de consulta de telemedicina (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[13]: Wrong Display Name 'hoja de traslado especializado' for http://snomed.info/sct#230551000179106. There is no known display for this code (for the language(s) 'es'), only the designation 'hoja de traslado especializado (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[15]: Wrong Display Name 'informe de papanicolaou' for http://snomed.info/sct#6431000179100. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de papanicolaou (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[16]: Wrong Display Name 'informe de técnicas auxiliares de anatomía patológica' for http://snomed.info/sct#258951000179102. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de técnicas auxiliares de anatomía patológica (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[19]: Wrong Display Name 'informe de ecografía doppler' for http://snomed.info/sct#227841000179108. Valid display is 'informe de eco doppler' (es) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[25]: Wrong Display Name 'informe de tomografía por emisión de positrones' for http://snomed.info/sct#235931000179102. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de tomografía por emisión de positrones (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[27]: Wrong Display Name 'Informe de laboratorio de analítica' for http://snomed.info/sct#269071000179107. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de laboratorio de analítica (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[29]: Wrong Display Name 'informe de test de HPV' for http://snomed.info/sct#271121000179101. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de test de HPV (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[31]: Wrong Display Name 'informe de electrofisiología' for http://snomed.info/sct#215791000179105. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de electrofisiología (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[32]: Wrong Display Name 'informe de endoscopía' for http://snomed.info/sct#246961000179100. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de endoscopía (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[33]: Wrong Display Name 'informe de estudio cardiológico invasivo' for http://snomed.info/sct#261911000179103. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de estudio cardiológico invasivo (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[34]: Wrong Display Name 'informe de estudio cardiológico no invasivo' for http://snomed.info/sct#261901000179100. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de estudio cardiológico no invasivo (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[35]: Wrong Display Name 'informe de fonoaudiología' for http://snomed.info/sct#215801000179109. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de fonoaudiología (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[36]: Wrong Display Name 'informe de neurofisiología clínica' for http://snomed.info/sct#6791000179108. Valid display is 'informe de estudio de neurofisiología' (es) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[37]: Wrong Display Name 'informe de procedimiento de radioterapia' for http://snomed.info/sct#261921000179108. There is no known display for this code (for the language(s) 'es'), only the designation 'informe de procedimiento de radioterapia (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[38]: Wrong Display Name 'informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)' for http://snomed.info/sct#5501000179100. Valid display is 'hoja de procedimiento no quirúrgico' (es) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[39]: Wrong Display Name 'informe neuropsicológico' for http://snomed.info/sct#271171000179102. Valid display is 'informe neurolsicológico' (es) (for the language(s) 'es'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[40]: Wrong Display Name 'resumen de egreso de internación domiciliaria' for http://snomed.info/sct#256691000179104. There is no known display for this code (for the language(s) 'es'), only the designation 'resumen de egreso de internación domiciliaria (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[42]: Wrong Display Name 'resumen de egreso en internación de cuidados básicos' for http://snomed.info/sct#261721000179105. There is no known display for this code (for the language(s) 'es'), only the designation 'resumen de egreso en internación de cuidados básicos (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[43]: Wrong Display Name 'resumen de egreso en internación de cuidados intensivos' for http://snomed.info/sct#261751000179101. There is no known display for this code (for the language(s) 'es'), only the designation 'resumen de egreso en internación de cuidados Intensivos (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[44]: Wrong Display Name 'resumen de egreso en internación de cuidados intermedios' for http://snomed.info/sct#261741000179104. There is no known display for this code (for the language(s) 'es'), only the designation 'resumen de egreso en internación de cuidados intermedios (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0].concept[45]: Wrong Display Name 'resumen de egreso en internación de cuidados moderados' for http://snomed.info/sct#261731000179107. There is no known display for this code (for the language(s) 'es'), only the designation 'resumen de egreso en internación de cuidados moderados (elemento de registro)' (es). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-type-code: ValueSet.compose.include[0]: This SNOMED-CT based include has some concepts with semantic tags (FSN terms) and some without (preferred terms) - check that this is what is intended (examples for FSN: [informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)] and examples for no FSN: [informe de reunión interdisciplinaria del equipo asistencial, datos del certificado de defunción, datos del certificado de nacido vivo, historia clínica previa escaneada, historial de inmunizaciones])
+WARNING: ValueSet/vs-type-code: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-type-code should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'vs-type-code'): Error from https://tx.fhir.org/r4: Error: http://snomed.info/sct|http://snomed.info/sct/5631000179106/version/20260615 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+
+
+== fsh-generated\resources\ValueSet-vs-via-administracion.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration to 4.0.0 from choices of 3.0.0 (hl7.terminology.r4#6.5.0), 4.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: ValueSet/vs-via-administracion: ValueSet.compose.include[0].concept[0]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#PO for language(s) 'es'. The display is 'Swallow, oral' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-via-administracion: ValueSet.compose.include[0].concept[1]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#TOPICAL for language(s) 'es'. The display is 'Topical' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-via-administracion: ValueSet.compose.include[0].concept[2]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#OPTHALTA for language(s) 'es'. The display is 'Topical application, ophthalmic' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/vs-via-administracion: ValueSet.compose.include[0].concept[3]: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration#OT for language(s) 'es'. The display is 'Instillation, otic' which is a valid display for the default language. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: ValueSet/vs-via-administracion: ValueSet: El perfil ShareableValueSet dice que el elemento experimental es obligatorio, pero no está presente. Los conjuntos de valores publicados DEBERIAN conformar al perfil ShareableValueSet
+WARNING: Resource: The resource ValueSet/vs-via-administracion should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

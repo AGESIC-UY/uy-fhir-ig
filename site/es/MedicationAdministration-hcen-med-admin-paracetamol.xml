@@ -7,14 +7,14 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>Fármaco: paracetamol 650 mg comprimido. Se administra 1 comprimido.</p></div>
   </text>
   <status value="completed"/>
   <medicationCodeableConcept>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="20921000179102"/>
-      <display value="Paracetamol 650 mg comprimido"/>
+      <display value="Paracetamol 650 mg comprimido (producto)"/>
     </coding>
   </medicationCodeableConcept>
   <subject>

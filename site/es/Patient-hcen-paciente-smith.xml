@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>John Doe Smith. Paciente activo. Sexo administrativo: masculino. Fecha de nacimiento: 1979-06-22.</p><p>MRN: 1904217. Pasaporte: AAH480000. Domicilio habitual en Estados Unidos y domicilio temporal en Uruguay del 15 al 30 de abril de 2021.</p></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender">
     <extension url="value">
@@ -24,7 +24,7 @@
         <coding>
           <system value="http://loinc.org"/>
           <code value="76689-9"/>
-          <display value="Sex assigned at birth"/>
+          <display value="Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"/>
         </coding>
       </valueCodeableConcept>
     </extension>

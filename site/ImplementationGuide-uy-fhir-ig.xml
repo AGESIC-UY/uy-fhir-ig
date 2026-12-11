@@ -4,15 +4,15 @@
   <id value="uy-fhir-ig"/>
   <language value="es"/>
   <text>
-    <status value="generated"/><div xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es"><p class="res-header-id"><b>Generated Narrative: GuiaDeImplementacion uy-fhir-ig</b></p><a name="uy-fhir-ig"> </a><a name="hcuy-fhir-ig"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><h2>UruguayFHIRImplementationGuide</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.hcen.gub.uy/ImplementationGuide/uy-fhir-ig</pre><div><p>Base nacional Core y especificaciones de interoperabilidad con HCEN.</p>
+    <status value="generated"/><div xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es"><p class="res-header-id"><b>Generated Narrative: GuiaDeImplementacion uy-fhir-ig</b></p><a name="uy-fhir-ig"> </a><a name="hcuy-fhir-ig"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><h2>UruguayFHIRImplementationGuide</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.hcen.gub.uy/ImplementationGuide/uy-fhir-ig</pre><div><p>Base nacional Core y especificaciones de interoperabilidad con HCEN.</p>
 </div></div>
   </text>
   <url value="http://fhir.hcen.gub.uy/ImplementationGuide/uy-fhir-ig"/>
-  <version value="0.2.0"/>
+  <version value="0.2.1"/>
   <name value="UruguayFHIRImplementationGuide"/>
   <title value="Guía de Implementación FHIR de Uruguay"/>
   <status value="draft"/>
-  <date value="2026-10-28T18:02:56-03:00"/>
+  <date value="2026-12-11T16:45:31-03:00"/>
   <publisher value="AGESIC"/>
   <contact>
     <name value="AGESIC"/>
@@ -25,6 +25,11 @@
   <packageId value="fhir.uy"/>
   <license value="CC0-1.0"/>
   <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7_fhir_uv_tools_r4">
+    <uri value="http://hl7.org/fhir/tools/ImplementationGuide/hl7.fhir.uv.tools"/>
+    <packageId value="hl7.fhir.uv.tools.r4"/>
+    <version value="1.3.1"/>
+  </dependsOn>
   <dependsOn id="ihe_iti_mhd">
     <uri value="https://profiles.ihe.net/ITI/MHD/ImplementationGuide/ihe.iti.mhd"/>
     <packageId value="ihe.iti.mhd"/>
@@ -41,224 +46,10 @@
     <version value="7.3.0"/>
   </dependsOn>
   <definition>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="copyrightyear"/>
-      </extension>
-      <extension url="value">
-        <valueString value="2026+"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="releaselabel"/>
-      </extension>
-      <extension url="value">
-        <valueString value="Borrador para pruebas de implementación"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="i18n-default-lang"/>
-      </extension>
-      <extension url="value">
-        <valueString value="es"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="toggle-changes"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="autoload-resources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid-template"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid-template"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-qa"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/qa"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-temp"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/pages"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-output"/>
-      </extension>
-      <extension url="value">
-        <valueString value="output"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-suppressed-warnings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/ignoreWarnings.txt"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-history"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://fhir.hcen.gub.uy/history.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-md"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page-md.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-contact"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-context"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-copyright"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-jurisdiction"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-license"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-publisher"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-version"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-wg"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="active-tables"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="fmm-definition"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="propagate-status"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludelogbinaryformat"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="tabbed-snapshots"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r4#1.1.2"/>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
+      <valueReference>
+        <reference value="Parameters/expansion-parameters"/>
+      </valueReference>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
@@ -294,6 +85,14 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
+        <valueCode value="path-expansion-params"/>
+      </extension>
+      <extension url="value">
+        <valueString value="../../input/snomed-expansion-parameters.json"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
         <valueCode value="autoload-resources"/>
       </extension>
       <extension url="value">
@@ -314,6 +113,22 @@
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -550,7 +365,7 @@
         <reference value="ValueSet/vs-diagnostico-consulta"/>
       </reference>
       <name value="Conjunto de Valores Diagnósticos"/>
-      <description value="Diagnósticos: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Dg)."/>
+      <description value="Diagnósticos: listado inicial de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Dg), no un catálogo exhaustivo ni un refset nacional aprobado. Su vinculación extensible en HCENDiagnostico permite otros códigos cuando ninguno de los conceptos incluidos representa el diagnóstico registrado."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -583,7 +398,7 @@
         <reference value="ValueSet/vs-medicamentos"/>
       </reference>
       <name value="Conjunto de Valores Medicamentos (borrador)"/>
-      <description value="PENDIENTE: subconjunto de códigos SNOMED CT para medicamentos, utilizado en la validación del CDA. Contiene un código de ejemplo mientras se define el listado oficial."/>
+      <description value="Medicamentos para la prueba de Consulta No Urgente: incluye los 13 códigos del documento Nuevos códigos Guía FHIR_122026 y el concepto general de producto medicinal utilizado como ejemplo. Listado provisional, no exhaustivo ni un refset nacional aprobado."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -682,7 +497,7 @@
         <reference value="ValueSet/vs-via-administracion"/>
       </reference>
       <name value="Conjunto de Valores Vía de Administración (borrador)"/>
-      <description value="PENDIENTE: subconjunto de códigos para vías de administración farmacológica (oral, intravenosa, intramuscular, subcutánea, inhalatoria, etc.). Contiene un código de ejemplo mientras se define el listado oficial."/>
+      <description value="Vías de administración para la prueba de Consulta No Urgente: oral, tópica, oftálmica y ótica. Utiliza códigos de HL7 v3 RouteOfAdministration con designaciones en español. Listado provisional, no exhaustivo."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1649,253 +1464,164 @@
       <exampleBoolean value="false"/>
     </resource>
     <page>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-        <valueUrl value="toc.html"/>
-      </extension>
       <nameUrl value="toc.html"/>
       <title value="Table of Contents"/>
       <generation value="html"/>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="index.html"/>
-        </extension>
         <nameUrl value="index.html"/>
         <title value="Inicio"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="alcance.html"/>
-        </extension>
         <nameUrl value="alcance.html"/>
         <title value="Propósito y alcance"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="conceptos-fhir.html"/>
-          </extension>
           <nameUrl value="conceptos-fhir.html"/>
           <title value="Conceptos básicos de FHIR"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="como-leer.html"/>
-          </extension>
           <nameUrl value="como-leer.html"/>
           <title value="Cómo leer los perfiles"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="conformidad.html"/>
-          </extension>
           <nameUrl value="conformidad.html"/>
           <title value="Convenciones y conformidad"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="introduccion.html"/>
-        </extension>
         <nameUrl value="introduccion.html"/>
         <title value="Introducción al Core"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="identificadores.html"/>
-          </extension>
           <nameUrl value="identificadores.html"/>
           <title value="Identificadores y datos comunes"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="perfiles.html"/>
-          </extension>
           <nameUrl value="perfiles.html"/>
           <title value="Perfiles nacionales"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extensiones.html"/>
-          </extension>
           <nameUrl value="extensiones.html"/>
           <title value="Extensiones del Core"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="terminologia.html"/>
-          </extension>
           <nameUrl value="terminologia.html"/>
           <title value="Terminología del Core"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="ejemplos.html"/>
-          </extension>
           <nameUrl value="ejemplos.html"/>
           <title value="Ejemplos del Core"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="hcen.html"/>
-        </extension>
         <nameUrl value="hcen.html"/>
         <title value="Introducción a HCEN"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-actores.html"/>
-          </extension>
           <nameUrl value="hcen-actores.html"/>
           <title value="Actores y responsabilidades"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-casos-de-uso.html"/>
-          </extension>
           <nameUrl value="hcen-casos-de-uso.html"/>
           <title value="Casos de uso"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-transacciones.html"/>
-          </extension>
           <nameUrl value="hcen-transacciones.html"/>
           <title value="Transacciones"/>
           <generation value="markdown"/>
           <page>
-            <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-              <valueUrl value="hcen-iti-104.html"/>
-            </extension>
             <nameUrl value="hcen-iti-104.html"/>
             <title value="Registrar o actualizar pacientes — HCEN ITI-104"/>
             <generation value="markdown"/>
           </page>
           <page>
-            <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-              <valueUrl value="hcen-iti-65.html"/>
-            </extension>
             <nameUrl value="hcen-iti-65.html"/>
             <title value="Publicar documentos — HCEN ITI-65"/>
             <generation value="markdown"/>
           </page>
           <page>
-            <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-              <valueUrl value="hcen-iti-67.html"/>
-            </extension>
             <nameUrl value="hcen-iti-67.html"/>
             <title value="Consultar metadatos — HCEN ITI-67"/>
             <generation value="markdown"/>
           </page>
           <page>
-            <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-              <valueUrl value="hcen-iti-68.html"/>
-            </extension>
             <nameUrl value="hcen-iti-68.html"/>
             <title value="Recuperar documentos — HCEN ITI-68"/>
             <generation value="markdown"/>
           </page>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-perfiles.html"/>
-          </extension>
           <nameUrl value="hcen-perfiles.html"/>
           <title value="Perfiles HCEN"/>
           <generation value="markdown"/>
           <page>
-            <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-              <valueUrl value="hcen-identificadores.html"/>
-            </extension>
             <nameUrl value="hcen-identificadores.html"/>
             <title value="Identificadores HCEN"/>
             <generation value="markdown"/>
           </page>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-documentos-clinicos.html"/>
-          </extension>
           <nameUrl value="hcen-documentos-clinicos.html"/>
           <title value="Documentos clínicos HCEN"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-extensiones.html"/>
-          </extension>
           <nameUrl value="hcen-extensiones.html"/>
           <title value="Extensiones HCEN"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-terminologia.html"/>
-          </extension>
           <nameUrl value="hcen-terminologia.html"/>
           <title value="Terminología HCEN"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-conformidad.html"/>
-          </extension>
           <nameUrl value="hcen-conformidad.html"/>
           <title value="Conformidad y capacidades HCEN"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="hcen-ejemplos.html"/>
-          </extension>
           <nameUrl value="hcen-ejemplos.html"/>
           <title value="Ejemplos de intercambio"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="hcen-glosario.html"/>
-        </extension>
         <nameUrl value="hcen-glosario.html"/>
         <title value="Glosario HCEN"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="descargas.html"/>
-        </extension>
         <nameUrl value="descargas.html"/>
         <title value="Descargas"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="cambios.html"/>
-        </extension>
         <nameUrl value="cambios.html"/>
         <title value="Historial de cambios"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="buscar.html"/>
-        </extension>
         <nameUrl value="buscar.html"/>
         <title value="Buscar en la guía"/>
         <generation value="markdown"/>
       </page>
     </page>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache-fhir-311"/>
+    </parameter>
     <parameter>
       <code value="path-resource"/>
       <value value="input/capabilities"/>
@@ -1946,19 +1672,11 @@
     </parameter>
     <parameter>
       <code value="path-pages"/>
-      <value value="template/config"/>
-    </parameter>
-    <parameter>
-      <code value="path-pages"/>
       <value value="input/assets"/>
     </parameter>
     <parameter>
       <code value="path-pages"/>
       <value value="input/images"/>
-    </parameter>
-    <parameter>
-      <code value="path-tx-cache"/>
-      <value value="input-cache/txcache"/>
     </parameter>
   </definition>
 </ImplementationGuide>

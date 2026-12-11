@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Desgarro muscular. Fecha de inicio: 22/08/2016. Estado: problema no resuelto. Grado de certeza: confirmado.</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p>Desgarro muscular. Fecha de inicio: 22/08/2016. Estado: problema no resuelto. Grado de certeza: confirmado.</p></div>"
   },
   "clinicalStatus" : {
     "coding" : [{
@@ -27,7 +27,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "439401001",
-      "display" : "Diagnostico"
+      "display" : "Diagnóstico"
     }]
   }],
   "code" : {

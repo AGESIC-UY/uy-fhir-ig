@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,62 +8,69 @@
 
 <http://fhir.hcen.gub.uy/PractitionerRole/uy-rol-medicina-general-sanchez-abc> a fhir:PractitionerRole ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "uy-rol-medicina-general-sanchez-abc"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/uy-practitioner-role"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/uy-practitioner-role>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ]
-  ] ; # 
-  fhir:active [ fhir:v true] ; # 
-  fhir:period [
-     fhir:start [ fhir:v "2018-03-01"^^xsd:date ]
-  ] ; # 
-  fhir:practitioner [
-     fhir:l <http://fhir.hcen.gub.uy/Practitioner/uy-profesional-sanchez> ;
-     fhir:reference [ fhir:v "Practitioner/uy-profesional-sanchez" ] ;
-     fhir:display [ fhir:v "Dr. Juan Pedro Sánchez Martínez" ]
-  ] ; # 
-  fhir:organization [
-     fhir:l <http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc> ;
-     fhir:reference [ fhir:v "Organization/uy-organizacion-abc" ] ;
-     fhir:display [ fhir:v "ABC" ]
-  ] ; # 
-  fhir:code ( [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "uy-rol-medicina-general-sanchez-abc"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/uy-practitioner-role" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/uy-practitioner-role>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Rol de Dr. Juan Pedro Sánchez Martínez en ABC</b></p><p>Rol: Médico general</p><p>Especialidad: medicina general</p><p>Fecha de inicio: 2018-03-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.sanchez@example.org</p></div>"
+  ] ;
+  fhir:PractitionerRole.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:PractitionerRole.period [
+     fhir:Period.start [ fhir:value "2018-03-01"^^xsd:date ]
+  ] ;
+  fhir:PractitionerRole.practitioner [
+     fhir:link <http://fhir.hcen.gub.uy/Practitioner/uy-profesional-sanchez> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/uy-profesional-sanchez" ] ;
+     fhir:Reference.display [ fhir:value "Dr. Juan Pedro Sánchez Martínez" ]
+  ] ;
+  fhir:PractitionerRole.organization [
+     fhir:link <http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc> ;
+     fhir:Reference.reference [ fhir:value "Organization/uy-organizacion-abc" ] ;
+     fhir:Reference.display [ fhir:value "ABC" ]
+  ] ;
+  fhir:PractitionerRole.code [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
        a sct:59058001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "59058001" ] ;
-       fhir:display [ fhir:v "médico general" ]
-     ] )
-  ] ) ; # 
-  fhir:specialty ( [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "59058001" ] ;
+       fhir:Coding.display [ fhir:value "Médico general" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.specialty [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
        a sct:394802001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "394802001" ] ;
-       fhir:display [ fhir:v "medicina general" ]
-     ] )
-  ] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 99 123 456" ] ;
-     fhir:use [ fhir:v "work" ]
-  ] [
-     fhir:system [ fhir:v "email" ] ;
-     fhir:value [ fhir:v "juan.sanchez@example.org" ] ;
-     fhir:use [ fhir:v "work" ]
-  ] ) . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "394802001" ] ;
+       fhir:Coding.display [ fhir:value "Medicina general" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.telecom [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 99 123 456" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ], [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "juan.sanchez@example.org" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/PractitionerRole/uy-rol-medicina-general-sanchez-abc.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

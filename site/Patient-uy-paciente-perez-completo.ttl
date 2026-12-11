@@ -1,7 +1,6 @@
 @prefix fhir: <http://hl7.org/fhir/> .
-@prefix loinc: <https://loinc.org/rdf/> .
+@prefix loinc: <http://loinc.org/rdf#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -10,328 +9,295 @@
 
 <http://fhir.hcen.gub.uy/Patient/uy-paciente-perez-completo> a fhir:Patient ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "uy-paciente-perez-completo"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/uy-patient"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/uy-patient>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez II</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Pasaporte: D1234567.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
+  fhir:Resource.id [ fhir:value "uy-paciente-perez-completo"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/uy-patient" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/uy-patient>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez II</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Pasaporte: D1234567.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
            a sct:446151000124109 ;
-           fhir:system [
-             fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-             fhir:l <http://snomed.info/sct>
-           ] ;
-           fhir:version [ fhir:v "http://snomed.info/sct/900000000000207008/version/20250201" ] ;
-           fhir:code [ fhir:v "446151000124109" ] ;
-           fhir:display [ fhir:v "Identifies as male gender" ]
-         ] )
+           fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+           fhir:Coding.code [ fhir:value "446151000124109" ] ;
+           fhir:Coding.display [ fhir:value "Identidad de género masculina" ]
+         ]
        ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-genderIdentity"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-genderIdentity>
-     ]
-  ] [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
+     ] ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-genderIdentity" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
            a loinc:LA29519-8 ;
-           fhir:system [
-             fhir:v "http://loinc.org"^^xsd:anyURI ;
-             fhir:l <http://loinc.org>
-           ] ;
-           fhir:code [ fhir:v "LA29519-8" ] ;
-           fhir:display [ fhir:v "she/her/her/hers/herself" ]
-         ] )
+           fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+           fhir:Coding.code [ fhir:value "LA29519-8" ] ;
+           fhir:Coding.display [ fhir:value "She/her/her/hers/herself" ]
+         ]
        ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-pronouns"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-pronouns>
-     ]
-  ] [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           fhir:system [
-             fhir:v "http://hl7.org/fhir/administrative-gender"^^xsd:anyURI ;
-             fhir:l <http://hl7.org/fhir/administrative-gender>
-           ] ;
-           fhir:code [ fhir:v "male" ] ;
-           fhir:display [ fhir:v "Male" ]
-         ] )
+     ] ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-pronouns" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://hl7.org/fhir/administrative-gender" ] ;
+           fhir:Coding.code [ fhir:value "male" ] ;
+           fhir:Coding.display [ fhir:value "Male" ]
+         ]
        ]
-     ] [
-       fhir:url [
-         fhir:v "type"^^xsd:anyURI ;
-         fhir:l fhir:type
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "type" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
            a loinc:76689-9 ;
-           fhir:system [
-             fhir:v "http://loinc.org"^^xsd:anyURI ;
-             fhir:l <http://loinc.org>
-           ] ;
-           fhir:code [ fhir:v "76689-9" ] ;
-           fhir:display [ fhir:v "Sex assigned at birth" ]
-         ] )
+           fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+           fhir:Coding.code [ fhir:value "76689-9" ] ;
+           fhir:Coding.display [ fhir:value "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:" ]
+         ]
        ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender>
+     ] ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender" ]
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "MR" ] ;
+         fhir:Coding.display [ fhir:value "Medical record number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://example.org/institucion/identificadores/pacientes" ] ;
+     fhir:Identifier.value [ fhir:value "MRN1234" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "NI" ] ;
+         fhir:Coding.display [ fhir:value "National unique individual identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.1.858.68909" ] ;
+     fhir:Identifier.value [ fhir:value "12345678" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PPN" ] ;
+         fhir:Coding.display [ fhir:value "Passport number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.858.68912" ] ;
+     fhir:Identifier.value [ fhir:value "D1234567" ] ;
+     fhir:Identifier.period [
+       fhir:Period.start [ fhir:value "2020-01-01"^^xsd:date ]
      ]
-  ] ) ; # 
-  fhir:identifier ( [
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "MR" ] ;
-         fhir:display [ fhir:v "Medical record number" ]
-       ] )
+  ] ;
+  fhir:Patient.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "Juan Carlos Pérez Rodríguez II" ] ;
+     fhir:HumanName.family [
+       fhir:value "Pérez Rodríguez" ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Pérez" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Rodríguez" ]
+       ]
      ] ;
-     fhir:system [
-       fhir:v "https://example.org/institucion/identificadores/pacientes"^^xsd:anyURI ;
-       fhir:l <https://example.org/institucion/identificadores/pacientes>
+     fhir:HumanName.given [
+       fhir:value "Juan" ;
+       fhir:index 0
+     ], [
+       fhir:value "Carlos" ;
+       fhir:index 1
      ] ;
-     fhir:value [ fhir:v "MRN1234" ]
-  ] [
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "NI" ] ;
-         fhir:display [ fhir:v "National unique individual identifier" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.1.858.68909"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.1.858.68909>
-     ] ;
-     fhir:value [ fhir:v "12345678" ]
-  ] [
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "PPN" ] ;
-         fhir:display [ fhir:v "Passport number" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.858.68912"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.858.68912>
-     ] ;
-     fhir:value [ fhir:v "D1234567" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2020-01-01"^^xsd:date ]
+     fhir:HumanName.suffix [
+       fhir:value "II" ;
+       fhir:index 0
      ]
-  ] ) ; # 
-  fhir:active [ fhir:v true] ; # 
-  fhir:name ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "Juan Carlos Pérez Rodríguez II" ] ;
-     fhir:family [
-       fhir:v "Pérez Rodríguez" ;
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Pérez"
+  ] ;
+  fhir:Patient.telecom [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 99 123 456" ] ;
+     fhir:ContactPoint.use [ fhir:value "mobile" ] ;
+     fhir:ContactPoint.period [
+       fhir:Period.start [ fhir:value "2018"^^xsd:gYear ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "juan.perez@example.com" ] ;
+     fhir:ContactPoint.use [ fhir:value "home" ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "male"] ;
+  fhir:Patient.birthDate [ fhir:value "1980-01-01"^^xsd:date] ;
+  fhir:Patient.deceasedBoolean [ fhir:value "false"^^xsd:boolean] ;
+  fhir:Patient.address [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "home" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.text [ fhir:value "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
+     fhir:Address.line [
+       fhir:value "Calle Falsa 1234" ;
+       fhir:index 0
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.district [ fhir:value "CIUDAD VIEJA" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.postalCode [ fhir:value "11000" ] ;
+     fhir:Address.country [ fhir:value "URY" ] ;
+     fhir:Address.period [
+       fhir:Period.start [ fhir:value "2015-01-01"^^xsd:date ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Address.use [ fhir:value "work" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.text [ fhir:value "Av. Italia 5678, POCITOS, MONTEVIDEO, Montevideo, URY" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Italia 5678" ;
+       fhir:index 0
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.district [ fhir:value "POCITOS" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.postalCode [ fhir:value "11300" ] ;
+     fhir:Address.country [ fhir:value "URY" ] ;
+     fhir:Address.period [
+       fhir:Period.start [ fhir:value "2020-01-01"^^xsd:date ]
+     ]
+  ] ;
+  fhir:Patient.maritalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus" ] ;
+       fhir:Coding.code [ fhir:value "M" ] ;
+       fhir:Coding.display [ fhir:value "Married" ]
+     ]
+  ] ;
+  fhir:Patient.multipleBirthBoolean [ fhir:value "false"^^xsd:boolean] ;
+  fhir:Patient.contact [
+     fhir:index 0 ;
+     fhir:Patient.contact.relationship [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0131" ] ;
+         fhir:Coding.code [ fhir:value "C" ] ;
+         fhir:Coding.display [ fhir:value "Emergency Contact" ]
+       ]
+     ] ;
+     fhir:Patient.contact.name [
+       fhir:HumanName.text [ fhir:value "María Fernández González" ] ;
+       fhir:HumanName.family [
+         fhir:value "Fernández González" ;
+         fhir:Element.extension [
+           fhir:index 0 ;
+           fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+           fhir:Extension.valueString [ fhir:value "Fernández" ]
+         ], [
+           fhir:index 1 ;
+           fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+           fhir:Extension.valueString [ fhir:value "González" ]
          ]
-       ] [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Rodríguez"
-         ]
-       ] )
-     ] ;
-     fhir:given ( [ fhir:v "Juan" ] [ fhir:v "Carlos" ] ) ;
-     fhir:suffix ( [ fhir:v "II" ] )
-  ] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 99 123 456" ] ;
-     fhir:use [ fhir:v "mobile" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2018"^^xsd:gYear ]
-     ]
-  ] [
-     fhir:system [ fhir:v "email" ] ;
-     fhir:value [ fhir:v "juan.perez@example.com" ] ;
-     fhir:use [ fhir:v "home" ]
-  ] ) ; # 
-  fhir:gender [ fhir:v "male"] ; # 
-  fhir:birthDate [ fhir:v "1980-01-01"^^xsd:date] ; # 
-  fhir:deceased [
-     a fhir:Boolean ;
-     fhir:v false
-  ] ; # 
-  fhir:address ( [
-     fhir:use [ fhir:v "home" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:text [ fhir:v "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
-     fhir:line ( [ fhir:v "Calle Falsa 1234" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:district [ fhir:v "CIUDAD VIEJA" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:postalCode [ fhir:v "11000" ] ;
-     fhir:country [ fhir:v "URY" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2015-01-01"^^xsd:date ]
-     ]
-  ] [
-     fhir:use [ fhir:v "work" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:text [ fhir:v "Av. Italia 5678, POCITOS, MONTEVIDEO, Montevideo, URY" ] ;
-     fhir:line ( [ fhir:v "Av. Italia 5678" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:district [ fhir:v "POCITOS" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:postalCode [ fhir:v "11300" ] ;
-     fhir:country [ fhir:v "URY" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2020-01-01"^^xsd:date ]
-     ]
-  ] ) ; # 
-  fhir:maritalStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/v3-MaritalStatus>
        ] ;
-       fhir:code [ fhir:v "M" ] ;
-       fhir:display [ fhir:v "Married" ]
-     ] )
-  ] ; # 
-  fhir:multipleBirth [
-     a fhir:Boolean ;
-     fhir:v false
-  ] ; # 
-  fhir:contact ( [
-     fhir:relationship ( [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0131"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0131>
-         ] ;
-         fhir:code [ fhir:v "C" ] ;
-         fhir:display [ fhir:v "Emergency Contact" ]
-       ] )
-     ] ) ;
-     fhir:name [
-       fhir:text [ fhir:v "María Fernández González" ] ;
-       fhir:family [
-         fhir:v "Fernández González" ;
-         fhir:extension ( [
-           fhir:url [
-             fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-             fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-           ] ;
-           fhir:value [
-             a fhir:String ;
-             fhir:v "Fernández"
-           ]
-         ] [
-           fhir:url [
-             fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-             fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-           ] ;
-           fhir:value [
-             a fhir:String ;
-             fhir:v "González"
-           ]
-         ] )
+       fhir:HumanName.given [
+         fhir:value "María" ;
+         fhir:index 0
+       ]
+     ] ;
+     fhir:Patient.contact.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "phone" ] ;
+       fhir:ContactPoint.value [ fhir:value "+598 99 654 321" ] ;
+       fhir:ContactPoint.use [ fhir:value "mobile" ]
+     ] ;
+     fhir:Patient.contact.address [
+       fhir:Address.use [ fhir:value "home" ] ;
+       fhir:Address.type [ fhir:value "physical" ] ;
+       fhir:Address.text [ fhir:value "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
+       fhir:Address.line [
+         fhir:value "Calle Falsa 1234" ;
+         fhir:index 0
        ] ;
-       fhir:given ( [ fhir:v "María" ] )
+       fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+       fhir:Address.district [ fhir:value "CIUDAD VIEJA" ] ;
+       fhir:Address.state [ fhir:value "Montevideo" ] ;
+       fhir:Address.postalCode [ fhir:value "11000" ] ;
+       fhir:Address.country [ fhir:value "URY" ]
      ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "phone" ] ;
-       fhir:value [ fhir:v "+598 99 654 321" ] ;
-       fhir:use [ fhir:v "mobile" ]
-     ] ) ;
-     fhir:address [
-       fhir:use [ fhir:v "home" ] ;
-       fhir:type [ fhir:v "physical" ] ;
-       fhir:text [ fhir:v "Calle Falsa 1234, CIUDAD VIEJA, MONTEVIDEO, Montevideo, URY" ] ;
-       fhir:line ( [ fhir:v "Calle Falsa 1234" ] ) ;
-       fhir:city [ fhir:v "MONTEVIDEO" ] ;
-       fhir:district [ fhir:v "CIUDAD VIEJA" ] ;
-       fhir:state [ fhir:v "Montevideo" ] ;
-       fhir:postalCode [ fhir:v "11000" ] ;
-       fhir:country [ fhir:v "URY" ]
+     fhir:Patient.contact.gender [ fhir:value "female" ]
+  ] ;
+  fhir:Patient.communication [
+     fhir:index 0 ;
+     fhir:Patient.communication.language [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "urn:ietf:bcp:47" ] ;
+         fhir:Coding.code [ fhir:value "es-UY" ] ;
+         fhir:Coding.display [ fhir:value "Español (Uruguay)" ]
+       ]
      ] ;
-     fhir:gender [ fhir:v "female" ]
-  ] ) ; # 
-  fhir:communication ( [
-     fhir:language [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "urn:ietf:bcp:47"^^xsd:anyURI ;
-           fhir:l <urn:ietf:bcp:47>
-         ] ;
-         fhir:code [ fhir:v "es-UY" ] ;
-         fhir:display [ fhir:v "Español (Uruguay)" ]
-       ] )
+     fhir:Patient.communication.preferred [ fhir:value "true"^^xsd:boolean ]
+  ] ;
+  fhir:Patient.generalPractitioner [
+     fhir:index 0 ;
+     fhir:link <http://fhir.hcen.gub.uy/Practitioner/uy-profesional-sanchez-completo> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/uy-profesional-sanchez-completo" ]
+  ] ;
+  fhir:Patient.managingOrganization [
+     fhir:link <http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc-completa> ;
+     fhir:Reference.reference [ fhir:value "Organization/uy-organizacion-abc-completa" ]
+  ] ;
+  fhir:Patient.link [
+     fhir:index 0 ;
+     fhir:Patient.link.other [
+       fhir:link <http://fhir.hcen.gub.uy/Patient/uy-paciente-perez> ;
+       fhir:Reference.reference [ fhir:value "Patient/uy-paciente-perez" ]
      ] ;
-     fhir:preferred [ fhir:v true ]
-  ] ) ; # 
-  fhir:generalPractitioner ( [
-     fhir:l <http://fhir.hcen.gub.uy/Practitioner/uy-profesional-sanchez-completo> ;
-     fhir:reference [ fhir:v "Practitioner/uy-profesional-sanchez-completo" ]
-  ] ) ; # 
-  fhir:managingOrganization [
-     fhir:l <http://fhir.hcen.gub.uy/Organization/uy-organizacion-abc-completa> ;
-     fhir:reference [ fhir:v "Organization/uy-organizacion-abc-completa" ]
-  ] ; # 
-  fhir:link ( [
-     fhir:other [
-       fhir:l <http://fhir.hcen.gub.uy/Patient/uy-paciente-perez> ;
-       fhir:reference [ fhir:v "Patient/uy-paciente-perez" ]
-     ] ;
-     fhir:type [ fhir:v "seealso" ]
-  ] ) . # 
+     fhir:Patient.link.type [ fhir:value "seealso" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Patient/uy-paciente-perez-completo.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,70 +7,138 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-diagnostico-consulta> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-diagnostico-consulta"] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-diagnostico-consulta</b></p><a name=\"vs-diagnostico-consulta\"> </a><a name=\"hcvs-diagnostico-consulta\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> version ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/27337007\">27337007</a></td><td>extrasístoles ventriculares unifocales</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/38341003\">38341003</a></td><td>hipertensión arterial (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/302866003\">302866003</a></td><td>hipoglicemia (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/235595009\">235595009</a></td><td>enfermedad por reflujo gastroesofágico (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/446221000\">446221000</a></td><td>insuficiencia cardíaca con fracción de eyección conservada (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/398057008\">398057008</a></td><td>cefalea de tipo tensional (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/4556007\">4556007</a></td><td>gastritis (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/413838009\">413838009</a></td><td>cardiopatía isquémica crónica (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/1381430004\">1381430004</a></td><td>angina de pecho sin obstrucción de arterias coronarias (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/1085006\">1085006</a></td><td>candidiasis de la vulva (trastorno)</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-diagnostico-consulta"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-diagnostico-consulta>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VSDiagnosticoConsulta"] ; # 
-  fhir:title [ fhir:v "Conjunto de Valores Diagnósticos"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Diagnósticos: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Dg)."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/5631000179106/version/20260615" ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "27337007" ] ;
-         fhir:display [ fhir:v "extrasístoles ventriculares unifocales" ]
-       ] [
-         fhir:code [ fhir:v "38341003" ] ;
-         fhir:display [ fhir:v "hipertensión arterial (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "302866003" ] ;
-         fhir:display [ fhir:v "hipoglicemia (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "235595009" ] ;
-         fhir:display [ fhir:v "enfermedad por reflujo gastroesofágico (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "446221000" ] ;
-         fhir:display [ fhir:v "insuficiencia cardíaca con fracción de eyección conservada (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "398057008" ] ;
-         fhir:display [ fhir:v "cefalea de tipo tensional (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "4556007" ] ;
-         fhir:display [ fhir:v "gastritis (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "413838009" ] ;
-         fhir:display [ fhir:v "cardiopatía isquémica crónica (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "1381430004" ] ;
-         fhir:display [ fhir:v "angina de pecho sin obstrucción de arterias coronarias (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "1085006" ] ;
-         fhir:display [ fhir:v "candidiasis de la vulva (trastorno)" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-diagnostico-consulta"] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-diagnostico-consulta</b></p><a name=\"vs-diagnostico-consulta\"> </a><a name=\"hcvs-diagnostico-consulta\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> versión ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/27337007\">27337007</a></td><td>Extrasístoles ventriculares unifocales</td></tr><tr><td><a href=\"http://snomed.info/id/38341003\">38341003</a></td><td>Hipertensión arterial</td></tr><tr><td><a href=\"http://snomed.info/id/302866003\">302866003</a></td><td>Hipoglicemia</td></tr><tr><td><a href=\"http://snomed.info/id/235595009\">235595009</a></td><td>Enfermedad por reflujo gastroesofágico</td></tr><tr><td><a href=\"http://snomed.info/id/446221000\">446221000</a></td><td>Insuficiencia cardíaca con fracción de eyección conservada</td></tr><tr><td><a href=\"http://snomed.info/id/398057008\">398057008</a></td><td>Cefalea de tipo tensional</td></tr><tr><td><a href=\"http://snomed.info/id/4556007\">4556007</a></td><td>Gastritis</td></tr><tr><td><a href=\"http://snomed.info/id/413838009\">413838009</a></td><td>Cardiopatía isquémica crónica</td></tr><tr><td><a href=\"http://snomed.info/id/1381430004\">1381430004</a></td><td>Angina de pecho sin obstrucción de arterias coronarias</td></tr><tr><td><a href=\"http://snomed.info/id/1085006\">1085006</a></td><td>Candidiasis de la vulva</td></tr><tr><td><a href=\"http://snomed.info/id/11987551000119108\">11987551000119108</a></td><td>Quemadura epidérmica de antebrazo derecho</td></tr><tr><td><a href=\"http://snomed.info/id/278862001\">278862001</a></td><td>Lumbalgia aguda</td></tr><tr><td><a href=\"http://snomed.info/id/367498001\">367498001</a></td><td>Rinitis alérgica estacional</td></tr><tr><td><a href=\"http://snomed.info/id/473460002\">473460002</a></td><td>Conjuntivitis alérgica</td></tr><tr><td><a href=\"http://snomed.info/id/111189002\">111189002</a></td><td>Dermatitis de contacto aguda</td></tr><tr><td><a href=\"http://snomed.info/id/1532007\">1532007</a></td><td>Faringitis viral</td></tr><tr><td><a href=\"http://snomed.info/id/65754002\">65754002</a></td><td>Dismenorrea primaria</td></tr><tr><td><a href=\"http://snomed.info/id/11833591000119105\">11833591000119105</a></td><td>Esguince de tobillo derecho</td></tr><tr><td><a href=\"http://snomed.info/id/30250000\">30250000</a></td><td>Otitis externa aguda</td></tr><tr><td><a href=\"http://snomed.info/id/236070005\">236070005</a></td><td>Estreñimiento simple</td></tr><tr><td><a href=\"http://snomed.info/id/68962001\">68962001</a></td><td>Mialgia</td></tr><tr><td><a href=\"http://snomed.info/id/402408009\">402408009</a></td><td>Urticaria aguda</td></tr><tr><td><a href=\"http://snomed.info/id/446096008\">446096008</a></td><td>Rinitis alérgica perenne</td></tr><tr><td><a href=\"http://snomed.info/id/1363606006\">1363606006</a></td><td>Tendinitis de codo</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-diagnostico-consulta"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VSDiagnosticoConsulta"] ;
+  fhir:ValueSet.title [ fhir:value "Conjunto de Valores Diagnósticos"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Diagnósticos: listado inicial de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Dg), no un catálogo exhaustivo ni un refset nacional aprobado. Su vinculación extensible en HCENDiagnostico permite otros códigos cuando ninguno de los conceptos incluidos representa el diagnóstico registrado."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "http://snomed.info/sct/5631000179106/version/20260615" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "27337007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Extrasístoles ventriculares unifocales" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "38341003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Hipertensión arterial" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "302866003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Hipoglicemia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "235595009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Enfermedad por reflujo gastroesofágico" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "446221000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Insuficiencia cardíaca con fracción de eyección conservada" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "398057008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Cefalea de tipo tensional" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4556007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Gastritis" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "413838009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Cardiopatía isquémica crónica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1381430004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Angina de pecho sin obstrucción de arterias coronarias" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1085006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Candidiasis de la vulva" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "11987551000119108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Quemadura epidérmica de antebrazo derecho" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "278862001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Lumbalgia aguda" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "367498001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Rinitis alérgica estacional" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "473460002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Conjuntivitis alérgica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "111189002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dermatitis de contacto aguda" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1532007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Faringitis viral" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "65754002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dismenorrea primaria" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "11833591000119105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Esguince de tobillo derecho" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "30250000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Otitis externa aguda" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "236070005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Estreñimiento simple" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "68962001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mialgia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "402408009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Urticaria aguda" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "446096008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Rinitis alérgica perenne" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1363606006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tendinitis de codo" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-diagnostico-consulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

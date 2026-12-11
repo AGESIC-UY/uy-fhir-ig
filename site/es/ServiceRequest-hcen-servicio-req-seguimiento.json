@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Fecha de próxima consulta: 02/09/2019. Próxima consulta: revisión a los 10 días. Referencia al alta: consulta de atención primaria.</p></div>"
   },
   "status" : "active",
   "intent" : "plan",
@@ -14,7 +15,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "390906007",
-      "display" : "Follow-up encounter"
+      "display" : "Encuentro para seguimiento"
     }]
   },
   "subject" : {

@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,446 +7,585 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-practice-setting> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-practice-setting"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-practice-setting</b></p><a name=\"vs-practice-setting\"> </a><a name=\"hcvs-practice-setting\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/272341000179102\">272341000179102</a></td><td>comité de tumores</td></tr><tr><td><a href=\"http://snomed.info/id/272611000179109\">272611000179109</a></td><td>heart team</td></tr><tr><td><a href=\"http://snomed.info/id/711332004\">711332004</a></td><td>servicio de alergología</td></tr><tr><td><a href=\"http://snomed.info/id/310001007\">310001007</a></td><td>servicio de anestesia</td></tr><tr><td><a href=\"http://snomed.info/id/247971000179108\">247971000179108</a></td><td>servicio de atención al adolescente</td></tr><tr><td><a href=\"http://snomed.info/id/789718008\">789718008</a></td><td>servicio de cardiología</td></tr><tr><td><a href=\"http://snomed.info/id/789717003\">789717003</a></td><td>servicio de cardiología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310142007\">310142007</a></td><td>servicio de cirugía cardíaca</td></tr><tr><td><a href=\"http://snomed.info/id/310156009\">310156009</a></td><td>servicio de cirugía general</td></tr><tr><td><a href=\"http://snomed.info/id/788008002\">788008002</a></td><td>servicio de cirugía oral y maxilofacial</td></tr><tr><td><a href=\"http://snomed.info/id/310163009\">310163009</a></td><td>servicio de cirugía pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310164003\">310164003</a></td><td>servicio de cirugía plástica</td></tr><tr><td><a href=\"http://snomed.info/id/310141000\">310141000</a></td><td>servicio de cirugía torácica</td></tr><tr><td><a href=\"http://snomed.info/id/310168000\">310168000</a></td><td>servicio de cirugía vascular</td></tr><tr><td><a href=\"http://snomed.info/id/4111000179109\">4111000179109</a></td><td>servicio de cosmetologia médica</td></tr><tr><td><a href=\"http://snomed.info/id/310073009\">310073009</a></td><td>servicio de cuidados paliativos</td></tr><tr><td><a href=\"http://snomed.info/id/272191000179108\">272191000179108</a></td><td>servicio de cuidados paliativos pediátricos</td></tr><tr><td><a href=\"http://snomed.info/id/700241009\">700241009</a></td><td>servicio de dermatología</td></tr><tr><td><a href=\"http://snomed.info/id/1280011000\">1280011000</a></td><td>servicio de dermatología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/243721000179102\">243721000179102</a></td><td>servicio de diabetología</td></tr><tr><td><a href=\"http://snomed.info/id/4471000179107\">4471000179107</a></td><td>servicio de diabetología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/700434000\">700434000</a></td><td>servicio de endocrinología</td></tr><tr><td><a href=\"http://snomed.info/id/3761000175103\">3761000175103</a></td><td>servicio de endocrinología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708170008\">708170008</a></td><td>servicio de enfermería</td></tr><tr><td><a href=\"http://snomed.info/id/700436003\">700436003</a></td><td>servicio de farmacología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/722140001\">722140001</a></td><td>servicio de fisioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/310101009\">310101009</a></td><td>servicio de fonoaudiología</td></tr><tr><td><a href=\"http://snomed.info/id/310104001\">310104001</a></td><td>servicio de fonoaudiología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/700433006\">700433006</a></td><td>servicio de gastroenterología</td></tr><tr><td><a href=\"http://snomed.info/id/3771000175106\">3771000175106</a></td><td>servicio de gastroenterología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/1304105009\">1304105009</a></td><td>servicio de genética</td></tr><tr><td><a href=\"http://snomed.info/id/3531000175102\">3531000175102</a></td><td>servicio de geriatría</td></tr><tr><td><a href=\"http://snomed.info/id/310060005\">310060005</a></td><td>servicio de ginecotocología</td></tr><tr><td><a href=\"http://snomed.info/id/708196005\">708196005</a></td><td>servicio de hematología</td></tr><tr><td><a href=\"http://snomed.info/id/897188002\">897188002</a></td><td>servicio de hematología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/3831000179106\">3831000179106</a></td><td>servicio de hemato-oncología</td></tr><tr><td><a href=\"http://snomed.info/id/1343445000\">1343445000</a></td><td>servicio de hemato-oncología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4531000179106\">4531000179106</a></td><td>servicio de hemoterapia y medicina transfusional</td></tr><tr><td><a href=\"http://snomed.info/id/23901000087101\">23901000087101</a></td><td>servicio de hepatología</td></tr><tr><td><a href=\"http://snomed.info/id/3861000179102\">3861000179102</a></td><td>servicio de infectología</td></tr><tr><td><a href=\"http://snomed.info/id/3781000175109\">3781000175109</a></td><td>servicio de infectología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708190004\">708190004</a></td><td>servicio de inmunología</td></tr><tr><td><a href=\"http://snomed.info/id/4291000179105\">4291000179105</a></td><td>servicio de internación domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/259861000179102\">259861000179102</a></td><td>servicio de mastología</td></tr><tr><td><a href=\"http://snomed.info/id/2351000175106\">2351000175106</a></td><td>servicio de medicina del deporte</td></tr><tr><td><a href=\"http://snomed.info/id/225491000179106\">225491000179106</a></td><td>servicio de medicina familiar y comunitaria</td></tr><tr><td><a href=\"http://snomed.info/id/700232004\">700232004</a></td><td>servicio de medicina general</td></tr><tr><td><a href=\"http://snomed.info/id/310032008\">310032008</a></td><td>servicio de medicina intensiva</td></tr><tr><td><a href=\"http://snomed.info/id/741073001\">741073001</a></td><td>servicio de medicina intensiva neonatal</td></tr><tr><td><a href=\"http://snomed.info/id/3901000179108\">3901000179108</a></td><td>servicio de medicina intensiva neonatal y pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310034009\">310034009</a></td><td>servicio de medicina intensiva pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/792848000\">792848000</a></td><td>servicio de medicina interna</td></tr><tr><td><a href=\"http://snomed.info/id/3921000179100\">3921000179100</a></td><td>servicio de medicina interna pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/722393008\">722393008</a></td><td>servicio de medicina legal</td></tr><tr><td><a href=\"http://snomed.info/id/278032008\">278032008</a></td><td>servicio de medicina preventiva</td></tr><tr><td><a href=\"http://snomed.info/id/788003006\">788003006</a></td><td>servicio de nefrología</td></tr><tr><td><a href=\"http://snomed.info/id/3791000175107\">3791000175107</a></td><td>servicio de nefrología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/3961000179107\">3961000179107</a></td><td>servicio de neonatología</td></tr><tr><td><a href=\"http://snomed.info/id/225421000179108\">225421000179108</a></td><td>servicio de neumología</td></tr><tr><td><a href=\"http://snomed.info/id/3981000179104\">3981000179104</a></td><td>servicio de neumología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310159002\">310159002</a></td><td>servicio de neurocirugía</td></tr><tr><td><a href=\"http://snomed.info/id/830149003\">830149003</a></td><td>servicio de neurofisiología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/788005004\">788005004</a></td><td>servicio de neurología</td></tr><tr><td><a href=\"http://snomed.info/id/310068003\">310068003</a></td><td>servicio de neuropediatría</td></tr><tr><td><a href=\"http://snomed.info/id/722176000\">722176000</a></td><td>servicio de odontología</td></tr><tr><td><a href=\"http://snomed.info/id/4031000179101\">4031000179101</a></td><td>servicio de odontología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310160007\">310160007</a></td><td>servicio de oftalmología</td></tr><tr><td><a href=\"http://snomed.info/id/4451000179104\">4451000179104</a></td><td>servicio de oftalmología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/262741000179109\">262741000179109</a></td><td>servicio de oncofertilidad</td></tr><tr><td><a href=\"http://snomed.info/id/310022001\">310022001</a></td><td>servicio de oncología médica</td></tr><tr><td><a href=\"http://snomed.info/id/788123009\">788123009</a></td><td>servicio de oncología radioterápica</td></tr><tr><td><a href=\"http://snomed.info/id/310149003\">310149003</a></td><td>servicio de otorrinolaringología</td></tr><tr><td><a href=\"http://snomed.info/id/789716007\">789716007</a></td><td>servicio de otorrinolaringología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/231981000179101\">231981000179101</a></td><td>servicio de parasitología y micología</td></tr><tr><td><a href=\"http://snomed.info/id/310066004\">310066004</a></td><td>servicio de pediatría</td></tr><tr><td><a href=\"http://snomed.info/id/310087009\">310087009</a></td><td>servicio de podología</td></tr><tr><td><a href=\"http://snomed.info/id/4051000179107\">4051000179107</a></td><td>servicio de podología para diabéticos</td></tr><tr><td><a href=\"http://snomed.info/id/310123008\">310123008</a></td><td>servicio de psicología</td></tr><tr><td><a href=\"http://snomed.info/id/227591000179101\">227591000179101</a></td><td>servicio de psicología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4061000179105\">4061000179105</a></td><td>servicio de psicomotricidad</td></tr><tr><td><a href=\"http://snomed.info/id/260931000179104\">260931000179104</a></td><td>servicio de psicopedagogía</td></tr><tr><td><a href=\"http://snomed.info/id/310116007\">310116007</a></td><td>servicio de psiquiatría</td></tr><tr><td><a href=\"http://snomed.info/id/221000179108\">221000179108</a></td><td>servicio de psiquiatría adolescente</td></tr><tr><td><a href=\"http://snomed.info/id/241000179102\">241000179102</a></td><td>servicio de psiquiatría pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/773558007\">773558007</a></td><td>servicio de rehabilitación y medicina física</td></tr><tr><td><a href=\"http://snomed.info/id/3621000175101\">3621000175101</a></td><td>servicio de reumatología</td></tr><tr><td><a href=\"http://snomed.info/id/789714005\">789714005</a></td><td>servicio de reumatología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/270271000179102\">270271000179102</a></td><td>servicio de salud ocupacional</td></tr><tr><td><a href=\"http://snomed.info/id/270401000179108\">270401000179108</a></td><td>servicio de salud sexual y reproductiva</td></tr><tr><td><a href=\"http://snomed.info/id/708191000\">708191000</a></td><td>servicio de toxicología</td></tr><tr><td><a href=\"http://snomed.info/id/310071006\">310071006</a></td><td>servicio de tratamiento del dolor</td></tr><tr><td><a href=\"http://snomed.info/id/4101000179107\">4101000179107</a></td><td>servicio de traumatología y ortopedia</td></tr><tr><td><a href=\"http://snomed.info/id/249221000179107\">249221000179107</a></td><td>servicio de traumatología y ortopedia pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310167005\">310167005</a></td><td>servicio de urología</td></tr><tr><td><a href=\"http://snomed.info/id/1231394008\">1231394008</a></td><td>servicio de urología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/259771000179104\">259771000179104</a></td><td>servicio de violencia de género</td></tr><tr><td><a href=\"http://snomed.info/id/261781000179106\">261781000179106</a></td><td>unidad de accidentes cerebrovasculares</td></tr><tr><td><a href=\"http://snomed.info/id/261771000179109\">261771000179109</a></td><td>unidad de cuidados cardiológicos</td></tr><tr><td><a href=\"http://snomed.info/id/261801000179107\">261801000179107</a></td><td>unidad de cuidados neuroquirúrgicos</td></tr><tr><td><a href=\"http://snomed.info/id/261791000179108\">261791000179108</a></td><td>unidad de quemados</td></tr><tr><td><a href=\"http://snomed.info/id/262431000179108\">262431000179108</a></td><td>unidad de quemados y rehabilitación pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/261811000179109\">261811000179109</a></td><td>unidad de trasplante de médula ósea</td></tr><tr><td><a href=\"http://snomed.info/id/261821000179104\">261821000179104</a></td><td>unidad de trasplante de órgano sólido</td></tr><tr><td><a href=\"http://snomed.info/id/227541000179105\">227541000179105</a></td><td>servicio de administración sanitaria</td></tr><tr><td><a href=\"http://snomed.info/id/4151000179108\">4151000179108</a></td><td>servicio de vacunaciones</td></tr><tr><td><a href=\"http://snomed.info/id/278331000179107\">278331000179107</a></td><td>comité de recepción en salud mental</td></tr><tr><td><a href=\"http://snomed.info/id/408458006\">408458006</a></td><td>equipo multidisciplinario de especialistas</td></tr><tr><td><a href=\"http://snomed.info/id/254561000179104\">254561000179104</a></td><td>servicio de acupuntura</td></tr><tr><td><a href=\"http://snomed.info/id/371000179103\">371000179103</a></td><td>servicio de andrología</td></tr><tr><td><a href=\"http://snomed.info/id/246571000179101\">246571000179101</a></td><td>servicio de cesación de tabaquismo</td></tr><tr><td><a href=\"http://snomed.info/id/733459009\">733459009</a></td><td>servicio de rehabilitación cardíaca</td></tr><tr><td><a href=\"http://snomed.info/id/225501000179101\">225501000179101</a></td><td>servicio social</td></tr><tr><td><a href=\"http://snomed.info/id/310029005\">310029005</a></td><td>servicio de atención domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/4871000179105\">4871000179105</a></td><td>servicio de emergencia centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/222671000179101\">222671000179101</a></td><td>servicio de emergencia centralizada pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4881000179107\">4881000179107</a></td><td>servicio de emergencia no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/227561000179106\">227561000179106</a></td><td>servicio de emergencia no centralizada pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708183009\">708183009</a></td><td>servicio de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/3851000179100\">3851000179100</a></td><td>servicio de imagenología</td></tr><tr><td><a href=\"http://snomed.info/id/310169008\">310169008</a></td><td>servicio de ecografía</td></tr><tr><td><a href=\"http://snomed.info/id/310125001\">310125001</a></td><td>servicio de radiología</td></tr><tr><td><a href=\"http://snomed.info/id/788009005\">788009005</a></td><td>servicio de medicina nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/310127009\">310127009</a></td><td>servicio de resonancia magnética nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/310128004\">310128004</a></td><td>servicio de tomografía computarizada</td></tr><tr><td><a href=\"http://snomed.info/id/708179009\">708179009</a></td><td>servicio de biología molecular</td></tr><tr><td><a href=\"http://snomed.info/id/310076001\">310076001</a></td><td>servicio de bioquímica clínica</td></tr><tr><td><a href=\"http://snomed.info/id/310200001\">310200001</a></td><td>servicio de citología</td></tr><tr><td><a href=\"http://snomed.info/id/3881000179105\">3881000179105</a></td><td>servicio de laboratorio</td></tr><tr><td><a href=\"http://snomed.info/id/788006003\">788006003</a></td><td>servicio de laboratorio de genética</td></tr><tr><td><a href=\"http://snomed.info/id/310078000\">310078000</a></td><td>servicio de microbiología médica</td></tr><tr><td><a href=\"http://snomed.info/id/278891000179102\">278891000179102</a></td><td>servicio de hospital de día</td></tr><tr><td><a href=\"http://snomed.info/id/310030000\">310030000</a></td><td>servicio de endoscopía</td></tr><tr><td><a href=\"http://snomed.info/id/310023006\">310023006</a></td><td>servicio de radioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/310024000\">310024000</a></td><td>servicio de colposcopía</td></tr><tr><td><a href=\"http://snomed.info/id/259901000179108\">259901000179108</a></td><td>servicio de neumocardiología</td></tr><tr><td><a href=\"http://snomed.info/id/261761000179103\">261761000179103</a></td><td>servicio de cuidados básicos</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-practice-setting"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-practice-setting>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VSpracticeSetting"] ; # 
-  fhir:title [ fhir:v "EJE 3 — Servicio médico del documento"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Servicio médico del documento según la hoja ValueSets de la especificación nacional."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "272341000179102" ] ;
-         fhir:display [ fhir:v "comité de tumores" ]
-       ] [
-         fhir:code [ fhir:v "272611000179109" ] ;
-         fhir:display [ fhir:v "heart team" ]
-       ] [
-         fhir:code [ fhir:v "711332004" ] ;
-         fhir:display [ fhir:v "servicio de alergología" ]
-       ] [
-         fhir:code [ fhir:v "310001007" ] ;
-         fhir:display [ fhir:v "servicio de anestesia" ]
-       ] [
-         fhir:code [ fhir:v "247971000179108" ] ;
-         fhir:display [ fhir:v "servicio de atención al adolescente" ]
-       ] [
-         fhir:code [ fhir:v "789718008" ] ;
-         fhir:display [ fhir:v "servicio de cardiología" ]
-       ] [
-         fhir:code [ fhir:v "789717003" ] ;
-         fhir:display [ fhir:v "servicio de cardiología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310142007" ] ;
-         fhir:display [ fhir:v "servicio de cirugía cardíaca" ]
-       ] [
-         fhir:code [ fhir:v "310156009" ] ;
-         fhir:display [ fhir:v "servicio de cirugía general" ]
-       ] [
-         fhir:code [ fhir:v "788008002" ] ;
-         fhir:display [ fhir:v "servicio de cirugía oral y maxilofacial" ]
-       ] [
-         fhir:code [ fhir:v "310163009" ] ;
-         fhir:display [ fhir:v "servicio de cirugía pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310164003" ] ;
-         fhir:display [ fhir:v "servicio de cirugía plástica" ]
-       ] [
-         fhir:code [ fhir:v "310141000" ] ;
-         fhir:display [ fhir:v "servicio de cirugía torácica" ]
-       ] [
-         fhir:code [ fhir:v "310168000" ] ;
-         fhir:display [ fhir:v "servicio de cirugía vascular" ]
-       ] [
-         fhir:code [ fhir:v "4111000179109" ] ;
-         fhir:display [ fhir:v "servicio de cosmetologia médica" ]
-       ] [
-         fhir:code [ fhir:v "310073009" ] ;
-         fhir:display [ fhir:v "servicio de cuidados paliativos" ]
-       ] [
-         fhir:code [ fhir:v "272191000179108" ] ;
-         fhir:display [ fhir:v "servicio de cuidados paliativos pediátricos" ]
-       ] [
-         fhir:code [ fhir:v "700241009" ] ;
-         fhir:display [ fhir:v "servicio de dermatología" ]
-       ] [
-         fhir:code [ fhir:v "1280011000" ] ;
-         fhir:display [ fhir:v "servicio de dermatología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "243721000179102" ] ;
-         fhir:display [ fhir:v "servicio de diabetología" ]
-       ] [
-         fhir:code [ fhir:v "4471000179107" ] ;
-         fhir:display [ fhir:v "servicio de diabetología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "700434000" ] ;
-         fhir:display [ fhir:v "servicio de endocrinología" ]
-       ] [
-         fhir:code [ fhir:v "3761000175103" ] ;
-         fhir:display [ fhir:v "servicio de endocrinología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "708170008" ] ;
-         fhir:display [ fhir:v "servicio de enfermería" ]
-       ] [
-         fhir:code [ fhir:v "700436003" ] ;
-         fhir:display [ fhir:v "servicio de farmacología clínica" ]
-       ] [
-         fhir:code [ fhir:v "722140001" ] ;
-         fhir:display [ fhir:v "servicio de fisioterapia" ]
-       ] [
-         fhir:code [ fhir:v "310101009" ] ;
-         fhir:display [ fhir:v "servicio de fonoaudiología" ]
-       ] [
-         fhir:code [ fhir:v "310104001" ] ;
-         fhir:display [ fhir:v "servicio de fonoaudiología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "700433006" ] ;
-         fhir:display [ fhir:v "servicio de gastroenterología" ]
-       ] [
-         fhir:code [ fhir:v "3771000175106" ] ;
-         fhir:display [ fhir:v "servicio de gastroenterología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "1304105009" ] ;
-         fhir:display [ fhir:v "servicio de genética" ]
-       ] [
-         fhir:code [ fhir:v "3531000175102" ] ;
-         fhir:display [ fhir:v "servicio de geriatría" ]
-       ] [
-         fhir:code [ fhir:v "310060005" ] ;
-         fhir:display [ fhir:v "servicio de ginecotocología" ]
-       ] [
-         fhir:code [ fhir:v "708196005" ] ;
-         fhir:display [ fhir:v "servicio de hematología" ]
-       ] [
-         fhir:code [ fhir:v "897188002" ] ;
-         fhir:display [ fhir:v "servicio de hematología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "3831000179106" ] ;
-         fhir:display [ fhir:v "servicio de hemato-oncología" ]
-       ] [
-         fhir:code [ fhir:v "1343445000" ] ;
-         fhir:display [ fhir:v "servicio de hemato-oncología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "4531000179106" ] ;
-         fhir:display [ fhir:v "servicio de hemoterapia y medicina transfusional" ]
-       ] [
-         fhir:code [ fhir:v "23901000087101" ] ;
-         fhir:display [ fhir:v "servicio de hepatología" ]
-       ] [
-         fhir:code [ fhir:v "3861000179102" ] ;
-         fhir:display [ fhir:v "servicio de infectología" ]
-       ] [
-         fhir:code [ fhir:v "3781000175109" ] ;
-         fhir:display [ fhir:v "servicio de infectología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "708190004" ] ;
-         fhir:display [ fhir:v "servicio de inmunología" ]
-       ] [
-         fhir:code [ fhir:v "4291000179105" ] ;
-         fhir:display [ fhir:v "servicio de internación domiciliaria" ]
-       ] [
-         fhir:code [ fhir:v "259861000179102" ] ;
-         fhir:display [ fhir:v "servicio de mastología" ]
-       ] [
-         fhir:code [ fhir:v "2351000175106" ] ;
-         fhir:display [ fhir:v "servicio de medicina del deporte" ]
-       ] [
-         fhir:code [ fhir:v "225491000179106" ] ;
-         fhir:display [ fhir:v "servicio de medicina familiar y comunitaria" ]
-       ] [
-         fhir:code [ fhir:v "700232004" ] ;
-         fhir:display [ fhir:v "servicio de medicina general" ]
-       ] [
-         fhir:code [ fhir:v "310032008" ] ;
-         fhir:display [ fhir:v "servicio de medicina intensiva" ]
-       ] [
-         fhir:code [ fhir:v "741073001" ] ;
-         fhir:display [ fhir:v "servicio de medicina intensiva neonatal" ]
-       ] [
-         fhir:code [ fhir:v "3901000179108" ] ;
-         fhir:display [ fhir:v "servicio de medicina intensiva neonatal y pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310034009" ] ;
-         fhir:display [ fhir:v "servicio de medicina intensiva pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "792848000" ] ;
-         fhir:display [ fhir:v "servicio de medicina interna" ]
-       ] [
-         fhir:code [ fhir:v "3921000179100" ] ;
-         fhir:display [ fhir:v "servicio de medicina interna pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "722393008" ] ;
-         fhir:display [ fhir:v "servicio de medicina legal" ]
-       ] [
-         fhir:code [ fhir:v "278032008" ] ;
-         fhir:display [ fhir:v "servicio de medicina preventiva" ]
-       ] [
-         fhir:code [ fhir:v "788003006" ] ;
-         fhir:display [ fhir:v "servicio de nefrología" ]
-       ] [
-         fhir:code [ fhir:v "3791000175107" ] ;
-         fhir:display [ fhir:v "servicio de nefrología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "3961000179107" ] ;
-         fhir:display [ fhir:v "servicio de neonatología" ]
-       ] [
-         fhir:code [ fhir:v "225421000179108" ] ;
-         fhir:display [ fhir:v "servicio de neumología" ]
-       ] [
-         fhir:code [ fhir:v "3981000179104" ] ;
-         fhir:display [ fhir:v "servicio de neumología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310159002" ] ;
-         fhir:display [ fhir:v "servicio de neurocirugía" ]
-       ] [
-         fhir:code [ fhir:v "830149003" ] ;
-         fhir:display [ fhir:v "servicio de neurofisiología clínica" ]
-       ] [
-         fhir:code [ fhir:v "788005004" ] ;
-         fhir:display [ fhir:v "servicio de neurología" ]
-       ] [
-         fhir:code [ fhir:v "310068003" ] ;
-         fhir:display [ fhir:v "servicio de neuropediatría" ]
-       ] [
-         fhir:code [ fhir:v "722176000" ] ;
-         fhir:display [ fhir:v "servicio de odontología" ]
-       ] [
-         fhir:code [ fhir:v "4031000179101" ] ;
-         fhir:display [ fhir:v "servicio de odontología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310160007" ] ;
-         fhir:display [ fhir:v "servicio de oftalmología" ]
-       ] [
-         fhir:code [ fhir:v "4451000179104" ] ;
-         fhir:display [ fhir:v "servicio de oftalmología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "262741000179109" ] ;
-         fhir:display [ fhir:v "servicio de oncofertilidad" ]
-       ] [
-         fhir:code [ fhir:v "310022001" ] ;
-         fhir:display [ fhir:v "servicio de oncología médica" ]
-       ] [
-         fhir:code [ fhir:v "788123009" ] ;
-         fhir:display [ fhir:v "servicio de oncología radioterápica" ]
-       ] [
-         fhir:code [ fhir:v "310149003" ] ;
-         fhir:display [ fhir:v "servicio de otorrinolaringología" ]
-       ] [
-         fhir:code [ fhir:v "789716007" ] ;
-         fhir:display [ fhir:v "servicio de otorrinolaringología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "231981000179101" ] ;
-         fhir:display [ fhir:v "servicio de parasitología y micología" ]
-       ] [
-         fhir:code [ fhir:v "310066004" ] ;
-         fhir:display [ fhir:v "servicio de pediatría" ]
-       ] [
-         fhir:code [ fhir:v "310087009" ] ;
-         fhir:display [ fhir:v "servicio de podología" ]
-       ] [
-         fhir:code [ fhir:v "4051000179107" ] ;
-         fhir:display [ fhir:v "servicio de podología para diabéticos" ]
-       ] [
-         fhir:code [ fhir:v "310123008" ] ;
-         fhir:display [ fhir:v "servicio de psicología" ]
-       ] [
-         fhir:code [ fhir:v "227591000179101" ] ;
-         fhir:display [ fhir:v "servicio de psicología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "4061000179105" ] ;
-         fhir:display [ fhir:v "servicio de psicomotricidad" ]
-       ] [
-         fhir:code [ fhir:v "260931000179104" ] ;
-         fhir:display [ fhir:v "servicio de psicopedagogía" ]
-       ] [
-         fhir:code [ fhir:v "310116007" ] ;
-         fhir:display [ fhir:v "servicio de psiquiatría" ]
-       ] [
-         fhir:code [ fhir:v "221000179108" ] ;
-         fhir:display [ fhir:v "servicio de psiquiatría adolescente" ]
-       ] [
-         fhir:code [ fhir:v "241000179102" ] ;
-         fhir:display [ fhir:v "servicio de psiquiatría pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "773558007" ] ;
-         fhir:display [ fhir:v "servicio de rehabilitación y medicina física" ]
-       ] [
-         fhir:code [ fhir:v "3621000175101" ] ;
-         fhir:display [ fhir:v "servicio de reumatología" ]
-       ] [
-         fhir:code [ fhir:v "789714005" ] ;
-         fhir:display [ fhir:v "servicio de reumatología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "270271000179102" ] ;
-         fhir:display [ fhir:v "servicio de salud ocupacional" ]
-       ] [
-         fhir:code [ fhir:v "270401000179108" ] ;
-         fhir:display [ fhir:v "servicio de salud sexual y reproductiva" ]
-       ] [
-         fhir:code [ fhir:v "708191000" ] ;
-         fhir:display [ fhir:v "servicio de toxicología" ]
-       ] [
-         fhir:code [ fhir:v "310071006" ] ;
-         fhir:display [ fhir:v "servicio de tratamiento del dolor" ]
-       ] [
-         fhir:code [ fhir:v "4101000179107" ] ;
-         fhir:display [ fhir:v "servicio de traumatología y ortopedia" ]
-       ] [
-         fhir:code [ fhir:v "249221000179107" ] ;
-         fhir:display [ fhir:v "servicio de traumatología y ortopedia pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "310167005" ] ;
-         fhir:display [ fhir:v "servicio de urología" ]
-       ] [
-         fhir:code [ fhir:v "1231394008" ] ;
-         fhir:display [ fhir:v "servicio de urología pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "259771000179104" ] ;
-         fhir:display [ fhir:v "servicio de violencia de género" ]
-       ] [
-         fhir:code [ fhir:v "261781000179106" ] ;
-         fhir:display [ fhir:v "unidad de accidentes cerebrovasculares" ]
-       ] [
-         fhir:code [ fhir:v "261771000179109" ] ;
-         fhir:display [ fhir:v "unidad de cuidados cardiológicos" ]
-       ] [
-         fhir:code [ fhir:v "261801000179107" ] ;
-         fhir:display [ fhir:v "unidad de cuidados neuroquirúrgicos" ]
-       ] [
-         fhir:code [ fhir:v "261791000179108" ] ;
-         fhir:display [ fhir:v "unidad de quemados" ]
-       ] [
-         fhir:code [ fhir:v "262431000179108" ] ;
-         fhir:display [ fhir:v "unidad de quemados y rehabilitación pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "261811000179109" ] ;
-         fhir:display [ fhir:v "unidad de trasplante de médula ósea" ]
-       ] [
-         fhir:code [ fhir:v "261821000179104" ] ;
-         fhir:display [ fhir:v "unidad de trasplante de órgano sólido" ]
-       ] [
-         fhir:code [ fhir:v "227541000179105" ] ;
-         fhir:display [ fhir:v "servicio de administración sanitaria" ]
-       ] [
-         fhir:code [ fhir:v "4151000179108" ] ;
-         fhir:display [ fhir:v "servicio de vacunaciones" ]
-       ] [
-         fhir:code [ fhir:v "278331000179107" ] ;
-         fhir:display [ fhir:v "comité de recepción en salud mental" ]
-       ] [
-         fhir:code [ fhir:v "408458006" ] ;
-         fhir:display [ fhir:v "equipo multidisciplinario de especialistas" ]
-       ] [
-         fhir:code [ fhir:v "254561000179104" ] ;
-         fhir:display [ fhir:v "servicio de acupuntura" ]
-       ] [
-         fhir:code [ fhir:v "371000179103" ] ;
-         fhir:display [ fhir:v "servicio de andrología" ]
-       ] [
-         fhir:code [ fhir:v "246571000179101" ] ;
-         fhir:display [ fhir:v "servicio de cesación de tabaquismo" ]
-       ] [
-         fhir:code [ fhir:v "733459009" ] ;
-         fhir:display [ fhir:v "servicio de rehabilitación cardíaca" ]
-       ] [
-         fhir:code [ fhir:v "225501000179101" ] ;
-         fhir:display [ fhir:v "servicio social" ]
-       ] [
-         fhir:code [ fhir:v "310029005" ] ;
-         fhir:display [ fhir:v "servicio de atención domiciliaria" ]
-       ] [
-         fhir:code [ fhir:v "4871000179105" ] ;
-         fhir:display [ fhir:v "servicio de emergencia centralizada" ]
-       ] [
-         fhir:code [ fhir:v "222671000179101" ] ;
-         fhir:display [ fhir:v "servicio de emergencia centralizada pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "4881000179107" ] ;
-         fhir:display [ fhir:v "servicio de emergencia no centralizada" ]
-       ] [
-         fhir:code [ fhir:v "227561000179106" ] ;
-         fhir:display [ fhir:v "servicio de emergencia no centralizada pediátrica" ]
-       ] [
-         fhir:code [ fhir:v "708183009" ] ;
-         fhir:display [ fhir:v "servicio de anatomía patológica" ]
-       ] [
-         fhir:code [ fhir:v "3851000179100" ] ;
-         fhir:display [ fhir:v "servicio de imagenología" ]
-       ] [
-         fhir:code [ fhir:v "310169008" ] ;
-         fhir:display [ fhir:v "servicio de ecografía" ]
-       ] [
-         fhir:code [ fhir:v "310125001" ] ;
-         fhir:display [ fhir:v "servicio de radiología" ]
-       ] [
-         fhir:code [ fhir:v "788009005" ] ;
-         fhir:display [ fhir:v "servicio de medicina nuclear" ]
-       ] [
-         fhir:code [ fhir:v "310127009" ] ;
-         fhir:display [ fhir:v "servicio de resonancia magnética nuclear" ]
-       ] [
-         fhir:code [ fhir:v "310128004" ] ;
-         fhir:display [ fhir:v "servicio de tomografía computarizada" ]
-       ] [
-         fhir:code [ fhir:v "708179009" ] ;
-         fhir:display [ fhir:v "servicio de biología molecular" ]
-       ] [
-         fhir:code [ fhir:v "310076001" ] ;
-         fhir:display [ fhir:v "servicio de bioquímica clínica" ]
-       ] [
-         fhir:code [ fhir:v "310200001" ] ;
-         fhir:display [ fhir:v "servicio de citología" ]
-       ] [
-         fhir:code [ fhir:v "3881000179105" ] ;
-         fhir:display [ fhir:v "servicio de laboratorio" ]
-       ] [
-         fhir:code [ fhir:v "788006003" ] ;
-         fhir:display [ fhir:v "servicio de laboratorio de genética" ]
-       ] [
-         fhir:code [ fhir:v "310078000" ] ;
-         fhir:display [ fhir:v "servicio de microbiología médica" ]
-       ] [
-         fhir:code [ fhir:v "278891000179102" ] ;
-         fhir:display [ fhir:v "servicio de hospital de día" ]
-       ] [
-         fhir:code [ fhir:v "310030000" ] ;
-         fhir:display [ fhir:v "servicio de endoscopía" ]
-       ] [
-         fhir:code [ fhir:v "310023006" ] ;
-         fhir:display [ fhir:v "servicio de radioterapia" ]
-       ] [
-         fhir:code [ fhir:v "310024000" ] ;
-         fhir:display [ fhir:v "servicio de colposcopía" ]
-       ] [
-         fhir:code [ fhir:v "259901000179108" ] ;
-         fhir:display [ fhir:v "servicio de neumocardiología" ]
-       ] [
-         fhir:code [ fhir:v "261761000179103" ] ;
-         fhir:display [ fhir:v "servicio de cuidados básicos" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-practice-setting"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-practice-setting</b></p><a name=\"vs-practice-setting\"> </a><a name=\"hcvs-practice-setting\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> versión ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/272341000179102\">272341000179102</a></td><td>comité de tumores</td></tr><tr><td><a href=\"http://snomed.info/id/272611000179109\">272611000179109</a></td><td>heart team</td></tr><tr><td><a href=\"http://snomed.info/id/711332004\">711332004</a></td><td>servicio de alergología</td></tr><tr><td><a href=\"http://snomed.info/id/310001007\">310001007</a></td><td>servicio de anestesia</td></tr><tr><td><a href=\"http://snomed.info/id/247971000179108\">247971000179108</a></td><td>servicio de atención al adolescente</td></tr><tr><td><a href=\"http://snomed.info/id/789718008\">789718008</a></td><td>servicio de cardiología</td></tr><tr><td><a href=\"http://snomed.info/id/789717003\">789717003</a></td><td>servicio de cardiología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310142007\">310142007</a></td><td>servicio de cirugía cardíaca</td></tr><tr><td><a href=\"http://snomed.info/id/310156009\">310156009</a></td><td>servicio de cirugía general</td></tr><tr><td><a href=\"http://snomed.info/id/788008002\">788008002</a></td><td>servicio de cirugía oral y maxilofacial</td></tr><tr><td><a href=\"http://snomed.info/id/310163009\">310163009</a></td><td>servicio de cirugía pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310164003\">310164003</a></td><td>servicio de cirugía plástica</td></tr><tr><td><a href=\"http://snomed.info/id/310141000\">310141000</a></td><td>servicio de cirugía torácica</td></tr><tr><td><a href=\"http://snomed.info/id/310168000\">310168000</a></td><td>servicio de cirugía vascular</td></tr><tr><td><a href=\"http://snomed.info/id/4111000179109\">4111000179109</a></td><td>servicio de cosmetologia médica</td></tr><tr><td><a href=\"http://snomed.info/id/310073009\">310073009</a></td><td>servicio de cuidados paliativos</td></tr><tr><td><a href=\"http://snomed.info/id/272191000179108\">272191000179108</a></td><td>servicio de cuidados paliativos pediátricos</td></tr><tr><td><a href=\"http://snomed.info/id/700241009\">700241009</a></td><td>servicio de dermatología</td></tr><tr><td><a href=\"http://snomed.info/id/1280011000\">1280011000</a></td><td>servicio de dermatología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/243721000179102\">243721000179102</a></td><td>servicio de diabetología</td></tr><tr><td><a href=\"http://snomed.info/id/4471000179107\">4471000179107</a></td><td>servicio de diabetología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/700434000\">700434000</a></td><td>servicio de endocrinología</td></tr><tr><td><a href=\"http://snomed.info/id/3761000175103\">3761000175103</a></td><td>servicio de endocrinología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708170008\">708170008</a></td><td>servicio de enfermería</td></tr><tr><td><a href=\"http://snomed.info/id/700436003\">700436003</a></td><td>servicio de farmacología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/722140001\">722140001</a></td><td>servicio de fisioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/310101009\">310101009</a></td><td>servicio de fonoaudiología</td></tr><tr><td><a href=\"http://snomed.info/id/310104001\">310104001</a></td><td>servicio de fonoaudiología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/700433006\">700433006</a></td><td>servicio de gastroenterología</td></tr><tr><td><a href=\"http://snomed.info/id/3771000175106\">3771000175106</a></td><td>servicio de gastroenterología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/1304105009\">1304105009</a></td><td>servicio de genética</td></tr><tr><td><a href=\"http://snomed.info/id/3531000175102\">3531000175102</a></td><td>servicio de geriatría</td></tr><tr><td><a href=\"http://snomed.info/id/310060005\">310060005</a></td><td>servicio de ginecotocología</td></tr><tr><td><a href=\"http://snomed.info/id/708196005\">708196005</a></td><td>servicio de hematología</td></tr><tr><td><a href=\"http://snomed.info/id/897188002\">897188002</a></td><td>servicio de hematología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/3831000179106\">3831000179106</a></td><td>servicio de hemato-oncología</td></tr><tr><td><a href=\"http://snomed.info/id/1343445000\">1343445000</a></td><td>servicio de hemato-oncología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4531000179106\">4531000179106</a></td><td>servicio de hemoterapia y medicina transfusional</td></tr><tr><td><a href=\"http://snomed.info/id/23901000087101\">23901000087101</a></td><td>servicio de hepatología</td></tr><tr><td><a href=\"http://snomed.info/id/3861000179102\">3861000179102</a></td><td>servicio de infectología</td></tr><tr><td><a href=\"http://snomed.info/id/3781000175109\">3781000175109</a></td><td>servicio de infectología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708190004\">708190004</a></td><td>servicio de inmunología</td></tr><tr><td><a href=\"http://snomed.info/id/4291000179105\">4291000179105</a></td><td>servicio de internación domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/259861000179102\">259861000179102</a></td><td>servicio de mastología</td></tr><tr><td><a href=\"http://snomed.info/id/2351000175106\">2351000175106</a></td><td>servicio de medicina del deporte</td></tr><tr><td><a href=\"http://snomed.info/id/225491000179106\">225491000179106</a></td><td>servicio de medicina familiar y comunitaria</td></tr><tr><td><a href=\"http://snomed.info/id/700232004\">700232004</a></td><td>servicio de medicina general</td></tr><tr><td><a href=\"http://snomed.info/id/310032008\">310032008</a></td><td>servicio de medicina intensiva</td></tr><tr><td><a href=\"http://snomed.info/id/741073001\">741073001</a></td><td>servicio de medicina intensiva neonatal</td></tr><tr><td><a href=\"http://snomed.info/id/3901000179108\">3901000179108</a></td><td>servicio de medicina intensiva neonatal y pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310034009\">310034009</a></td><td>servicio de medicina intensiva pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/792848000\">792848000</a></td><td>servicio de medicina interna</td></tr><tr><td><a href=\"http://snomed.info/id/3921000179100\">3921000179100</a></td><td>servicio de medicina interna pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/722393008\">722393008</a></td><td>servicio de medicina legal</td></tr><tr><td><a href=\"http://snomed.info/id/278032008\">278032008</a></td><td>servicio de medicina preventiva</td></tr><tr><td><a href=\"http://snomed.info/id/788003006\">788003006</a></td><td>servicio de nefrología</td></tr><tr><td><a href=\"http://snomed.info/id/3791000175107\">3791000175107</a></td><td>servicio de nefrología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/3961000179107\">3961000179107</a></td><td>servicio de neonatología</td></tr><tr><td><a href=\"http://snomed.info/id/225421000179108\">225421000179108</a></td><td>servicio de neumología</td></tr><tr><td><a href=\"http://snomed.info/id/3981000179104\">3981000179104</a></td><td>servicio de neumología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310159002\">310159002</a></td><td>servicio de neurocirugía</td></tr><tr><td><a href=\"http://snomed.info/id/830149003\">830149003</a></td><td>servicio de neurofisiología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/788005004\">788005004</a></td><td>servicio de neurología</td></tr><tr><td><a href=\"http://snomed.info/id/310068003\">310068003</a></td><td>servicio de neuropediatría</td></tr><tr><td><a href=\"http://snomed.info/id/722176000\">722176000</a></td><td>servicio de odontología</td></tr><tr><td><a href=\"http://snomed.info/id/4031000179101\">4031000179101</a></td><td>servicio de odontología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310160007\">310160007</a></td><td>servicio de oftalmología</td></tr><tr><td><a href=\"http://snomed.info/id/4451000179104\">4451000179104</a></td><td>servicio de oftalmología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/262741000179109\">262741000179109</a></td><td>servicio de oncofertilidad</td></tr><tr><td><a href=\"http://snomed.info/id/310022001\">310022001</a></td><td>servicio de oncología médica</td></tr><tr><td><a href=\"http://snomed.info/id/788123009\">788123009</a></td><td>servicio de oncología radioterápica</td></tr><tr><td><a href=\"http://snomed.info/id/310149003\">310149003</a></td><td>servicio de otorrinolaringología</td></tr><tr><td><a href=\"http://snomed.info/id/789716007\">789716007</a></td><td>servicio de otorrinolaringología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/231981000179101\">231981000179101</a></td><td>servicio de parasitología y micología</td></tr><tr><td><a href=\"http://snomed.info/id/310066004\">310066004</a></td><td>servicio de pediatría</td></tr><tr><td><a href=\"http://snomed.info/id/310087009\">310087009</a></td><td>servicio de podología</td></tr><tr><td><a href=\"http://snomed.info/id/4051000179107\">4051000179107</a></td><td>servicio de podología para diabéticos</td></tr><tr><td><a href=\"http://snomed.info/id/310123008\">310123008</a></td><td>servicio de psicología</td></tr><tr><td><a href=\"http://snomed.info/id/227591000179101\">227591000179101</a></td><td>servicio de psicología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4061000179105\">4061000179105</a></td><td>servicio de psicomotricidad</td></tr><tr><td><a href=\"http://snomed.info/id/260931000179104\">260931000179104</a></td><td>servicio de psicopedagogía</td></tr><tr><td><a href=\"http://snomed.info/id/310116007\">310116007</a></td><td>servicio de psiquiatría</td></tr><tr><td><a href=\"http://snomed.info/id/221000179108\">221000179108</a></td><td>servicio de psiquiatría adolescente</td></tr><tr><td><a href=\"http://snomed.info/id/241000179102\">241000179102</a></td><td>servicio de psiquiatría pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/773558007\">773558007</a></td><td>servicio de rehabilitación y medicina física</td></tr><tr><td><a href=\"http://snomed.info/id/3621000175101\">3621000175101</a></td><td>servicio de reumatología</td></tr><tr><td><a href=\"http://snomed.info/id/789714005\">789714005</a></td><td>servicio de reumatología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/270271000179102\">270271000179102</a></td><td>servicio de salud ocupacional</td></tr><tr><td><a href=\"http://snomed.info/id/270401000179108\">270401000179108</a></td><td>servicio de salud sexual y reproductiva</td></tr><tr><td><a href=\"http://snomed.info/id/708191000\">708191000</a></td><td>servicio de toxicología</td></tr><tr><td><a href=\"http://snomed.info/id/310071006\">310071006</a></td><td>servicio de tratamiento del dolor</td></tr><tr><td><a href=\"http://snomed.info/id/4101000179107\">4101000179107</a></td><td>servicio de traumatología y ortopedia</td></tr><tr><td><a href=\"http://snomed.info/id/249221000179107\">249221000179107</a></td><td>servicio de traumatología y ortopedia pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/310167005\">310167005</a></td><td>servicio de urología</td></tr><tr><td><a href=\"http://snomed.info/id/1231394008\">1231394008</a></td><td>servicio de urología pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/259771000179104\">259771000179104</a></td><td>servicio de violencia de género</td></tr><tr><td><a href=\"http://snomed.info/id/261781000179106\">261781000179106</a></td><td>unidad de accidentes cerebrovasculares</td></tr><tr><td><a href=\"http://snomed.info/id/261771000179109\">261771000179109</a></td><td>unidad de cuidados cardiológicos</td></tr><tr><td><a href=\"http://snomed.info/id/261801000179107\">261801000179107</a></td><td>unidad de cuidados neuroquirúrgicos</td></tr><tr><td><a href=\"http://snomed.info/id/261791000179108\">261791000179108</a></td><td>unidad de quemados</td></tr><tr><td><a href=\"http://snomed.info/id/262431000179108\">262431000179108</a></td><td>unidad de quemados y rehabilitación pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/261811000179109\">261811000179109</a></td><td>unidad de trasplante de médula ósea</td></tr><tr><td><a href=\"http://snomed.info/id/261821000179104\">261821000179104</a></td><td>unidad de trasplante de órgano sólido</td></tr><tr><td><a href=\"http://snomed.info/id/227541000179105\">227541000179105</a></td><td>servicio de administración sanitaria</td></tr><tr><td><a href=\"http://snomed.info/id/4151000179108\">4151000179108</a></td><td>servicio de vacunaciones</td></tr><tr><td><a href=\"http://snomed.info/id/278331000179107\">278331000179107</a></td><td>comité de recepción en salud mental</td></tr><tr><td><a href=\"http://snomed.info/id/408458006\">408458006</a></td><td>equipo multidisciplinario de especialistas</td></tr><tr><td><a href=\"http://snomed.info/id/254561000179104\">254561000179104</a></td><td>servicio de acupuntura</td></tr><tr><td><a href=\"http://snomed.info/id/371000179103\">371000179103</a></td><td>servicio de andrología</td></tr><tr><td><a href=\"http://snomed.info/id/246571000179101\">246571000179101</a></td><td>servicio de cesación de tabaquismo</td></tr><tr><td><a href=\"http://snomed.info/id/733459009\">733459009</a></td><td>servicio de rehabilitación cardíaca</td></tr><tr><td><a href=\"http://snomed.info/id/225501000179101\">225501000179101</a></td><td>servicio social</td></tr><tr><td><a href=\"http://snomed.info/id/310029005\">310029005</a></td><td>servicio de atención domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/4871000179105\">4871000179105</a></td><td>servicio de emergencia centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/222671000179101\">222671000179101</a></td><td>servicio de emergencia centralizada pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/4881000179107\">4881000179107</a></td><td>servicio de emergencia no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/227561000179106\">227561000179106</a></td><td>servicio de emergencia no centralizada pediátrica</td></tr><tr><td><a href=\"http://snomed.info/id/708183009\">708183009</a></td><td>servicio de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/3851000179100\">3851000179100</a></td><td>servicio de imagenología</td></tr><tr><td><a href=\"http://snomed.info/id/310169008\">310169008</a></td><td>servicio de ecografía</td></tr><tr><td><a href=\"http://snomed.info/id/310125001\">310125001</a></td><td>servicio de radiología</td></tr><tr><td><a href=\"http://snomed.info/id/788009005\">788009005</a></td><td>servicio de medicina nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/310127009\">310127009</a></td><td>servicio de resonancia magnética nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/310128004\">310128004</a></td><td>servicio de tomografía computarizada</td></tr><tr><td><a href=\"http://snomed.info/id/708179009\">708179009</a></td><td>servicio de biología molecular</td></tr><tr><td><a href=\"http://snomed.info/id/310076001\">310076001</a></td><td>servicio de bioquímica clínica</td></tr><tr><td><a href=\"http://snomed.info/id/310200001\">310200001</a></td><td>servicio de citología</td></tr><tr><td><a href=\"http://snomed.info/id/3881000179105\">3881000179105</a></td><td>servicio de laboratorio</td></tr><tr><td><a href=\"http://snomed.info/id/788006003\">788006003</a></td><td>servicio de laboratorio de genética</td></tr><tr><td><a href=\"http://snomed.info/id/310078000\">310078000</a></td><td>servicio de microbiología médica</td></tr><tr><td><a href=\"http://snomed.info/id/278891000179102\">278891000179102</a></td><td>servicio de hospital de día</td></tr><tr><td><a href=\"http://snomed.info/id/310030000\">310030000</a></td><td>servicio de endoscopía</td></tr><tr><td><a href=\"http://snomed.info/id/310023006\">310023006</a></td><td>servicio de radioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/310024000\">310024000</a></td><td>servicio de colposcopía</td></tr><tr><td><a href=\"http://snomed.info/id/259901000179108\">259901000179108</a></td><td>servicio de neumocardiología</td></tr><tr><td><a href=\"http://snomed.info/id/261761000179103\">261761000179103</a></td><td>servicio de cuidados básicos</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-practice-setting"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VSpracticeSetting"] ;
+  fhir:ValueSet.title [ fhir:value "EJE 3 — Servicio médico del documento"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Servicio médico del documento según la hoja ValueSets de la especificación nacional."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "http://snomed.info/sct/5631000179106/version/20260615" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "272341000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "comité de tumores" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "272611000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "heart team" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "711332004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de alergología" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310001007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de anestesia" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "247971000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de atención al adolescente" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "789718008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cardiología" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "789717003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cardiología pediátrica" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310142007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía cardíaca" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310156009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía general" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788008002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía oral y maxilofacial" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310163009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía pediátrica" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310164003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía plástica" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310141000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía torácica" ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310168000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cirugía vascular" ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4111000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cosmetologia médica" ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310073009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cuidados paliativos" ]
+       ], [
+         fhir:index 16 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "272191000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cuidados paliativos pediátricos" ]
+       ], [
+         fhir:index 17 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700241009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de dermatología" ]
+       ], [
+         fhir:index 18 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1280011000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de dermatología pediátrica" ]
+       ], [
+         fhir:index 19 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "243721000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de diabetología" ]
+       ], [
+         fhir:index 20 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4471000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de diabetología pediátrica" ]
+       ], [
+         fhir:index 21 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700434000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de endocrinología" ]
+       ], [
+         fhir:index 22 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3761000175103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de endocrinología pediátrica" ]
+       ], [
+         fhir:index 23 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708170008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de enfermería" ]
+       ], [
+         fhir:index 24 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700436003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de farmacología clínica" ]
+       ], [
+         fhir:index 25 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "722140001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de fisioterapia" ]
+       ], [
+         fhir:index 26 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310101009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de fonoaudiología" ]
+       ], [
+         fhir:index 27 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310104001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de fonoaudiología pediátrica" ]
+       ], [
+         fhir:index 28 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700433006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de gastroenterología" ]
+       ], [
+         fhir:index 29 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3771000175106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de gastroenterología pediátrica" ]
+       ], [
+         fhir:index 30 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1304105009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de genética" ]
+       ], [
+         fhir:index 31 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3531000175102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de geriatría" ]
+       ], [
+         fhir:index 32 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310060005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de ginecotocología" ]
+       ], [
+         fhir:index 33 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708196005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hematología" ]
+       ], [
+         fhir:index 34 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "897188002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hematología pediátrica" ]
+       ], [
+         fhir:index 35 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3831000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hemato-oncología" ]
+       ], [
+         fhir:index 36 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1343445000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hemato-oncología pediátrica" ]
+       ], [
+         fhir:index 37 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4531000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hemoterapia y medicina transfusional" ]
+       ], [
+         fhir:index 38 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "23901000087101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hepatología" ]
+       ], [
+         fhir:index 39 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3861000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de infectología" ]
+       ], [
+         fhir:index 40 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3781000175109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de infectología pediátrica" ]
+       ], [
+         fhir:index 41 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708190004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de inmunología" ]
+       ], [
+         fhir:index 42 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4291000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de internación domiciliaria" ]
+       ], [
+         fhir:index 43 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "259861000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de mastología" ]
+       ], [
+         fhir:index 44 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "2351000175106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina del deporte" ]
+       ], [
+         fhir:index 45 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "225491000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina familiar y comunitaria" ]
+       ], [
+         fhir:index 46 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700232004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina general" ]
+       ], [
+         fhir:index 47 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310032008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina intensiva" ]
+       ], [
+         fhir:index 48 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "741073001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina intensiva neonatal" ]
+       ], [
+         fhir:index 49 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3901000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina intensiva neonatal y pediátrica" ]
+       ], [
+         fhir:index 50 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310034009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina intensiva pediátrica" ]
+       ], [
+         fhir:index 51 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "792848000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina interna" ]
+       ], [
+         fhir:index 52 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3921000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina interna pediátrica" ]
+       ], [
+         fhir:index 53 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "722393008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina legal" ]
+       ], [
+         fhir:index 54 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "278032008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina preventiva" ]
+       ], [
+         fhir:index 55 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788003006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de nefrología" ]
+       ], [
+         fhir:index 56 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3791000175107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de nefrología pediátrica" ]
+       ], [
+         fhir:index 57 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3961000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neonatología" ]
+       ], [
+         fhir:index 58 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "225421000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neumología" ]
+       ], [
+         fhir:index 59 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3981000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neumología pediátrica" ]
+       ], [
+         fhir:index 60 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310159002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neurocirugía" ]
+       ], [
+         fhir:index 61 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "830149003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neurofisiología clínica" ]
+       ], [
+         fhir:index 62 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788005004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neurología" ]
+       ], [
+         fhir:index 63 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310068003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neuropediatría" ]
+       ], [
+         fhir:index 64 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "722176000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de odontología" ]
+       ], [
+         fhir:index 65 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4031000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de odontología pediátrica" ]
+       ], [
+         fhir:index 66 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310160007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de oftalmología" ]
+       ], [
+         fhir:index 67 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4451000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de oftalmología pediátrica" ]
+       ], [
+         fhir:index 68 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "262741000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de oncofertilidad" ]
+       ], [
+         fhir:index 69 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310022001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de oncología médica" ]
+       ], [
+         fhir:index 70 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788123009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de oncología radioterápica" ]
+       ], [
+         fhir:index 71 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310149003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de otorrinolaringología" ]
+       ], [
+         fhir:index 72 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "789716007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de otorrinolaringología pediátrica" ]
+       ], [
+         fhir:index 73 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "231981000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de parasitología y micología" ]
+       ], [
+         fhir:index 74 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310066004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de pediatría" ]
+       ], [
+         fhir:index 75 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310087009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de podología" ]
+       ], [
+         fhir:index 76 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4051000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de podología para diabéticos" ]
+       ], [
+         fhir:index 77 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310123008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psicología" ]
+       ], [
+         fhir:index 78 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "227591000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psicología pediátrica" ]
+       ], [
+         fhir:index 79 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4061000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psicomotricidad" ]
+       ], [
+         fhir:index 80 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "260931000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psicopedagogía" ]
+       ], [
+         fhir:index 81 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310116007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psiquiatría" ]
+       ], [
+         fhir:index 82 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "221000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psiquiatría adolescente" ]
+       ], [
+         fhir:index 83 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "241000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de psiquiatría pediátrica" ]
+       ], [
+         fhir:index 84 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "773558007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de rehabilitación y medicina física" ]
+       ], [
+         fhir:index 85 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3621000175101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de reumatología" ]
+       ], [
+         fhir:index 86 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "789714005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de reumatología pediátrica" ]
+       ], [
+         fhir:index 87 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "270271000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de salud ocupacional" ]
+       ], [
+         fhir:index 88 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "270401000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de salud sexual y reproductiva" ]
+       ], [
+         fhir:index 89 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708191000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de toxicología" ]
+       ], [
+         fhir:index 90 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310071006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de tratamiento del dolor" ]
+       ], [
+         fhir:index 91 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4101000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de traumatología y ortopedia" ]
+       ], [
+         fhir:index 92 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "249221000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de traumatología y ortopedia pediátrica" ]
+       ], [
+         fhir:index 93 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310167005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de urología" ]
+       ], [
+         fhir:index 94 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "1231394008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de urología pediátrica" ]
+       ], [
+         fhir:index 95 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "259771000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de violencia de género" ]
+       ], [
+         fhir:index 96 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261781000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de accidentes cerebrovasculares" ]
+       ], [
+         fhir:index 97 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261771000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de cuidados cardiológicos" ]
+       ], [
+         fhir:index 98 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261801000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de cuidados neuroquirúrgicos" ]
+       ], [
+         fhir:index 99 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261791000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de quemados" ]
+       ], [
+         fhir:index 100 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "262431000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de quemados y rehabilitación pediátrica" ]
+       ], [
+         fhir:index 101 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261811000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de trasplante de médula ósea" ]
+       ], [
+         fhir:index 102 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261821000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "unidad de trasplante de órgano sólido" ]
+       ], [
+         fhir:index 103 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "227541000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de administración sanitaria" ]
+       ], [
+         fhir:index 104 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4151000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de vacunaciones" ]
+       ], [
+         fhir:index 105 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "278331000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "comité de recepción en salud mental" ]
+       ], [
+         fhir:index 106 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408458006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "equipo multidisciplinario de especialistas" ]
+       ], [
+         fhir:index 107 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "254561000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de acupuntura" ]
+       ], [
+         fhir:index 108 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "371000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de andrología" ]
+       ], [
+         fhir:index 109 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "246571000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cesación de tabaquismo" ]
+       ], [
+         fhir:index 110 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "733459009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de rehabilitación cardíaca" ]
+       ], [
+         fhir:index 111 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "225501000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio social" ]
+       ], [
+         fhir:index 112 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310029005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de atención domiciliaria" ]
+       ], [
+         fhir:index 113 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4871000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de emergencia centralizada" ]
+       ], [
+         fhir:index 114 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "222671000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de emergencia centralizada pediátrica" ]
+       ], [
+         fhir:index 115 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4881000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de emergencia no centralizada" ]
+       ], [
+         fhir:index 116 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "227561000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de emergencia no centralizada pediátrica" ]
+       ], [
+         fhir:index 117 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708183009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de anatomía patológica" ]
+       ], [
+         fhir:index 118 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3851000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de imagenología" ]
+       ], [
+         fhir:index 119 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310169008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de ecografía" ]
+       ], [
+         fhir:index 120 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310125001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de radiología" ]
+       ], [
+         fhir:index 121 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788009005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de medicina nuclear" ]
+       ], [
+         fhir:index 122 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310127009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de resonancia magnética nuclear" ]
+       ], [
+         fhir:index 123 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310128004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de tomografía computarizada" ]
+       ], [
+         fhir:index 124 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "708179009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de biología molecular" ]
+       ], [
+         fhir:index 125 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310076001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de bioquímica clínica" ]
+       ], [
+         fhir:index 126 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310200001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de citología" ]
+       ], [
+         fhir:index 127 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "3881000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de laboratorio" ]
+       ], [
+         fhir:index 128 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "788006003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de laboratorio de genética" ]
+       ], [
+         fhir:index 129 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310078000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de microbiología médica" ]
+       ], [
+         fhir:index 130 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "278891000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de hospital de día" ]
+       ], [
+         fhir:index 131 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310030000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de endoscopía" ]
+       ], [
+         fhir:index 132 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310023006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de radioterapia" ]
+       ], [
+         fhir:index 133 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "310024000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de colposcopía" ]
+       ], [
+         fhir:index 134 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "259901000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de neumocardiología" ]
+       ], [
+         fhir:index 135 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261761000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "servicio de cuidados básicos" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-practice-setting.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

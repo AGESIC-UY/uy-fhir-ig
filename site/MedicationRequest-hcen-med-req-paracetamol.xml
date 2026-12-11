@@ -15,7 +15,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="20921000179102"/>
-      <display value="Paracetamol 650 mg comprimido"/>
+      <display value="Paracetamol 650 mg comprimido (producto)"/>
     </coding>
   </medicationCodeableConcept>
   <subject>

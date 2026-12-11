@@ -13,20 +13,20 @@
   <class>
     <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
     <code value="AMB"/>
-    <display value="ambulatory"/>
+    <display value="Ambulatory"/>
   </class>
   <type>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="6821000179104"/>
-      <display value="Hoja de consulta no urgente centralizada - policlínica"/>
+      <display value="Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"/>
     </coding>
   </type>
   <serviceType>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="4101000179107"/>
-      <display value="servicio de traumatología y ortopedia"/>
+      <display value="Servicio de traumatología y ortopedia (calificador)"/>
     </coding>
   </serviceType>
   <subject>

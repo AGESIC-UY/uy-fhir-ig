@@ -6,26 +6,27 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Consulta ambulatoria de traumatología, 23/08/2019, Administración de los Servicios de Salud del Estado (ASSE).</p></div>"
   },
   "status" : "finished",
   "class" : {
     "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
     "code" : "AMB",
-    "display" : "ambulatory"
+    "display" : "Ambulatory"
   },
   "type" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "6821000179104",
-      "display" : "Hoja de consulta no urgente centralizada - policlínica"
+      "display" : "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"
     }]
   }],
   "serviceType" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "4101000179107",
-      "display" : "servicio de traumatología y ortopedia"
+      "display" : "Servicio de traumatología y ortopedia (calificador)"
     }]
   },
   "subject" : {

@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,48 +7,93 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-procedimientos> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-procedimientos"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-procedimientos</b></p><a name=\"vs-procedimientos\"> </a><a name=\"hcvs-procedimientos\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> version ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/29303009\">29303009</a></td><td>procedimiento electrocardiográfico (procedimiento)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/46973005\">46973005</a></td><td>medir la presión arterial (procedimiento)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/166900001\">166900001</a></td><td>determinación de glicemia por medidor de glucosa (procedimiento)</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-procedimientos"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-procedimientos>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VSProcedimientos"] ; # 
-  fhir:title [ fhir:v "Conjunto de Valores Procedimientos"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Procedimientos: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Procedimiento)."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/5631000179106/version/20260615" ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "29303009" ] ;
-         fhir:display [ fhir:v "procedimiento electrocardiográfico (procedimiento)" ]
-       ] [
-         fhir:code [ fhir:v "46973005" ] ;
-         fhir:display [ fhir:v "medir la presión arterial (procedimiento)" ]
-       ] [
-         fhir:code [ fhir:v "166900001" ] ;
-         fhir:display [ fhir:v "determinación de glicemia por medidor de glucosa (procedimiento)" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-procedimientos"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-procedimientos</b></p><a name=\"vs-procedimientos\"> </a><a name=\"hcvs-procedimientos\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> versión ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/29303009\">29303009</a></td><td>Procedimiento electrocardiográfico</td></tr><tr><td><a href=\"http://snomed.info/id/46973005\">46973005</a></td><td>Medir la presión arterial</td></tr><tr><td><a href=\"http://snomed.info/id/166900001\">166900001</a></td><td>Determinación de glicemia por medidor de glucosa</td></tr><tr><td><a href=\"http://snomed.info/id/229585002\">229585002</a></td><td>Tratamiento con compresas frías</td></tr><tr><td><a href=\"http://snomed.info/id/271303006\">271303006</a></td><td>Examen de la piel</td></tr><tr><td><a href=\"http://snomed.info/id/22791004\">22791004</a></td><td>Radiografía simple de columna vertebral lumbar y sacra</td></tr><tr><td><a href=\"http://snomed.info/id/309433007\">309433007</a></td><td>Tratamiento por aplicación de calor</td></tr><tr><td><a href=\"http://snomed.info/id/5880005\">5880005</a></td><td>Examen físico</td></tr><tr><td><a href=\"http://snomed.info/id/418526005\">418526005</a></td><td>Educación sobre prevención</td></tr><tr><td><a href=\"http://snomed.info/id/56342008\">56342008</a></td><td>Medir la temperatura del paciente</td></tr><tr><td><a href=\"http://snomed.info/id/9263008\">9263008</a></td><td>Aplicación de un vendaje elástico</td></tr><tr><td><a href=\"http://snomed.info/id/76517002\">76517002</a></td><td>Otoscopia</td></tr><tr><td><a href=\"http://snomed.info/id/182558000\">182558000</a></td><td>Inmovilización con cabestrillo</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-procedimientos"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VSProcedimientos"] ;
+  fhir:ValueSet.title [ fhir:value "Conjunto de Valores Procedimientos"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Procedimientos: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña Procedimiento)."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "http://snomed.info/sct/5631000179106/version/20260615" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "29303009" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Procedimiento electrocardiográfico" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "46973005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Medir la presión arterial" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "166900001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Determinación de glicemia por medidor de glucosa" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "229585002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tratamiento con compresas frías" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "271303006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Examen de la piel" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "22791004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Radiografía simple de columna vertebral lumbar y sacra" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "309433007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tratamiento por aplicación de calor" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5880005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Examen físico" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "418526005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Educación sobre prevención" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "56342008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Medir la temperatura del paciente" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "9263008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Aplicación de un vendaje elástico" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "76517002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Otoscopia" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "182558000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Inmovilización con cabestrillo" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-procedimientos.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

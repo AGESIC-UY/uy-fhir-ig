@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Fármaco: 1 comprimido de paracetamol 650 mg. Vía de administración: vía oral. Cantidad: 1 comprimido. Frecuencia: cada 8 horas. Tomar con alimentos. Duración: 5 días. Observaciones: suspender en caso de alguna reacción adversa.</p></div>"
   },
   "status" : "active",
   "intent" : "order",
@@ -14,7 +15,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "20921000179102",
-      "display" : "Paracetamol 650 mg comprimido"
+      "display" : "Paracetamol 650 mg comprimido (producto)"
     }]
   },
   "subject" : {

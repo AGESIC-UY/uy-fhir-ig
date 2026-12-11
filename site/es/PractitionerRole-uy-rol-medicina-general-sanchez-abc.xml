@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p><b>Rol de Dr. Juan Pedro Sánchez Martínez en ABC</b></p><p>Rol: Médico general</p><p>Especialidad: medicina general</p><p>Fecha de inicio: 2018-03-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.sanchez@example.org</p></div>
   </text>
   <active value="true"/>
   <period>
@@ -25,14 +25,14 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="59058001"/>
-      <display value="médico general"/>
+      <display value="Médico general"/>
     </coding>
   </code>
   <specialty>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="394802001"/>
-      <display value="medicina general"/>
+      <display value="Medicina general"/>
     </coding>
   </specialty>
   <telecom>

@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>Fármaco: 1 comprimido de paracetamol 650 mg. Vía de administración: vía oral. Cantidad: 1 comprimido. Frecuencia: cada 8 horas. Tomar con alimentos. Duración: 5 días. Observaciones: suspender en caso de alguna reacción adversa.</p></div>
   </text>
   <status value="active"/>
   <intent value="order"/>
@@ -15,7 +15,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="20921000179102"/>
-      <display value="Paracetamol 650 mg comprimido"/>
+      <display value="Paracetamol 650 mg comprimido (producto)"/>
     </coding>
   </medicationCodeableConcept>
   <subject>

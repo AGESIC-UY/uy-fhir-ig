@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Dr. Juan Pedro Sánchez Martínez</b></p><p>Identificador nacional único: 38700001 (dominio urn:oid:2.16.858.1.858.68909).</p><p>Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1975-05-15.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.sanchez@example.org</p></div>"
   },
   "identifier" : [{
     "type" : {

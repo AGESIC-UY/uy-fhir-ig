@@ -15,7 +15,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="258061000179103"/>
-      <display value="Indicación/recomendación"/>
+      <display value="Indicación no farmacológica (entidad observable)"/>
     </coding>
   </code>
   <subject>

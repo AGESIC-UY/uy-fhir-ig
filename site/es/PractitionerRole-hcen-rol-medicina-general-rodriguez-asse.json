@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"
   },
   "active" : true,
   "period" : {
@@ -24,14 +25,14 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "59058001",
-      "display" : "médico general"
+      "display" : "Médico general"
     }]
   }],
   "specialty" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "394802001",
-      "display" : "medicina general"
+      "display" : "Medicina general"
     }]
   }]
 }

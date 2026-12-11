@@ -1,7 +1,6 @@
 @prefix fhir: <http://hl7.org/fhir/> .
-@prefix loinc: <https://loinc.org/rdf/> .
+@prefix loinc: <http://loinc.org/rdf#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -9,140 +8,145 @@
 
 <http://fhir.hcen.gub.uy/Patient/hcen-paciente-smith> a fhir:Patient ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "hcen-paciente-smith"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           fhir:system [
-             fhir:v "http://hl7.org/fhir/administrative-gender"^^xsd:anyURI ;
-             fhir:l <http://hl7.org/fhir/administrative-gender>
-           ] ;
-           fhir:code [ fhir:v "male" ] ;
-           fhir:display [ fhir:v "Male" ]
-         ] )
+  fhir:Resource.id [ fhir:value "hcen-paciente-smith"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>John Doe Smith. Paciente activo. Sexo administrativo: masculino. Fecha de nacimiento: 1979-06-22.</p><p>MRN: 1904217. Pasaporte: AAH480000. Domicilio habitual en Estados Unidos y domicilio temporal en Uruguay del 15 al 30 de abril de 2021.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index -1 ;
+           fhir:Coding.system [ fhir:value "http://hl7.org/fhir/administrative-gender" ] ;
+           fhir:Coding.code [ fhir:value "male" ] ;
+           fhir:Coding.display [ fhir:value "Male" ]
+         ]
        ]
-     ] [
-       fhir:url [
-         fhir:v "type"^^xsd:anyURI ;
-         fhir:l fhir:type
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "type" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index -1 ;
            a loinc:76689-9 ;
-           fhir:system [
-             fhir:v "http://loinc.org"^^xsd:anyURI ;
-             fhir:l <http://loinc.org>
-           ] ;
-           fhir:code [ fhir:v "76689-9" ] ;
-           fhir:display [ fhir:v "Sex assigned at birth" ]
-         ] )
+           fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+           fhir:Coding.code [ fhir:value "76689-9" ] ;
+           fhir:Coding.display [ fhir:value "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:" ]
+         ]
        ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender>
+     ] ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender" ]
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "MR" ] ;
+         fhir:Coding.display [ fhir:value "Medical record number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.999999.72768.1" ] ;
+     fhir:Identifier.value [ fhir:value "1904217" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PPN" ] ;
+         fhir:Coding.display [ fhir:value "Passport number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.1.840.68912" ] ;
+     fhir:Identifier.value [ fhir:value "AAH480000" ] ;
+     fhir:Identifier.period [
+       fhir:Period.start [ fhir:value "2021-04-15"^^xsd:date ] ;
+       fhir:Period.end [ fhir:value "2031-04-14"^^xsd:date ]
      ]
-  ] ) ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "MR" ] ;
-         fhir:display [ fhir:v "Medical record number" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.999999.72768.1"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.999999.72768.1>
-     ] ;
-     fhir:value [ fhir:v "1904217" ]
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "PPN" ] ;
-         fhir:display [ fhir:v "Passport number" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.1.840.68912"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.1.840.68912>
-     ] ;
-     fhir:value [ fhir:v "AAH480000" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2021-04-15"^^xsd:date ] ;
-       fhir:end [ fhir:v "2031-04-14"^^xsd:date ]
+  ] ;
+  fhir:Patient.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.name [
+     fhir:index -1 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "John Doe Smith" ] ;
+     fhir:HumanName.family [ fhir:value "Smith" ] ;
+     fhir:HumanName.given [
+       fhir:value "John" ;
+       fhir:index -1
+     ], [
+       fhir:value "Doe" ;
+       fhir:index -1
      ]
-  ] ) ; # 
-  fhir:active [ fhir:v true] ; # 
-  fhir:name ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "John Doe Smith" ] ;
-     fhir:family [ fhir:v "Smith" ] ;
-     fhir:given ( [ fhir:v "John" ] [ fhir:v "Doe" ] )
-  ] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 99 318 000" ] ;
-     fhir:use [ fhir:v "mobile" ]
-  ] [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+1 555 555 5555" ] ;
-     fhir:use [ fhir:v "mobile" ]
-  ] [
-     fhir:system [ fhir:v "email" ] ;
-     fhir:value [ fhir:v "john.doe@example.com" ] ;
-     fhir:use [ fhir:v "home" ]
-  ] ) ; # 
-  fhir:gender [ fhir:v "male"] ; # 
-  fhir:birthDate [ fhir:v "1979-06-22"^^xsd:date] ; # 
-  fhir:address ( [
-     fhir:use [ fhir:v "temp" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:line ( [ fhir:v "Gaboto 1234" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:district [ fhir:v "CORDON" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:postalCode [ fhir:v "11200" ] ;
-     fhir:country [ fhir:v "URY" ] ;
-     fhir:period [
-       fhir:start [ fhir:v "2021-04-15"^^xsd:date ] ;
-       fhir:end [ fhir:v "2021-04-30"^^xsd:date ]
+  ] ;
+  fhir:Patient.telecom [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 99 318 000" ] ;
+     fhir:ContactPoint.use [ fhir:value "mobile" ]
+  ], [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+1 555 555 5555" ] ;
+     fhir:ContactPoint.use [ fhir:value "mobile" ]
+  ], [
+     fhir:index -1 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "john.doe@example.com" ] ;
+     fhir:ContactPoint.use [ fhir:value "home" ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "male"] ;
+  fhir:Patient.birthDate [ fhir:value "1979-06-22"^^xsd:date] ;
+  fhir:Patient.address [
+     fhir:index -1 ;
+     fhir:Address.use [ fhir:value "temp" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.line [
+       fhir:value "Gaboto 1234" ;
+       fhir:index -1
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.district [ fhir:value "CORDON" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.postalCode [ fhir:value "11200" ] ;
+     fhir:Address.country [ fhir:value "URY" ] ;
+     fhir:Address.period [
+       fhir:Period.start [ fhir:value "2021-04-15"^^xsd:date ] ;
+       fhir:Period.end [ fhir:value "2021-04-30"^^xsd:date ]
      ]
-  ] [
-     fhir:use [ fhir:v "home" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:line ( [ fhir:v "123 Main St" ] ) ;
-     fhir:city [ fhir:v "Anytown" ] ;
-     fhir:state [ fhir:v "Anystate" ] ;
-     fhir:postalCode [ fhir:v "12345" ] ;
-     fhir:country [ fhir:v "USA" ]
-  ] ) . # 
+  ], [
+     fhir:index -1 ;
+     fhir:Address.use [ fhir:value "home" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.line [
+       fhir:value "123 Main St" ;
+       fhir:index -1
+     ] ;
+     fhir:Address.city [ fhir:value "Anytown" ] ;
+     fhir:Address.state [ fhir:value "Anystate" ] ;
+     fhir:Address.postalCode [ fhir:value "12345" ] ;
+     fhir:Address.country [ fhir:value "USA" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Patient/hcen-paciente-smith.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

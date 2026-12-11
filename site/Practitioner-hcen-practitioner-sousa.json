@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Guillermo Sousa. Cédula de ejemplo 87600000.</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p>Guillermo Sousa. Cédula de ejemplo 87600000.</p></div>"
   },
   "identifier" : [{
     "use" : "official",

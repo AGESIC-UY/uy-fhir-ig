@@ -6,7 +6,7 @@
 <html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Historial de cambios - Guía de Implementación FHIR de Uruguay v0.2.0</title>
+    <title>Historial de cambios - Guía de Implementación FHIR de Uruguay v0.2.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -183,6 +183,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -198,12 +199,11 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"7"}
     h3,h4,h5,h6{--heading-prefix:"7"}</style>
@@ -237,7 +237,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación FHIR de Uruguay</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - Borrador para pruebas de implementación
+            <span style="display:inline-block;">0.2.1 - Borrador para pruebas de implementación
 
 
             </span>
@@ -269,7 +269,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     <a href="index.html">Inicio</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Cómo usar esta guía
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Cómo usar esta guía
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -288,7 +288,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Core Uruguay
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Core Uruguay
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -313,7 +313,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Guía HCEN
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guía HCEN
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -365,7 +365,7 @@ h1,h2,h3 { color:#163959; font-family:'Segoe UI',Arial,sans-serif; line-height:1
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Recursos
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Recursos
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -418,7 +418,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.hcen.gub.uy/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación FHIR de Uruguay - Compilación local de desarrollo (v0.2.1) generada mediante las herramientas de compilación FHIR (HL7® FHIR® Standard). Consultá el <a href='http://fhir.hcen.gub.uy/history.html'>Directorio de versiones publicadas</a></p><!--EndReleaseHeader-->
   <h2>Historial de cambios</h2>
   
 
@@ -437,6 +437,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
+  <li><a href="#021---11122026" id="markdown-toc-021---11122026">0.2.1 - 11/12/2026</a>    <ul>
+      <li><a href="#nuevos-códigos" id="markdown-toc-nuevos-códigos">Nuevos códigos</a></li>
+      <li><a href="#correcciones-para-validar-los-recursos" id="markdown-toc-correcciones-para-validar-los-recursos">Correcciones para validar los recursos</a></li>
+    </ul>
+  </li>
   <li><a href="#020---28102026" id="markdown-toc-020---28102026">0.2.0 - 28/10/2026</a>    <ul>
       <li><a href="#traducciones-de-la-guía" id="markdown-toc-traducciones-de-la-guía">Traducciones de la guía</a></li>
       <li><a href="#identificación-de-personas-y-organizaciones" id="markdown-toc-identificación-de-personas-y-organizaciones">Identificación de personas y organizaciones</a></li>
@@ -451,17 +456,39 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<h2 id="020---28102026">0.2.0 - 28/10/2026</h2>
+<h3 id="021---11122026">0.2.1 - 11/12/2026</h3>
+
+<p>Esta versión agrega códigos para los Value Sets de Consulta No Urgente y corrige problemas que hacían fallar la validación de algunos recursos y ejemplos.</p>
+
+<h4 id="nuevos-códigos">Nuevos códigos</h4>
+
+<ul>
+  <li>Se agregan 14 códigos a <a href="ValueSet-vs-motivos-consulta.html">Motivos de consulta</a>, 14 a <a href="ValueSet-vs-diagnostico-consulta.html">Diagnósticos</a>, 10 a <a href="ValueSet-vs-procedimientos.html">Procedimientos</a>, 13 a <a href="ValueSet-vs-medicamentos.html">Medicamentos</a> y 3 a <a href="ValueSet-vs-via-administracion.html">Vías de administración</a>, sin retirar códigos anteriores.</li>
+  <li>Los listados muestran la descripción de cada código sin necesidad de consultar un servidor externo. Las vías de administración también incluyen descripciones en español.</li>
+  <li>Se explica cómo realizar la <a href="hcen-terminologia.html#validación-terminológica-externa">validación externa</a> con <code class="language-plaintext highlighter-rouge">tx.fhir.org</code> usando la edición uruguaya de SNOMED CT del 15 de junio de 2026 (<code class="language-plaintext highlighter-rouge">20260615</code>).</li>
+</ul>
+
+<h4 id="correcciones-para-validar-los-recursos">Correcciones para validar los recursos</h4>
+
+<ul>
+  <li>En la <a href="StructureDefinition-uy-consulta-no-urgente.html">Hoja de Consulta No Urgente</a> y en las categorías de <a href="StructureDefinition-hcen-diagnostico.html">diagnóstico</a> y <a href="StructureDefinition-hcen-motivo-consulta.html">motivo de consulta</a>, ya no se exige una etiqueta exacta en el <code class="language-plaintext highlighter-rouge">display</code>. Se sigue exigiendo un único <code class="language-plaintext highlighter-rouge">coding</code> con el sistema y el código definidos en el perfil.</li>
+  <li>La extensión de <a href="StructureDefinition-ext-sexo-al-nacer.html">sexo al nacer</a> mantiene el código LOINC <code class="language-plaintext highlighter-rouge">76689-9</code>, pero deja de exigir una descripción en inglés. Los ejemplos utilizan una descripción en español aceptada por el servidor.</li>
+  <li>Se corrigen las descripciones de algunos códigos en los ejemplos, incluida la de <code class="language-plaintext highlighter-rouge">Composition.type</code> del ejemplo de traumatología, y se unifica el uso de inicial mayúscula. Los códigos permanecen iguales.</li>
+</ul>
+
+<p>También se mejoran las traducciones de la guía y se actualizan las explicaciones sobre medicamentos y vías de administración.</p>
+
+<h3 id="020---28102026">0.2.0 - 28/10/2026</h3>
 
 <p>Esta versión actualiza la identificación de personas y organizaciones, los datos del paciente y la publicación de documentos. Se mantiene FHIR R4 (<code class="language-plaintext highlighter-rouge">4.0.1</code>), el paquete <code class="language-plaintext highlighter-rouge">fhir.uy</code>, la base canónica y el estado de borrador.</p>
 
-<h3 id="traducciones-de-la-guía">Traducciones de la guía</h3>
+<h4 id="traducciones-de-la-guía">Traducciones de la guía</h4>
 
 <ul>
   <li>Se agregan traducciones a la mayoría de los elementos de la guía y se eliminan las traducciones dentro de los recursos, así se puede tener una vista diferencial más limpia.</li>
 </ul>
 
-<h3 id="identificación-de-personas-y-organizaciones">Identificación de personas y organizaciones</h3>
+<h4 id="identificación-de-personas-y-organizaciones">Identificación de personas y organizaciones</h4>
 
 <ul>
   <li>Se sustituye <code class="language-plaintext highlighter-rouge">UYCIIdentifier</code> del Core por <a href="StructureDefinition-uy-dni-identifier.html">UYDNIIdentifier</a>. El DNI utiliza el dominio <code class="language-plaintext highlighter-rouge">urn:oid:2.16.858.1.[CodPais].68909</code>, con el código numérico del país sin ceros iniciales. La nueva invariante <code class="language-plaintext highlighter-rouge">uy-dni-oid-country</code> comprueba su formato, no la asignación del código de país.</li>
@@ -471,14 +498,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Cuando se informa <code class="language-plaintext highlighter-rouge">assigner</code>, los identificadores HCEN de MRN, CI y organización referencian <code class="language-plaintext highlighter-rouge">HCENOrganization</code>. En particular, <code class="language-plaintext highlighter-rouge">HCENMRNIdentifier.assigner</code> se restringe desde <code class="language-plaintext highlighter-rouge">UYOrganization</code> al perfil HCEN.</li>
 </ul>
 
-<h3 id="datos-del-paciente">Datos del paciente</h3>
+<h4 id="datos-del-paciente">Datos del paciente</h4>
 
 <ul>
   <li>Se incorporan las extensiones locales <a href="StructureDefinition-ext-identidad-de-genero.html">Identidad de género</a>, <a href="StructureDefinition-ext-pronombres.html">Pronombres</a> y <a href="StructureDefinition-ext-sexo-al-nacer.html">Sexo al nacer</a>, derivadas de las extensiones HL7 correspondientes. <code class="language-plaintext highlighter-rouge">UYPatient</code> utiliza estas canónicas locales en los slices <code class="language-plaintext highlighter-rouge">identidadDeGenero</code>, <code class="language-plaintext highlighter-rouge">pronombres</code> y <code class="language-plaintext highlighter-rouge">sexoAlNacer</code>, en lugar de las referencias directas anteriores a HL7.</li>
   <li>Pronombres y sexo al nacer incorporan los conjuntos <a href="ValueSet-vs-pronombres-uy.html">VSPronombresUY</a> y <a href="ValueSet-vs-sexo-biologico.html">VSSexoBiologico</a>, con vinculación <code class="language-plaintext highlighter-rouge">extensible</code>. La extensión de sexo al nacer exige el componente <code class="language-plaintext highlighter-rouge">type</code> y el patrón LOINC <code class="language-plaintext highlighter-rouge">76689-9</code> («Sex assigned at birth»). <code class="language-plaintext highlighter-rouge">HCENPatient</code> conserva <code class="language-plaintext highlighter-rouge">sexoAlNacer</code> como <code class="language-plaintext highlighter-rouge">0..1 MS</code>.</li>
 </ul>
 
-<h3 id="consulta-no-urgente-y-mapeos-cda">Consulta No Urgente y mapeos CDA</h3>
+<h4 id="consulta-no-urgente-y-mapeos-cda">Consulta No Urgente y mapeos CDA</h4>
 
 <ul>
   <li><a href="StructureDefinition-uy-consulta-no-urgente.html">HCENConsultaNoUrgente</a> exige <code class="language-plaintext highlighter-rouge">encounter 1..1</code>, anteriormente era opcional con Must Support. Se retira la marca MS de ese elemento y de <code class="language-plaintext highlighter-rouge">text</code> en las ocho secciones clínicas perfiladas.</li>
@@ -487,7 +514,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Se retira el mapeo de <code class="language-plaintext highlighter-rouge">category.coding.display</code> a <code class="language-plaintext highlighter-rouge">@displayName</code> en <code class="language-plaintext highlighter-rouge">HCENDiagnostico</code> y <code class="language-plaintext highlighter-rouge">HCENMotivoConsulta</code>, y el de <code class="language-plaintext highlighter-rouge">HCENDiagnostico.onsetPeriod.end</code> a <code class="language-plaintext highlighter-rouge">effectiveTime/high</code>.</li>
 </ul>
 
-<h3 id="metadatos-y-publicación">Metadatos y publicación</h3>
+<h4 id="metadatos-y-publicación">Metadatos y publicación</h4>
 
 <ul>
   <li><a href="StructureDefinition-ext-home-community-id.html">HomeCommunityId</a> fija el valor <code class="language-plaintext highlighter-rouge">urn:oid:2.16.858.2.10000675.73183.1</code> para <code class="language-plaintext highlighter-rouge">home-community</code>.</li>
@@ -502,7 +529,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <!-- HCEN-POC: fin -->
 
-<h3 id="ejemplos-y-documentación-del-intercambio">Ejemplos y documentación del intercambio</h3>
+<h4 id="ejemplos-y-documentación-del-intercambio">Ejemplos y documentación del intercambio</h4>
 
 <ul>
   <li>Los cuatro ejemplos básicos del Core se sustituyen por instancias con nombres e identificadores propios de cada escenario. Se agregan tres ejemplos completos. Las referencias a los antiguos <code class="language-plaintext highlighter-rouge">EjemploPacienteUY</code>, <code class="language-plaintext highlighter-rouge">EjemploProfesionalUY</code>, <code class="language-plaintext highlighter-rouge">EjemploOrganizacionUY</code> y <code class="language-plaintext highlighter-rouge">EjemploRolProfesionalUY</code> deben actualizarse a los ejemplos publicados en esta versión.</li>
@@ -510,7 +537,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Las cuatro transacciones se presentan como HCEN ITI-104, HCEN ITI-65, HCEN ITI-67 y HCEN ITI-68, con secciones comunes de actores, solicitud, procesamiento, respuesta y errores. Se precisan la actualización por MRN, la creación del paciente desde la publicación, el rechazo completo del envío, la consulta mediante POST y la selección de representación mediante <code class="language-plaintext highlighter-rouge">Accept</code>.</li>
 </ul>
 
-<h2 id="011---091026">0.1.1 - 09/10/26</h2>
+<h3 id="011---091026">0.1.1 - 09/10/26</h3>
 
 <p>Actualización de correcciones para validación. Se mantiene FHIR R4 (<code class="language-plaintext highlighter-rouge">4.0.1</code>) y el estado de borrador.</p>
 
@@ -519,7 +546,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Se actualizan los indicadores de versión y la documentación de descargas, ejemplos y conformidad.</li>
 </ul>
 
-<h2 id="010---061026">0.1.0 - 06/10/26</h2>
+<h3 id="010---061026">0.1.0 - 06/10/26</h3>
 
 <p>Versión inicial de la Guía de Implementación.</p>
 
@@ -549,10 +576,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital">AGESIC</a>.  
-          Paquete fhir.uy#0.2.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paquete fhir.uy#0.2.1 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generado 
-  <span title="2026-10-28 18:02:00 -0300">
-    2026-10-28
+  <span title="2026-12-11 16:45:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

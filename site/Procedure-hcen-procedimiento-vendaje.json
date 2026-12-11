@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Vendaje de extremidad superior. Resultado: normal. Paciente sedado durante el procedimiento.</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p>Vendaje de extremidad superior. Resultado: normal. Paciente sedado durante el procedimiento.</p></div>"
   },
   "status" : "completed",
   "code" : {
@@ -24,7 +24,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "280413001",
-      "display" : "resultado normal"
+      "display" : "Resultado normal"
     }]
   },
   "note" : [{

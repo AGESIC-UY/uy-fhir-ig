@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,176 +7,224 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-type-code> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-type-code"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-type-code</b></p><a name=\"vs-type-code\"> </a><a name=\"hcvs-type-code\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/271301000179106\">271301000179106</a></td><td>informe de reunión interdisciplinaria del equipo asistencial</td></tr><tr><td><a href=\"http://snomed.info/id/232911000179100\">232911000179100</a></td><td>datos del certificado de defunción</td></tr><tr><td><a href=\"http://snomed.info/id/221331000179102\">221331000179102</a></td><td>datos del certificado de nacido vivo</td></tr><tr><td><a href=\"http://snomed.info/id/7081000179105\">7081000179105</a></td><td>historia clínica previa escaneada</td></tr><tr><td><a href=\"http://snomed.info/id/41000179103\">41000179103</a></td><td>historial de inmunizaciones</td></tr><tr><td><a href=\"http://snomed.info/id/270081000179106\">270081000179106</a></td><td>hoja de anestesia</td></tr><tr><td><a href=\"http://snomed.info/id/6821000179104\">6821000179104</a></td><td>hoja de consulta no urgente centralizada - policlínica</td></tr><tr><td><a href=\"http://snomed.info/id/5481000179108\">5481000179108</a></td><td>hoja de consulta no urgente no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/4181000179103\">4181000179103</a></td><td>registro de enfermería de paciente en policlínica</td></tr><tr><td><a href=\"http://snomed.info/id/259531000179109\">259531000179109</a></td><td>registro de consulta de telemedicina</td></tr><tr><td><a href=\"http://snomed.info/id/5461000179100\">5461000179100</a></td><td>hoja de consulta urgente centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/5471000179106\">5471000179106</a></td><td>hoja de consulta urgente no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/371526002\">371526002</a></td><td>informe de descripción operatoria</td></tr><tr><td><a href=\"http://snomed.info/id/230551000179106\">230551000179106</a></td><td>hoja de traslado especializado</td></tr><tr><td><a href=\"http://snomed.info/id/371528001\">371528001</a></td><td>informe de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/6431000179100\">6431000179100</a></td><td>informe de papanicolaou</td></tr><tr><td><a href=\"http://snomed.info/id/258951000179102\">258951000179102</a></td><td>informe de técnicas auxiliares de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/4211000179102\">4211000179102</a></td><td>informe de densitometría ósea</td></tr><tr><td><a href=\"http://snomed.info/id/4221000179107\">4221000179107</a></td><td>informe de ecografía</td></tr><tr><td><a href=\"http://snomed.info/id/227841000179108\">227841000179108</a></td><td>informe de ecografía doppler</td></tr><tr><td><a href=\"http://snomed.info/id/4231000179109\">4231000179109</a></td><td>informe de mamografía</td></tr><tr><td><a href=\"http://snomed.info/id/4271000179106\">4271000179106</a></td><td>informe de medicina nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/371527006\">371527006</a></td><td>informe de radiología convencional</td></tr><tr><td><a href=\"http://snomed.info/id/4251000179103\">4251000179103</a></td><td>informe de resonancia magnética nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/4261000179100\">4261000179100</a></td><td>informe de tomografía axial computarizada</td></tr><tr><td><a href=\"http://snomed.info/id/235931000179102\">235931000179102</a></td><td>informe de tomografía por emisión de positrones</td></tr><tr><td><a href=\"http://snomed.info/id/4241000179101\">4241000179101</a></td><td>informe de laboratorio</td></tr><tr><td><a href=\"http://snomed.info/id/269071000179107\">269071000179107</a></td><td>Informe de laboratorio de analítica</td></tr><tr><td><a href=\"http://snomed.info/id/4341000179107\">4341000179107</a></td><td>informe de microbiología</td></tr><tr><td><a href=\"http://snomed.info/id/271121000179101\">271121000179101</a></td><td>informe de test de HPV</td></tr><tr><td><a href=\"http://snomed.info/id/5531000179105\">5531000179105</a></td><td>hoja de enfermería</td></tr><tr><td><a href=\"http://snomed.info/id/215791000179105\">215791000179105</a></td><td>informe de electrofisiología</td></tr><tr><td><a href=\"http://snomed.info/id/246961000179100\">246961000179100</a></td><td>informe de endoscopía</td></tr><tr><td><a href=\"http://snomed.info/id/261911000179103\">261911000179103</a></td><td>informe de estudio cardiológico invasivo</td></tr><tr><td><a href=\"http://snomed.info/id/261901000179100\">261901000179100</a></td><td>informe de estudio cardiológico no invasivo</td></tr><tr><td><a href=\"http://snomed.info/id/215801000179109\">215801000179109</a></td><td>informe de fonoaudiología</td></tr><tr><td><a href=\"http://snomed.info/id/6791000179108\">6791000179108</a></td><td>informe de neurofisiología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/261921000179108\">261921000179108</a></td><td>informe de procedimiento de radioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/5501000179100\">5501000179100</a></td><td>informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)</td></tr><tr><td><a href=\"http://snomed.info/id/271171000179102\">271171000179102</a></td><td>informe neuropsicológico</td></tr><tr><td><a href=\"http://snomed.info/id/256691000179104\">256691000179104</a></td><td>resumen de egreso de internación domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/373942005\">373942005</a></td><td>resumen de egreso de paciente internado</td></tr><tr><td><a href=\"http://snomed.info/id/261721000179105\">261721000179105</a></td><td>resumen de egreso en internación de cuidados básicos</td></tr><tr><td><a href=\"http://snomed.info/id/261751000179101\">261751000179101</a></td><td>resumen de egreso en internación de cuidados intensivos</td></tr><tr><td><a href=\"http://snomed.info/id/261741000179104\">261741000179104</a></td><td>resumen de egreso en internación de cuidados intermedios</td></tr><tr><td><a href=\"http://snomed.info/id/261731000179107\">261731000179107</a></td><td>resumen de egreso en internación de cuidados moderados</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-type-code"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-type-code>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VStypeCode"] ; # 
-  fhir:title [ fhir:v "EJE 2 — Tipo detallado de documento"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Tipo detallado de documento según la hoja ValueSets de la especificación nacional."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "271301000179106" ] ;
-         fhir:display [ fhir:v "informe de reunión interdisciplinaria del equipo asistencial" ]
-       ] [
-         fhir:code [ fhir:v "232911000179100" ] ;
-         fhir:display [ fhir:v "datos del certificado de defunción" ]
-       ] [
-         fhir:code [ fhir:v "221331000179102" ] ;
-         fhir:display [ fhir:v "datos del certificado de nacido vivo" ]
-       ] [
-         fhir:code [ fhir:v "7081000179105" ] ;
-         fhir:display [ fhir:v "historia clínica previa escaneada" ]
-       ] [
-         fhir:code [ fhir:v "41000179103" ] ;
-         fhir:display [ fhir:v "historial de inmunizaciones" ]
-       ] [
-         fhir:code [ fhir:v "270081000179106" ] ;
-         fhir:display [ fhir:v "hoja de anestesia" ]
-       ] [
-         fhir:code [ fhir:v "6821000179104" ] ;
-         fhir:display [ fhir:v "hoja de consulta no urgente centralizada - policlínica" ]
-       ] [
-         fhir:code [ fhir:v "5481000179108" ] ;
-         fhir:display [ fhir:v "hoja de consulta no urgente no centralizada" ]
-       ] [
-         fhir:code [ fhir:v "4181000179103" ] ;
-         fhir:display [ fhir:v "registro de enfermería de paciente en policlínica" ]
-       ] [
-         fhir:code [ fhir:v "259531000179109" ] ;
-         fhir:display [ fhir:v "registro de consulta de telemedicina" ]
-       ] [
-         fhir:code [ fhir:v "5461000179100" ] ;
-         fhir:display [ fhir:v "hoja de consulta urgente centralizada" ]
-       ] [
-         fhir:code [ fhir:v "5471000179106" ] ;
-         fhir:display [ fhir:v "hoja de consulta urgente no centralizada" ]
-       ] [
-         fhir:code [ fhir:v "371526002" ] ;
-         fhir:display [ fhir:v "informe de descripción operatoria" ]
-       ] [
-         fhir:code [ fhir:v "230551000179106" ] ;
-         fhir:display [ fhir:v "hoja de traslado especializado" ]
-       ] [
-         fhir:code [ fhir:v "371528001" ] ;
-         fhir:display [ fhir:v "informe de anatomía patológica" ]
-       ] [
-         fhir:code [ fhir:v "6431000179100" ] ;
-         fhir:display [ fhir:v "informe de papanicolaou" ]
-       ] [
-         fhir:code [ fhir:v "258951000179102" ] ;
-         fhir:display [ fhir:v "informe de técnicas auxiliares de anatomía patológica" ]
-       ] [
-         fhir:code [ fhir:v "4211000179102" ] ;
-         fhir:display [ fhir:v "informe de densitometría ósea" ]
-       ] [
-         fhir:code [ fhir:v "4221000179107" ] ;
-         fhir:display [ fhir:v "informe de ecografía" ]
-       ] [
-         fhir:code [ fhir:v "227841000179108" ] ;
-         fhir:display [ fhir:v "informe de ecografía doppler" ]
-       ] [
-         fhir:code [ fhir:v "4231000179109" ] ;
-         fhir:display [ fhir:v "informe de mamografía" ]
-       ] [
-         fhir:code [ fhir:v "4271000179106" ] ;
-         fhir:display [ fhir:v "informe de medicina nuclear" ]
-       ] [
-         fhir:code [ fhir:v "371527006" ] ;
-         fhir:display [ fhir:v "informe de radiología convencional" ]
-       ] [
-         fhir:code [ fhir:v "4251000179103" ] ;
-         fhir:display [ fhir:v "informe de resonancia magnética nuclear" ]
-       ] [
-         fhir:code [ fhir:v "4261000179100" ] ;
-         fhir:display [ fhir:v "informe de tomografía axial computarizada" ]
-       ] [
-         fhir:code [ fhir:v "235931000179102" ] ;
-         fhir:display [ fhir:v "informe de tomografía por emisión de positrones" ]
-       ] [
-         fhir:code [ fhir:v "4241000179101" ] ;
-         fhir:display [ fhir:v "informe de laboratorio" ]
-       ] [
-         fhir:code [ fhir:v "269071000179107" ] ;
-         fhir:display [ fhir:v "Informe de laboratorio de analítica" ]
-       ] [
-         fhir:code [ fhir:v "4341000179107" ] ;
-         fhir:display [ fhir:v "informe de microbiología" ]
-       ] [
-         fhir:code [ fhir:v "271121000179101" ] ;
-         fhir:display [ fhir:v "informe de test de HPV" ]
-       ] [
-         fhir:code [ fhir:v "5531000179105" ] ;
-         fhir:display [ fhir:v "hoja de enfermería" ]
-       ] [
-         fhir:code [ fhir:v "215791000179105" ] ;
-         fhir:display [ fhir:v "informe de electrofisiología" ]
-       ] [
-         fhir:code [ fhir:v "246961000179100" ] ;
-         fhir:display [ fhir:v "informe de endoscopía" ]
-       ] [
-         fhir:code [ fhir:v "261911000179103" ] ;
-         fhir:display [ fhir:v "informe de estudio cardiológico invasivo" ]
-       ] [
-         fhir:code [ fhir:v "261901000179100" ] ;
-         fhir:display [ fhir:v "informe de estudio cardiológico no invasivo" ]
-       ] [
-         fhir:code [ fhir:v "215801000179109" ] ;
-         fhir:display [ fhir:v "informe de fonoaudiología" ]
-       ] [
-         fhir:code [ fhir:v "6791000179108" ] ;
-         fhir:display [ fhir:v "informe de neurofisiología clínica" ]
-       ] [
-         fhir:code [ fhir:v "261921000179108" ] ;
-         fhir:display [ fhir:v "informe de procedimiento de radioterapia" ]
-       ] [
-         fhir:code [ fhir:v "5501000179100" ] ;
-         fhir:display [ fhir:v "informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)" ]
-       ] [
-         fhir:code [ fhir:v "271171000179102" ] ;
-         fhir:display [ fhir:v "informe neuropsicológico" ]
-       ] [
-         fhir:code [ fhir:v "256691000179104" ] ;
-         fhir:display [ fhir:v "resumen de egreso de internación domiciliaria" ]
-       ] [
-         fhir:code [ fhir:v "373942005" ] ;
-         fhir:display [ fhir:v "resumen de egreso de paciente internado" ]
-       ] [
-         fhir:code [ fhir:v "261721000179105" ] ;
-         fhir:display [ fhir:v "resumen de egreso en internación de cuidados básicos" ]
-       ] [
-         fhir:code [ fhir:v "261751000179101" ] ;
-         fhir:display [ fhir:v "resumen de egreso en internación de cuidados intensivos" ]
-       ] [
-         fhir:code [ fhir:v "261741000179104" ] ;
-         fhir:display [ fhir:v "resumen de egreso en internación de cuidados intermedios" ]
-       ] [
-         fhir:code [ fhir:v "261731000179107" ] ;
-         fhir:display [ fhir:v "resumen de egreso en internación de cuidados moderados" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-type-code"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-type-code</b></p><a name=\"vs-type-code\"> </a><a name=\"hcvs-type-code\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> versión Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/271301000179106\">271301000179106</a></td><td>informe de reunión interdisciplinaria del equipo asistencial</td></tr><tr><td><a href=\"http://snomed.info/id/232911000179100\">232911000179100</a></td><td>datos del certificado de defunción</td></tr><tr><td><a href=\"http://snomed.info/id/221331000179102\">221331000179102</a></td><td>datos del certificado de nacido vivo</td></tr><tr><td><a href=\"http://snomed.info/id/7081000179105\">7081000179105</a></td><td>historia clínica previa escaneada</td></tr><tr><td><a href=\"http://snomed.info/id/41000179103\">41000179103</a></td><td>historial de inmunizaciones</td></tr><tr><td><a href=\"http://snomed.info/id/270081000179106\">270081000179106</a></td><td>hoja de anestesia</td></tr><tr><td><a href=\"http://snomed.info/id/6821000179104\">6821000179104</a></td><td>hoja de consulta no urgente centralizada - policlínica</td></tr><tr><td><a href=\"http://snomed.info/id/5481000179108\">5481000179108</a></td><td>hoja de consulta no urgente no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/4181000179103\">4181000179103</a></td><td>registro de enfermería de paciente en policlínica</td></tr><tr><td><a href=\"http://snomed.info/id/259531000179109\">259531000179109</a></td><td>registro de consulta de telemedicina</td></tr><tr><td><a href=\"http://snomed.info/id/5461000179100\">5461000179100</a></td><td>hoja de consulta urgente centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/5471000179106\">5471000179106</a></td><td>hoja de consulta urgente no centralizada</td></tr><tr><td><a href=\"http://snomed.info/id/371526002\">371526002</a></td><td>informe de descripción operatoria</td></tr><tr><td><a href=\"http://snomed.info/id/230551000179106\">230551000179106</a></td><td>hoja de traslado especializado</td></tr><tr><td><a href=\"http://snomed.info/id/371528001\">371528001</a></td><td>informe de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/6431000179100\">6431000179100</a></td><td>informe de papanicolaou</td></tr><tr><td><a href=\"http://snomed.info/id/258951000179102\">258951000179102</a></td><td>informe de técnicas auxiliares de anatomía patológica</td></tr><tr><td><a href=\"http://snomed.info/id/4211000179102\">4211000179102</a></td><td>informe de densitometría ósea</td></tr><tr><td><a href=\"http://snomed.info/id/4221000179107\">4221000179107</a></td><td>informe de ecografía</td></tr><tr><td><a href=\"http://snomed.info/id/227841000179108\">227841000179108</a></td><td>informe de ecografía doppler</td></tr><tr><td><a href=\"http://snomed.info/id/4231000179109\">4231000179109</a></td><td>informe de mamografía</td></tr><tr><td><a href=\"http://snomed.info/id/4271000179106\">4271000179106</a></td><td>informe de medicina nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/371527006\">371527006</a></td><td>informe de radiología convencional</td></tr><tr><td><a href=\"http://snomed.info/id/4251000179103\">4251000179103</a></td><td>informe de resonancia magnética nuclear</td></tr><tr><td><a href=\"http://snomed.info/id/4261000179100\">4261000179100</a></td><td>informe de tomografía axial computarizada</td></tr><tr><td><a href=\"http://snomed.info/id/235931000179102\">235931000179102</a></td><td>informe de tomografía por emisión de positrones</td></tr><tr><td><a href=\"http://snomed.info/id/4241000179101\">4241000179101</a></td><td>informe de laboratorio</td></tr><tr><td><a href=\"http://snomed.info/id/269071000179107\">269071000179107</a></td><td>Informe de laboratorio de analítica</td></tr><tr><td><a href=\"http://snomed.info/id/4341000179107\">4341000179107</a></td><td>informe de microbiología</td></tr><tr><td><a href=\"http://snomed.info/id/271121000179101\">271121000179101</a></td><td>informe de test de HPV</td></tr><tr><td><a href=\"http://snomed.info/id/5531000179105\">5531000179105</a></td><td>hoja de enfermería</td></tr><tr><td><a href=\"http://snomed.info/id/215791000179105\">215791000179105</a></td><td>informe de electrofisiología</td></tr><tr><td><a href=\"http://snomed.info/id/246961000179100\">246961000179100</a></td><td>informe de endoscopía</td></tr><tr><td><a href=\"http://snomed.info/id/261911000179103\">261911000179103</a></td><td>informe de estudio cardiológico invasivo</td></tr><tr><td><a href=\"http://snomed.info/id/261901000179100\">261901000179100</a></td><td>informe de estudio cardiológico no invasivo</td></tr><tr><td><a href=\"http://snomed.info/id/215801000179109\">215801000179109</a></td><td>informe de fonoaudiología</td></tr><tr><td><a href=\"http://snomed.info/id/6791000179108\">6791000179108</a></td><td>informe de neurofisiología clínica</td></tr><tr><td><a href=\"http://snomed.info/id/261921000179108\">261921000179108</a></td><td>informe de procedimiento de radioterapia</td></tr><tr><td><a href=\"http://snomed.info/id/5501000179100\">5501000179100</a></td><td>informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)</td></tr><tr><td><a href=\"http://snomed.info/id/271171000179102\">271171000179102</a></td><td>informe neuropsicológico</td></tr><tr><td><a href=\"http://snomed.info/id/256691000179104\">256691000179104</a></td><td>resumen de egreso de internación domiciliaria</td></tr><tr><td><a href=\"http://snomed.info/id/373942005\">373942005</a></td><td>resumen de egreso de paciente internado</td></tr><tr><td><a href=\"http://snomed.info/id/261721000179105\">261721000179105</a></td><td>resumen de egreso en internación de cuidados básicos</td></tr><tr><td><a href=\"http://snomed.info/id/261751000179101\">261751000179101</a></td><td>resumen de egreso en internación de cuidados intensivos</td></tr><tr><td><a href=\"http://snomed.info/id/261741000179104\">261741000179104</a></td><td>resumen de egreso en internación de cuidados intermedios</td></tr><tr><td><a href=\"http://snomed.info/id/261731000179107\">261731000179107</a></td><td>resumen de egreso en internación de cuidados moderados</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-type-code"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VStypeCode"] ;
+  fhir:ValueSet.title [ fhir:value "EJE 2 — Tipo detallado de documento"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Tipo detallado de documento según la hoja ValueSets de la especificación nacional."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "271301000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de reunión interdisciplinaria del equipo asistencial" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "232911000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "datos del certificado de defunción" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "221331000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "datos del certificado de nacido vivo" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "7081000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "historia clínica previa escaneada" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "41000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "historial de inmunizaciones" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "270081000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de anestesia" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "6821000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta no urgente centralizada - policlínica" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5481000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta no urgente no centralizada" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4181000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "registro de enfermería de paciente en policlínica" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "259531000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "registro de consulta de telemedicina" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5461000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta urgente centralizada" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5471000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de consulta urgente no centralizada" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "371526002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de descripción operatoria" ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "230551000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de traslado especializado" ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "371528001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de anatomía patológica" ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "6431000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de papanicolaou" ]
+       ], [
+         fhir:index 16 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "258951000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de técnicas auxiliares de anatomía patológica" ]
+       ], [
+         fhir:index 17 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4211000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de densitometría ósea" ]
+       ], [
+         fhir:index 18 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4221000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de ecografía" ]
+       ], [
+         fhir:index 19 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "227841000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de ecografía doppler" ]
+       ], [
+         fhir:index 20 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4231000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de mamografía" ]
+       ], [
+         fhir:index 21 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4271000179106" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de medicina nuclear" ]
+       ], [
+         fhir:index 22 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "371527006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de radiología convencional" ]
+       ], [
+         fhir:index 23 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4251000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de resonancia magnética nuclear" ]
+       ], [
+         fhir:index 24 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4261000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de tomografía axial computarizada" ]
+       ], [
+         fhir:index 25 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "235931000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de tomografía por emisión de positrones" ]
+       ], [
+         fhir:index 26 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4241000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de laboratorio" ]
+       ], [
+         fhir:index 27 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "269071000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Informe de laboratorio de analítica" ]
+       ], [
+         fhir:index 28 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "4341000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de microbiología" ]
+       ], [
+         fhir:index 29 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "271121000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de test de HPV" ]
+       ], [
+         fhir:index 30 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5531000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "hoja de enfermería" ]
+       ], [
+         fhir:index 31 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "215791000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de electrofisiología" ]
+       ], [
+         fhir:index 32 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "246961000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de endoscopía" ]
+       ], [
+         fhir:index 33 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261911000179103" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de estudio cardiológico invasivo" ]
+       ], [
+         fhir:index 34 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261901000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de estudio cardiológico no invasivo" ]
+       ], [
+         fhir:index 35 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "215801000179109" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de fonoaudiología" ]
+       ], [
+         fhir:index 36 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "6791000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de neurofisiología clínica" ]
+       ], [
+         fhir:index 37 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261921000179108" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de procedimiento de radioterapia" ]
+       ], [
+         fhir:index 38 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "5501000179100" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe de procedimiento diagnóstico y/o terapéutico (no quirúrgico)" ]
+       ], [
+         fhir:index 39 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "271171000179102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "informe neuropsicológico" ]
+       ], [
+         fhir:index 40 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "256691000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso de internación domiciliaria" ]
+       ], [
+         fhir:index 41 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "373942005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso de paciente internado" ]
+       ], [
+         fhir:index 42 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261721000179105" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso en internación de cuidados básicos" ]
+       ], [
+         fhir:index 43 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261751000179101" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso en internación de cuidados intensivos" ]
+       ], [
+         fhir:index 44 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261741000179104" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso en internación de cuidados intermedios" ]
+       ], [
+         fhir:index 45 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "261731000179107" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "resumen de egreso en internación de cuidados moderados" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-type-code.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

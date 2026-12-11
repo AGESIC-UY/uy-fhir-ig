@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez II</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Pasaporte: D1234567.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p><b>Juan Carlos Pérez Rodríguez II</b></p><p>MRN: MRN1234 (dominio https://example.org/institucion/identificadores/pacientes). Pasaporte: D1234567.</p><p>Sexo asignado al nacer: masculino. Sexo administrativo: masculino.</p><p>Fecha de nacimiento: 1980-01-01.</p><p>Teléfono móvil: +598 99 123 456. Correo electrónico: juan.perez@example.com</p></div>"
   },
   "extension" : [{
     "extension" : [{
@@ -15,9 +15,8 @@
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
-          "version" : "http://snomed.info/sct/900000000000207008/version/20250201",
           "code" : "446151000124109",
-          "display" : "Identifies as male gender"
+          "display" : "Identidad de género masculina"
         }]
       }
     }],
@@ -30,7 +29,7 @@
         "coding" : [{
           "system" : "http://loinc.org",
           "code" : "LA29519-8",
-          "display" : "she/her/her/hers/herself"
+          "display" : "She/her/her/hers/herself"
         }]
       }
     }],
@@ -53,7 +52,7 @@
         "coding" : [{
           "system" : "http://loinc.org",
           "code" : "76689-9",
-          "display" : "Sex assigned at birth"
+          "display" : "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"
         }]
       }
     }],

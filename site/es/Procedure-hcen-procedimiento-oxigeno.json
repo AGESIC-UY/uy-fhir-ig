@@ -6,14 +6,15 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Indicación/recomendación: administración de oxígeno.</p></div>"
   },
   "status" : "completed",
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "258061000179103",
-      "display" : "Indicación/recomendación"
+      "display" : "Indicación no farmacológica (entidad observable)"
     }]
   },
   "subject" : {

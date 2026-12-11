@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>Guillermo Sousa ejerce como médico traumatólogo, especialidad traumatología y ortopedia, en Administración de los Servicios de Salud del Estado (ASSE).</p></div>
   </text>
   <active value="true"/>
   <practitioner>
@@ -22,7 +22,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="309343006"/>
-      <display value="médico"/>
+      <display value="Médico"/>
     </coding>
     <text value="Médico traumatólogo"/>
   </code>
@@ -30,7 +30,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="394801008"/>
-      <display value="traumatología y ortopedia"/>
+      <display value="Traumatología y ortopedia"/>
     </coding>
   </specialty>
 </PractitionerRole>

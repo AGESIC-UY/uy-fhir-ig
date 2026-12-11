@@ -6,7 +6,8 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Guillermo Sousa ejerce como médico traumatólogo, especialidad traumatología y ortopedia, en Administración de los Servicios de Salud del Estado (ASSE).</p></div>"
   },
   "active" : true,
   "practitioner" : {
@@ -21,7 +22,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "309343006",
-      "display" : "médico"
+      "display" : "Médico"
     }],
     "text" : "Médico traumatólogo"
   }],
@@ -29,7 +30,7 @@
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "394801008",
-      "display" : "traumatología y ortopedia"
+      "display" : "Traumatología y ortopedia"
     }]
   }]
 }

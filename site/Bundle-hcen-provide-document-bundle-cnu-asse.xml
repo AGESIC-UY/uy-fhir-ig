@@ -28,7 +28,7 @@
             <coding>
               <system value="http://snomed.info/sct"/>
               <code value="6821000179104"/>
-              <display value="hoja de consulta no urgente centralizada - policlínica"/>
+              <display value="Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"/>
             </coding>
           </valueCodeableConcept>
         </extension>
@@ -128,14 +128,13 @@
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="6821000179104"/>
-            <display value="hoja de consulta no urgente centralizada - policlínica"/>
+            <display value="Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"/>
           </coding>
         </type>
         <category>
           <coding>
             <system value="http://loinc.org"/>
             <code value="34108-1"/>
-            <display value="hoja de consulta no urgente"/>
           </coding>
         </category>
         <subject>
@@ -154,7 +153,7 @@
           <coding>
             <system value="http://terminology.hl7.org/CodeSystem/v3-Confidentiality"/>
             <code value="N"/>
-            <display value="normal"/>
+            <display value="Normal"/>
           </coding>
         </securityLabel>
         <content>
@@ -173,7 +172,7 @@
           <format>
             <system value="http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode"/>
             <code value="urn:ihe:iti:xds:2017:mimeTypeSufficient"/>
-            <display value="mimeType Sufficient"/>
+            <display value="MimeType Sufficient"/>
           </format>
         </content>
         <context>
@@ -185,14 +184,14 @@
             <coding>
               <system value="http://snomed.info/sct"/>
               <code value="33022008"/>
-              <display value="Hospital-based outpatient department"/>
+              <display value="Departamento de atención ambulatoria dependiente de institución hospitalaria"/>
             </coding>
           </facilityType>
           <practiceSetting>
             <coding>
               <system value="http://snomed.info/sct"/>
               <code value="700232004"/>
-              <display value="servicio de medicina general"/>
+              <display value="Servicio de medicina general"/>
             </coding>
           </practiceSetting>
           <sourcePatientInfo>
@@ -244,7 +243,6 @@
                 <coding>
                   <system value="http://loinc.org"/>
                   <code value="34108-1"/>
-                  <display value="hoja de consulta no urgente"/>
                 </coding>
               </type>
               <subject>
@@ -268,7 +266,6 @@
                   <coding>
                     <system value="http://loinc.org"/>
                     <code value="10154-3"/>
-                    <display value="Motivo de consulta"/>
                   </coding>
                 </code>
                 <text>
@@ -284,7 +281,6 @@
                   <coding>
                     <system value="http://loinc.org"/>
                     <code value="11450-4"/>
-                    <display value="Diagnostico"/>
                   </coding>
                 </code>
                 <text>
@@ -300,7 +296,6 @@
                   <coding>
                     <system value="http://loinc.org"/>
                     <code value="47519-4"/>
-                    <display value="Procedimientos relevantes realizados"/>
                   </coding>
                 </code>
                 <text>
@@ -319,7 +314,7 @@
                   <coding>
                     <system value="http://snomed.info/sct"/>
                     <code value="258081000179106"/>
-                    <display value="Tratamiento no farmacológico indicado al final de la asistencia"/>
+                    <display value="Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)"/>
                   </coding>
                 </code>
                 <text>
@@ -335,7 +330,6 @@
                   <coding>
                     <system value="http://loinc.org"/>
                     <code value="29305-0"/>
-                    <display value="Tratamiento farmacológico indicado al final de la asistencia"/>
                   </coding>
                 </code>
                 <text>
@@ -351,7 +345,6 @@
                   <coding>
                     <system value="http://loinc.org"/>
                     <code value="18776-5"/>
-                    <display value="Instrucciones de seguimiento"/>
                   </coding>
                 </code>
                 <text>
@@ -391,7 +384,7 @@
                     <coding>
                       <system value="http://loinc.org"/>
                       <code value="76689-9"/>
-                      <display value="Sex assigned at birth"/>
+                      <display value="Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"/>
                     </coding>
                   </valueCodeableConcept>
                 </extension>
@@ -476,20 +469,20 @@
               <class>
                 <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
                 <code value="AMB"/>
-                <display value="ambulatory"/>
+                <display value="Ambulatory"/>
               </class>
               <type>
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="6821000179104"/>
-                  <display value="hoja de consulta no urgente centralizada - policlínica"/>
+                  <display value="Hoja de consulta no urgente centralizada - policlínica (elemento de registro)"/>
                 </coding>
               </type>
               <serviceType>
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="700232004"/>
-                  <display value="servicio de medicina general"/>
+                  <display value="Servicio de medicina general"/>
                 </coding>
               </serviceType>
               <subject>
@@ -541,14 +534,14 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="59058001"/>
-                  <display value="médico general"/>
+                  <display value="Médico general"/>
                 </coding>
               </code>
               <specialty>
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="394802001"/>
-                  <display value="medicina general"/>
+                  <display value="Medicina general"/>
                 </coding>
               </specialty>
             </PractitionerRole>
@@ -663,14 +656,14 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="7611000179107"/>
-                  <display value="motivo de consulta"/>
+                  <display value="Descripción del motivo de consulta (entidad observable)"/>
                 </coding>
               </category>
               <code>
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="80313002"/>
-                  <display value="palpitaciones (hallazgo)"/>
+                  <display value="Palpitaciones"/>
                 </coding>
               </code>
               <subject>
@@ -709,14 +702,14 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="439401001"/>
-                  <display value="Diagnostico"/>
+                  <display value="Diagnóstico"/>
                 </coding>
               </category>
               <code>
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="38341003"/>
-                  <display value="hipertensión arterial (trastorno)"/>
+                  <display value="Hipertensión arterial"/>
                 </coding>
               </code>
               <subject>
@@ -742,7 +735,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="29303009"/>
-                  <display value="procedimiento electrocardiográfico (procedimiento)"/>
+                  <display value="Procedimiento electrocardiográfico"/>
                 </coding>
               </code>
               <subject>
@@ -752,7 +745,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="280413001"/>
-                  <display value="resultado normal"/>
+                  <display value="Resultado normal"/>
                 </coding>
               </outcome>
             </Procedure>
@@ -775,7 +768,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="46973005"/>
-                  <display value="medir la presión arterial (procedimiento)"/>
+                  <display value="Medir la presión arterial"/>
                 </coding>
               </code>
               <subject>
@@ -785,7 +778,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="280415008"/>
-                  <display value="resultado anormal"/>
+                  <display value="Resultado anormal"/>
                 </coding>
               </outcome>
               <note>
@@ -812,7 +805,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="386619000"/>
-                  <display value="Low sodium diet"/>
+                  <display value="Dieta hiposódica"/>
                 </coding>
               </code>
               <subject>
@@ -840,7 +833,7 @@
                 <coding>
                   <system value="http://snomed.info/sct"/>
                   <code value="318853004"/>
-                  <display value="Enalapril maleate 10 mg oral tablet"/>
+                  <display value="Maleato de enalapril 10 mg comprimido oral"/>
                 </coding>
               </medicationCodeableConcept>
               <subject>
@@ -938,7 +931,6 @@
               <coding>
                 <system value="http://loinc.org"/>
                 <code value="76689-9"/>
-                <display value="Sex assigned at birth"/>
               </coding>
             </valueCodeableConcept>
           </extension>
@@ -1086,14 +1078,14 @@
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="59058001"/>
-            <display value="médico general"/>
+            <display value="Médico general"/>
           </coding>
         </code>
         <specialty>
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="394802001"/>
-            <display value="medicina general"/>
+            <display value="Medicina general"/>
           </coding>
         </specialty>
       </PractitionerRole>

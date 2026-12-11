@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,70 +7,138 @@
 
 <http://fhir.hcen.gub.uy/ValueSet/vs-motivos-consulta> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "vs-motivos-consulta"] ; # 
-  fhir:language [ fhir:v "es"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-motivos-consulta</b></p><a name=\"vs-motivos-consulta\"> </a><a name=\"hcvs-motivos-consulta\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> version ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/80313002\">80313002</a></td><td>palpitaciones (hallazgo)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/185349003\">185349003</a></td><td>control de salud (procedimiento)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/248228001\">248228001</a></td><td>lipotimia (hallazgo)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/68154008\">68154008</a></td><td>tos crónica</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/60845006\">60845006</a></td><td>disnea de esfuerzo</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/25064002\">25064002</a></td><td>cefalea (hallazgo)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/21522001\">21522001</a></td><td>dolor abdominal (hallazgo)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/300995000\">300995000</a></td><td>angina de esfuerzo (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/371807002\">371807002</a></td><td>angina de pecho atípica (trastorno)</td></tr><tr><td><a href=\"http://snomed.info/sct/5631000179106/id/67882000\">67882000</a></td><td>prurito de la vulva (trastorno)</td></tr></table></li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.hcen.gub.uy/ValueSet/vs-motivos-consulta"^^xsd:anyURI ;
-     fhir:l <http://fhir.hcen.gub.uy/ValueSet/vs-motivos-consulta>
-  ] ; # 
-  fhir:version [ fhir:v "0.2.0"] ; # 
-  fhir:name [ fhir:v "VSMotivosConsulta"] ; # 
-  fhir:title [ fhir:v "Conjunto de Valores Motivos de Consulta"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2026-10-28T18:02:56-03:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "AGESIC"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "AGESIC" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Motivos de consulta: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña MC)."] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/5631000179106/version/20260615" ] ;
-       fhir:concept ( [
-         fhir:code [ fhir:v "80313002" ] ;
-         fhir:display [ fhir:v "palpitaciones (hallazgo)" ]
-       ] [
-         fhir:code [ fhir:v "185349003" ] ;
-         fhir:display [ fhir:v "control de salud (procedimiento)" ]
-       ] [
-         fhir:code [ fhir:v "248228001" ] ;
-         fhir:display [ fhir:v "lipotimia (hallazgo)" ]
-       ] [
-         fhir:code [ fhir:v "68154008" ] ;
-         fhir:display [ fhir:v "tos crónica" ]
-       ] [
-         fhir:code [ fhir:v "60845006" ] ;
-         fhir:display [ fhir:v "disnea de esfuerzo" ]
-       ] [
-         fhir:code [ fhir:v "25064002" ] ;
-         fhir:display [ fhir:v "cefalea (hallazgo)" ]
-       ] [
-         fhir:code [ fhir:v "21522001" ] ;
-         fhir:display [ fhir:v "dolor abdominal (hallazgo)" ]
-       ] [
-         fhir:code [ fhir:v "300995000" ] ;
-         fhir:display [ fhir:v "angina de esfuerzo (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "371807002" ] ;
-         fhir:display [ fhir:v "angina de pecho atípica (trastorno)" ]
-       ] [
-         fhir:code [ fhir:v "67882000" ] ;
-         fhir:display [ fhir:v "prurito de la vulva (trastorno)" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "vs-motivos-consulta"] ;
+  fhir:Resource.language [ fhir:value "es"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-motivos-consulta</b></p><a name=\"vs-motivos-consulta\"> </a><a name=\"hcvs-motivos-consulta\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615\"> versión ?http://snomed.info/sct/5631000179106/version/20260615</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/80313002\">80313002</a></td><td>Palpitaciones</td></tr><tr><td><a href=\"http://snomed.info/id/185349003\">185349003</a></td><td>Control de salud</td></tr><tr><td><a href=\"http://snomed.info/id/248228001\">248228001</a></td><td>Lipotimia</td></tr><tr><td><a href=\"http://snomed.info/id/68154008\">68154008</a></td><td>Tos crónica</td></tr><tr><td><a href=\"http://snomed.info/id/60845006\">60845006</a></td><td>Disnea de esfuerzo</td></tr><tr><td><a href=\"http://snomed.info/id/25064002\">25064002</a></td><td>Cefalea</td></tr><tr><td><a href=\"http://snomed.info/id/21522001\">21522001</a></td><td>Dolor abdominal</td></tr><tr><td><a href=\"http://snomed.info/id/300995000\">300995000</a></td><td>Angina de esfuerzo</td></tr><tr><td><a href=\"http://snomed.info/id/371807002\">371807002</a></td><td>Angina de pecho atípica</td></tr><tr><td><a href=\"http://snomed.info/id/67882000\">67882000</a></td><td>Prurito de la vulva</td></tr><tr><td><a href=\"http://snomed.info/id/444899003\">444899003</a></td><td>Dolor en antebrazo</td></tr><tr><td><a href=\"http://snomed.info/id/279039007\">279039007</a></td><td>Lumbalgia</td></tr><tr><td><a href=\"http://snomed.info/id/61582004\">61582004</a></td><td>Rinitis alérgica</td></tr><tr><td><a href=\"http://snomed.info/id/16227811000119102\">16227811000119102</a></td><td>Prurito de ambos ojos</td></tr><tr><td><a href=\"http://snomed.info/id/890090001\">890090001</a></td><td>Prurito de ambas manos</td></tr><tr><td><a href=\"http://snomed.info/id/162397003\">162397003</a></td><td>Dolor de garganta</td></tr><tr><td><a href=\"http://snomed.info/id/431416001\">431416001</a></td><td>Dolor menstrual</td></tr><tr><td><a href=\"http://snomed.info/id/247373008\">247373008</a></td><td>Dolor de tobillo</td></tr><tr><td><a href=\"http://snomed.info/id/301354004\">301354004</a></td><td>Dolor de oído</td></tr><tr><td><a href=\"http://snomed.info/id/16331000\">16331000</a></td><td>Pirosis</td></tr><tr><td><a href=\"http://snomed.info/id/14760008\">14760008</a></td><td>Estreñimiento</td></tr><tr><td><a href=\"http://snomed.info/id/68962001\">68962001</a></td><td>Mialgia</td></tr><tr><td><a href=\"http://snomed.info/id/418290006\">418290006</a></td><td>Prurito</td></tr><tr><td><a href=\"http://snomed.info/id/34840004\">34840004</a></td><td>Tendinitis</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.hcen.gub.uy/ValueSet/vs-motivos-consulta"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.1"] ;
+  fhir:ValueSet.name [ fhir:value "VSMotivosConsulta"] ;
+  fhir:ValueSet.title [ fhir:value "Conjunto de Valores Motivos de Consulta"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T16:45:31-03:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "AGESIC"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "AGESIC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Motivos de consulta: listado de códigos SNOMED CT de prueba (docs/Códigos para prueba FHIR.xlsx, pestaña MC)."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "http://snomed.info/sct/5631000179106/version/20260615" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "80313002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Palpitaciones" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "185349003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Control de salud" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "248228001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Lipotimia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "68154008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tos crónica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "60845006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Disnea de esfuerzo" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "25064002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Cefalea" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "21522001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor abdominal" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "300995000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Angina de esfuerzo" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "371807002" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Angina de pecho atípica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "67882000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Prurito de la vulva" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "444899003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor en antebrazo" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "279039007" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Lumbalgia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "61582004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Rinitis alérgica" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "16227811000119102" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Prurito de ambos ojos" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "890090001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Prurito de ambas manos" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "162397003" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor de garganta" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "431416001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor menstrual" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "247373008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor de tobillo" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "301354004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Dolor de oído" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "16331000" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Pirosis" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "14760008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Estreñimiento" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "68962001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mialgia" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "418290006" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Prurito" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34840004" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tendinitis" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/ValueSet/vs-motivos-consulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

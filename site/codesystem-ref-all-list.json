@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-barrios-localidades-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSBarriosLocalidadesUY",
     "title" : "Sistema de códigos de barrios y localidades postales de Uruguay",
@@ -12,7 +12,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-codigos-postales-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSCodigosPostalesUY",
     "title" : "Sistema de códigos postales de Uruguay",
@@ -23,7 +23,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-departamentos-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSDepartamentosUY",
     "title" : "Sistema de códigos de departamentos de Uruguay",
@@ -34,7 +34,7 @@
   },
   {
     "url" : "http://fhir.hcen.gub.uy/CodeSystem/cs-localidades-uy",
-    "version" : "0.2.0",
+    "version" : "0.2.1",
     "status" : "draft",
     "name" : "CSLocalidadesUY",
     "title" : "Localidades de Uruguay (OSE)",
@@ -402,12 +402,12 @@
     "oids" : ["2.16.840.1.113883.6.1"],
     "uses" : {
     },
-    "ValueSet-vs-class-code.html" : "EJE 1 — Tipo genérico de documento",
-    "http://hl7.org/fhir/R4/valueset-doc-section-codes.html" : "Document Section Codes",
     "http://hl7.org/fhir/R4/valueset-doc-typecodes.html" : "FHIR Document Type Codes",
+    "ValueSet-vs-class-code.html" : "EJE 1 — Tipo genérico de documento",
     "ValueSet-vs-pronombres-uy.html" : "Pronombres personales en Uruguay",
+    "http://hl7.org/fhir/R4/valueset-doc-section-codes.html" : "Document Section Codes",
     "http://hl7.org/fhir/R4/valueset-document-classcodes.html" : "Document Class Value Set",
-    "http://terminology.hl7.org/7.3.0/ValueSet-recorded-sex-or-gender-type.html" : "Recorded Sex Or Gender Type"
+    "http://terminology.hl7.org/7.5.0/ValueSet-recorded-sex-or-gender-type.html" : "Recorded Sex Or Gender Type"
   },
   {
     "url" : "http://snomed.info/sct",
@@ -419,49 +419,49 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
-    "http://hl7.org/fhir/R4/valueset-condition-stage-type.html" : "Condition Stage Type",
-    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity",
-    "ValueSet-vs-diagnostico-consulta.html" : "Conjunto de Valores Diagnósticos",
-    "ValueSet-vs-practice-setting.html" : "EJE 3 — Servicio médico del documento",
-    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
-    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
-    "ValueSet-vs-condition-category-cnu.html" : "Conjunto de Valores Categoría de Condition (CNU)",
-    "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
-    "ValueSet-vs-medicamentos.html" : "Conjunto de Valores Medicamentos (borrador)",
-    "http://hl7.org/fhir/R4/valueset-administration-method-codes.html" : "SNOMED CT Administration Method Codes",
-    "http://hl7.org/fhir/R4/valueset-reason-medication-not-given-codes.html" : "SNOMED CT Reason Medication Not Given Codes",
-    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
-    "http://hl7.org/fhir/R4/valueset-manifestation-or-symptom.html" : "Manifestation and Symptom Codes",
-    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
-    "ValueSet-vs-procedimientos.html" : "Conjunto de Valores Procedimientos",
-    "http://hl7.org/fhir/R4/valueset-condition-stage.html" : "Condition Stage",
-    "http://hl7.org/fhir/R4/valueset-condition-severity.html" : "Condition/Diagnosis Severity",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
-    "ValueSet-vs-sitio-administracion.html" : "Conjunto de Valores Sitio de Administración (borrador)",
-    "ValueSet-vs-type-code.html" : "EJE 2 — Tipo detallado de documento",
-    "ValueSet-vs-motivos-consulta.html" : "Conjunto de Valores Motivos de Consulta",
-    "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
-    "ValueSet-vs-resultado-procedimiento.html" : "Conjunto de Valores Resultado de Procedimiento",
-    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
-    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
-    "http://hl7.org/fhir/R4/valueset-medication-codes.html" : "SNOMED CT Medication Codes",
-    "http://hl7.org/fhir/R4/valueset-encounter-reason.html" : "Encounter Reason Codes",
-    "ValueSet-vs-rol-profesional.html" : "Conjunto de Valores Rol del Profesional",
     "ValueSet-vs-especialidad-medica.html" : "Conjunto de Valores Especialidad Médica",
+    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+    "ValueSet-vs-motivos-consulta.html" : "Conjunto de Valores Motivos de Consulta",
+    "ValueSet-vs-diagnostico-consulta.html" : "Conjunto de Valores Diagnósticos",
+    "http://hl7.org/fhir/R4/valueset-administration-method-codes.html" : "SNOMED CT Administration Method Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
+    "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
+    "ValueSet-vs-sitio-administracion.html" : "Conjunto de Valores Sitio de Administración (borrador)",
+    "http://hl7.org/fhir/R4/valueset-encounter-reason.html" : "Encounter Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity",
+    "ValueSet-vs-condition-category-cnu.html" : "Conjunto de Valores Categoría de Condition (CNU)",
+    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
     "ValueSet-vs-tipo-procedimiento.html" : "Conjunto de Valores Tipo de Procedimiento (borrador)",
+    "http://hl7.org/fhir/R4/valueset-medication-codes.html" : "SNOMED CT Medication Codes",
+    "ValueSet-vs-rol-profesional.html" : "Conjunto de Valores Rol del Profesional",
+    "ValueSet-vs-type-code.html" : "EJE 2 — Tipo detallado de documento",
+    "ValueSet-vs-procedimientos.html" : "Conjunto de Valores Procedimientos",
+    "http://hl7.org/fhir/R4/valueset-manifestation-or-symptom.html" : "Manifestation and Symptom Codes",
+    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
+    "ValueSet-vs-solicitud-procedimiento.html" : "Conjunto de Valores Solicitud de Procedimiento (borrador)",
+    "http://hl7.org/fhir/R4/valueset-procedure-not-performed-reason.html" : "Procedure Not Performed Reason (SNOMED-CT)",
     "http://hl7.org/fhir/R4/valueset-additional-instruction-codes.html" : "SNOMED CT Additional Dosage Instructions",
     "http://hl7.org/fhir/R4/valueset-c80-facilitycodes.html" : "Facility Type Code Value Set",
-    "ValueSet-vs-solicitud-procedimiento.html" : "Conjunto de Valores Solicitud de Procedimiento (borrador)",
-    "http://hl7.org/fhir/R4/valueset-procedure-not-performed-reason.html" : "Procedure Not Performed Reason (SNOMED-CT)"
+    "ValueSet-vs-medicamentos.html" : "Conjunto de Valores Medicamentos (borrador)",
+    "ValueSet-vs-resultado-procedimiento.html" : "Conjunto de Valores Resultado de Procedimiento",
+    "http://hl7.org/fhir/R4/valueset-condition-stage.html" : "Condition Stage",
+    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
+    "ValueSet-vs-practice-setting.html" : "EJE 3 — Servicio médico del documento",
+    "http://hl7.org/fhir/R4/valueset-condition-stage-type.html" : "Condition Stage Type",
+    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
+    "http://hl7.org/fhir/R4/valueset-reason-medication-not-given-codes.html" : "SNOMED CT Reason Medication Not Given Codes",
+    "http://hl7.org/fhir/R4/valueset-condition-severity.html" : "Condition/Diagnosis Severity",
+    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/admit-source",
-    "version" : "1.0.1",
+    "version" : "2.0.0",
     "status" : "active",
     "name" : "AdmitSource",
     "title" : "Admit source",
@@ -529,7 +529,7 @@
     "oids" : ["2.16.840.1.113883.4.642.4.1048"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity"
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/diagnosis-role",
@@ -713,7 +713,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/organization-type",
-    "version" : "2.0.1",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "OrganizationType",
     "title" : "Organization type",
@@ -769,7 +769,7 @@
     "oids" : ["2.16.840.1.113883.18.36"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v2-0092.html" : "hl7VS-re-admissionIndicator"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0092.html" : "hl7VS-re-admissionIndicator"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0131",
@@ -805,8 +805,8 @@
     "oids" : ["2.16.840.1.113883.5.4"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-ActEncounterCode.html" : "ActEncounterCode",
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-ActCode.html" : "v3 Code System ActCode"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ActCode.html" : "v3 Code System ActCode",
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ActEncounterCode.html" : "ActEncounterCode"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ActPriority",
@@ -818,7 +818,7 @@
     "oids" : ["2.16.840.1.113883.5.7"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-ActPriority.html" : "ActPriority"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ActPriority.html" : "ActPriority"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
@@ -830,7 +830,7 @@
     "oids" : ["2.16.840.1.113883.5.8"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-SubstanceAdminSubstitutionReason.html" : "SubstanceAdminSubstitutionReason"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-SubstanceAdminSubstitutionReason.html" : "SubstanceAdminSubstitutionReason"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-Confidentiality",
@@ -878,8 +878,8 @@
     "oids" : ["2.16.840.1.113883.5.1008"],
     "uses" : {
     },
+    "http://terminology.hl7.org/7.5.0/ValueSet-gender-identity.html" : "Gender Identity",
     "http://hl7.org/fhir/R4/valueset-encounter-special-courtesy.html" : "Special courtesy",
-    "http://terminology.hl7.org/7.3.0/ValueSet-gender-identity.html" : "Gender Identity",
     "http://hl7.org/fhir/R4/valueset-marital-status.html" : "MaritalStatus"
   },
   {
@@ -904,7 +904,7 @@
     "oids" : ["2.16.840.1.113883.5.111"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
@@ -928,7 +928,7 @@
     "oids" : ["2.16.840.1.113883.5.1070"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v3-ActSubstanceAdminSubstitutionCode.html" : "ActSubstanceAdminSubstitutionCode"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ActSubstanceAdminSubstitutionCode.html" : "ActSubstanceAdminSubstitutionCode"
   },
   {
     "url" : "urn:ietf:bcp:47",
@@ -952,7 +952,7 @@
     "oids" : ["1.0.3166.1"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-jurisdiction.html" : "Jurisdiction ValueSet"
+    "http://terminology.hl7.org/7.5.0/ValueSet-jurisdiction.html" : "Jurisdiction ValueSet"
   },
   {
     "url" : "urn:iso:std:iso:3166:-2",
@@ -964,7 +964,7 @@
     "oids" : ["1.0.3166.2"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-jurisdiction.html" : "Jurisdiction ValueSet"
+    "http://terminology.hl7.org/7.5.0/ValueSet-jurisdiction.html" : "Jurisdiction ValueSet"
   },
   {
     "url" : "urn:oid:1.2.36.1.2001.1001.101.104.16592",

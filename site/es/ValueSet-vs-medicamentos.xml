@@ -4,14 +4,14 @@
   <id value="vs-medicamentos"/>
   <language value="es"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-medicamentos</b></p><a name="vs-medicamentos"> </a><a name="hcvs-medicamentos"> </a><ul><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/763158003">763158003</a></td><td>Medicinal product (product)</td></tr></table></li></ul></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores vs-medicamentos</b></p><a name="vs-medicamentos"> </a><a name="hcvs-medicamentos"> </a><ul><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/5631000179106/version/20260615"> versión &#x1F4CD;http://snomed.info/sct/5631000179106/version/20260615</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/763158003">763158003</a></td><td>Producto medicinal</td></tr><tr><td><a href="http://snomed.info/id/20901000179105">20901000179105</a></td><td>Paracetamol 500 mg comprimido (producto)</td></tr><tr><td><a href="http://snomed.info/id/50501000179100">50501000179100</a></td><td>Sulfadiazina de plata 10 mg/g crema (producto)</td></tr><tr><td><a href="http://snomed.info/id/53761000179102">53761000179102</a></td><td>Ibuprofeno 400 mg comprimido (producto)</td></tr><tr><td><a href="http://snomed.info/id/53591000179102">53591000179102</a></td><td>Loratadina 10 mg comprimido (producto)</td></tr><tr><td><a href="http://snomed.info/id/32601000179104">32601000179104</a></td><td>Olopatadina 2 mg/mL (0,2%) colirio (producto)</td></tr><tr><td><a href="http://snomed.info/id/51661000179107">51661000179107</a></td><td>Hidrocortisona 10 mg/g crema (producto)</td></tr><tr><td><a href="http://snomed.info/id/53751000179100">53751000179100</a></td><td>Ibuprofeno 200 mg cápsula (producto)</td></tr><tr><td><a href="http://snomed.info/id/45291000179101">45291000179101</a></td><td>Ciprofloxacino 2 mg/mL + hidrocortisona 10 mg/mL gotas óticas (producto)</td></tr><tr><td><a href="http://snomed.info/id/38441000179102">38441000179102</a></td><td>Omeprazol 20 mg cápsula (producto)</td></tr><tr><td><a href="http://snomed.info/id/118921000179100">118921000179100</a></td><td>Lactulón 3,25 g/5 mL jarabe</td></tr><tr><td><a href="http://snomed.info/id/37981000179100">37981000179100</a></td><td>Pridinol 4 mg + diclofenac sódico 50 mg comprimido (producto)</td></tr><tr><td><a href="http://snomed.info/id/53471000179102">53471000179102</a></td><td>Cetirizina 10 mg comprimido (producto)</td></tr><tr><td><a href="http://snomed.info/id/481390989121104">481390989121104</a></td><td>Diclofenac sódico 30 mg/g (3%) gel (producto)</td></tr></table></li></ul></div>
   </text>
   <url value="http://fhir.hcen.gub.uy/ValueSet/vs-medicamentos"/>
-  <version value="0.2.0"/>
+  <version value="0.2.1"/>
   <name value="VSMedicamentos"/>
   <title value="Conjunto de Valores Medicamentos (borrador)"/>
   <status value="draft"/>
-  <date value="2026-10-28T18:02:56-03:00"/>
+  <date value="2026-12-11T16:45:31-03:00"/>
   <publisher value="AGESIC"/>
   <contact>
     <name value="AGESIC"/>
@@ -20,13 +20,66 @@
       <value value="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/salud-digital"/>
     </telecom>
   </contact>
-  <description value="PENDIENTE: subconjunto de códigos SNOMED CT para medicamentos, utilizado en la validación del CDA. Contiene un código de ejemplo mientras se define el listado oficial."/>
+  <description value="Medicamentos para la prueba de Consulta No Urgente: incluye los 13 códigos del documento Nuevos códigos Guía FHIR_122026 y el concepto general de producto medicinal utilizado como ejemplo. Listado provisional, no exhaustivo ni un refset nacional aprobado."/>
   <compose>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/5631000179106/version/20260615"/>
       <concept>
         <code value="763158003"/>
-        <display value="Medicinal product (product)"/>
+        <display value="Producto medicinal"/>
+      </concept>
+      <concept>
+        <code value="20901000179105"/>
+        <display value="Paracetamol 500 mg comprimido (producto)"/>
+      </concept>
+      <concept>
+        <code value="50501000179100"/>
+        <display value="Sulfadiazina de plata 10 mg/g crema (producto)"/>
+      </concept>
+      <concept>
+        <code value="53761000179102"/>
+        <display value="Ibuprofeno 400 mg comprimido (producto)"/>
+      </concept>
+      <concept>
+        <code value="53591000179102"/>
+        <display value="Loratadina 10 mg comprimido (producto)"/>
+      </concept>
+      <concept>
+        <code value="32601000179104"/>
+        <display value="Olopatadina 2 mg/mL (0,2%) colirio (producto)"/>
+      </concept>
+      <concept>
+        <code value="51661000179107"/>
+        <display value="Hidrocortisona 10 mg/g crema (producto)"/>
+      </concept>
+      <concept>
+        <code value="53751000179100"/>
+        <display value="Ibuprofeno 200 mg cápsula (producto)"/>
+      </concept>
+      <concept>
+        <code value="45291000179101"/>
+        <display value="Ciprofloxacino 2 mg/mL + hidrocortisona 10 mg/mL gotas óticas (producto)"/>
+      </concept>
+      <concept>
+        <code value="38441000179102"/>
+        <display value="Omeprazol 20 mg cápsula (producto)"/>
+      </concept>
+      <concept>
+        <code value="118921000179100"/>
+        <display value="Lactulón 3,25 g/5 mL jarabe"/>
+      </concept>
+      <concept>
+        <code value="37981000179100"/>
+        <display value="Pridinol 4 mg + diclofenac sódico 50 mg comprimido (producto)"/>
+      </concept>
+      <concept>
+        <code value="53471000179102"/>
+        <display value="Cetirizina 10 mg comprimido (producto)"/>
+      </concept>
+      <concept>
+        <code value="481390989121104"/>
+        <display value="Diclofenac sódico 30 mg/g (3%) gel (producto)"/>
       </concept>
     </include>
   </compose>

@@ -1,7 +1,6 @@
 @prefix fhir: <http://hl7.org/fhir/> .
-@prefix loinc: <https://loinc.org/rdf/> .
+@prefix loinc: <http://loinc.org/rdf#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -10,1629 +9,1406 @@
 
 <http://fhir.hcen.gub.uy/Bundle/hcen-provide-document-bundle-cnu-asse> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "hcen-provide-document-bundle-cnu-asse"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-provide-document-bundle"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-provide-document-bundle>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:type [ fhir:v "transaction"] ; # 
-  fhir:timestamp [ fhir:v "2026-10-07T10:31:40-03:00"^^xsd:dateTime] ; # 
-  fhir:entry ( [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b"^^xsd:anyURI ;
-       fhir:l <urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b>
-     ] ;
-     fhir:resource ( <urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "List"^^xsd:anyURI ;
-         fhir:l fhir:List
-       ]
+  fhir:Resource.id [ fhir:value "hcen-provide-document-bundle-cnu-asse"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-provide-document-bundle" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-provide-document-bundle>
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b"^^xsd:anyURI ;
-       fhir:l <urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b>
-     ] ;
-     fhir:resource ( <urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "DocumentReference"^^xsd:anyURI ;
-         fhir:l fhir:DocumentReference
-       ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:Bundle.type [ fhir:value "transaction"] ;
+  fhir:Bundle.timestamp [ fhir:value "2026-10-07T10:31:40-03:00"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "List" ]
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd"^^xsd:anyURI ;
-       fhir:l <urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd>
-     ] ;
-     fhir:resource ( <urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "Bundle"^^xsd:anyURI ;
-         fhir:l fhir:Bundle
-       ]
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "DocumentReference" ]
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df"^^xsd:anyURI ;
-       fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df>
-     ] ;
-     fhir:resource ( <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "Patient"^^xsd:anyURI ;
-         fhir:l fhir:Patient
-       ]
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Bundle" ]
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f"^^xsd:anyURI ;
-       fhir:l <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f>
-     ] ;
-     fhir:resource ( <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "Practitioner"^^xsd:anyURI ;
-         fhir:l fhir:Practitioner
-       ]
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Patient" ]
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f"^^xsd:anyURI ;
-       fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f>
-     ] ;
-     fhir:resource ( <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "PractitionerRole"^^xsd:anyURI ;
-         fhir:l fhir:PractitionerRole
-       ]
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Practitioner" ]
      ]
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb"^^xsd:anyURI ;
-       fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb>
-     ] ;
-     fhir:resource ( <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ) ;
-     fhir:request [
-       fhir:method [ fhir:v "POST" ] ;
-       fhir:url [
-         fhir:v "Organization"^^xsd:anyURI ;
-         fhir:l fhir:Organization
-       ]
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "PractitionerRole" ]
      ]
-  ] ) . # 
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Organization" ]
+     ]
+  ] .
 
 <urn:uuid:04bc263d-cf45-5291-8c59-9e042988441b> a fhir:List ;
-  fhir:id [ fhir:v "hcen-cnu-conjunto-envio"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"List_hcen-cnu-conjunto-envio\"> </a><p>Envío a HCEN de la hoja de consulta no urgente de María Laura González Pereira, realizado por Martín Andrés Rodríguez Silva en ASSE el 07/10/2026.</p><p>Entidad de origen del envío: intermediario ilustrativo, OID sintético urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:url [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id>
-     ] ;
-     fhir:value [
-       a fhir:Oid ;
-       fhir:v "urn:oid:2.16.858.2.10000675.73183.1"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.73183.1>
+  fhir:Resource.id [ fhir:value "hcen-cnu-conjunto-envio"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-submission-set>
      ]
-  ] [
-     fhir:url [
-       fhir:v "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-designationType"^^xsd:anyURI ;
-       fhir:l <https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-designationType>
-     ] ;
-     fhir:value [
-       a fhir:CodeableConcept ;
-       fhir:coding ( [
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"List_hcen-cnu-conjunto-envio\"> </a><p>Envío a HCEN de la hoja de consulta no urgente de María Laura González Pereira, realizado por Martín Andrés Rodríguez Silva en ASSE el 07/10/2026.</p><p>Entidad de origen del envío: intermediario ilustrativo, OID sintético urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id" ] ;
+     fhir:Extension.valueOid [ fhir:value "urn:oid:2.16.858.2.10000675.73183.1" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-designationType" ] ;
+     fhir:Extension.valueCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a sct:6821000179104 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "6821000179104" ] ;
-         fhir:display [ fhir:v "hoja de consulta no urgente centralizada - policlínica" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "6821000179104" ] ;
+         fhir:Coding.display [ fhir:value "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)" ]
+       ]
      ]
-  ] [
-     fhir:url [
-       fhir:v "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-sourceId"^^xsd:anyURI ;
-       fhir:l <https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-sourceId>
-     ] ;
-     fhir:value [
-       a fhir:Identifier ;
-       fhir:type [
-         fhir:coding ( [
-           fhir:system [
-             fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-             fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-           ] ;
-           fhir:code [ fhir:v "XX" ] ;
-           fhir:display [ fhir:v "Organization identifier" ]
-         ] )
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-sourceId" ] ;
+     fhir:Extension.valueIdentifier [
+       fhir:Identifier.type [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "XX" ] ;
+           fhir:Coding.display [ fhir:value "Organization identifier" ]
+         ]
        ] ;
-       fhir:system [
-         fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-         fhir:l <urn:ietf:rfc:3986>
-       ] ;
-       fhir:value [ fhir:v "urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001" ]
+       fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+       fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.0.2.16.86.1.0.0.210000000001" ]
      ]
-  ] ) ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:uuid:2.2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.67430.20261007103112.2" ]
-  ] ) ; # 
-  fhir:status [ fhir:v "current"] ; # 
-  fhir:mode [ fhir:v "working"] ; # 
-  fhir:title [ fhir:v "Publicación de consulta no urgente"] ; # 
-  fhir:code [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "https://profiles.ihe.net/ITI/MHD/CodeSystem/MHDlistTypes"^^xsd:anyURI ;
-         fhir:l <https://profiles.ihe.net/ITI/MHD/CodeSystem/MHDlistTypes>
-       ] ;
-       fhir:code [ fhir:v "submissionset" ] ;
-       fhir:display [ fhir:v "SubmissionSet as a FHIR List" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:date [ fhir:v "2026-10-07T10:31:40-03:00"^^xsd:dateTime] ; # 
-  fhir:source [
-     fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
-     fhir:reference [ fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
-  ] ; # 
-  fhir:entry ( [
-     fhir:item [
-       fhir:l <urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b> ;
-       fhir:reference [ fhir:v "urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b" ]
+  ] ;
+  fhir:List.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:2.2.16.858.2.10001442.67430.20261007103112.1" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.67430.20261007103112.2" ]
+  ] ;
+  fhir:List.status [ fhir:value "current"] ;
+  fhir:List.mode [ fhir:value "working"] ;
+  fhir:List.title [ fhir:value "Publicación de consulta no urgente"] ;
+  fhir:List.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://profiles.ihe.net/ITI/MHD/CodeSystem/MHDlistTypes" ] ;
+       fhir:Coding.code [ fhir:value "submissionset" ] ;
+       fhir:Coding.display [ fhir:value "SubmissionSet as a FHIR List" ]
      ]
-  ] ) . # 
+  ] ;
+  fhir:List.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:List.date [ fhir:value "2026-10-07T10:31:40-03:00"^^xsd:dateTime] ;
+  fhir:List.source [
+     fhir:Reference.reference [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
+  ] ;
+  fhir:List.entry [
+     fhir:index 0 ;
+     fhir:List.entry.item [
+       fhir:Reference.reference [ fhir:value "urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b" ]
+     ]
+  ] .
 
 <urn:uuid:9743b4c6-c832-5282-a47c-e33e6bbec40b> a fhir:DocumentReference ;
-  fhir:id [ fhir:v "hcen-cnu-referencia"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"DocumentReference_hcen-cnu-referencia\"> </a><p>Hoja de consulta no urgente de María Laura González Pereira (MRN 1873455), servicio de medicina general, 07/10/2026 10:05–10:25. Autor: Martín Andrés Rodríguez Silva, ASSE. Documento urn:oid:2.16.858.2.10001442.67430.20261007103112.1.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:url [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id>
-     ] ;
-     fhir:value [
-       a fhir:Oid ;
-       fhir:v "urn:oid:2.16.858.2.10000675.73183.1"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.73183.1>
+  fhir:Resource.id [ fhir:value "hcen-cnu-referencia"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-document-reference>
      ]
-  ] [
-     fhir:url [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-repository-id"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-repository-id>
-     ] ;
-     fhir:value [
-       a fhir:Identifier ;
-       fhir:system [
-         fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-         fhir:l <urn:ietf:rfc:3986>
-       ] ;
-       fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.71867.1" ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"DocumentReference_hcen-cnu-referencia\"> </a><p>Hoja de consulta no urgente de María Laura González Pereira (MRN 1873455), servicio de medicina general, 07/10/2026 10:05–10:25. Autor: Martín Andrés Rodríguez Silva, ASSE. Documento urn:oid:2.16.858.2.10001442.67430.20261007103112.1.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-home-community-id" ] ;
+     fhir:Extension.valueOid [ fhir:value "urn:oid:2.16.858.2.10000675.73183.1" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-repository-id" ] ;
+     fhir:Extension.valueIdentifier [
+       fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+       fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.71867.1" ]
      ]
-  ] [
-     fhir:url [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-scanned-document"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-scanned-document>
-     ] ;
-     fhir:value [
-       a fhir:Boolean ;
-       fhir:v false
-     ]
-  ] ) ; # 
-  fhir:masterIdentifier [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:uuid:1.2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] ) ; # 
-  fhir:status [ fhir:v "current"] ; # 
-  fhir:type [
-     fhir:coding ( [
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-scanned-document" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "false"^^xsd:boolean ]
+  ] ;
+  fhir:DocumentReference.masterIdentifier [
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
+  ] ;
+  fhir:DocumentReference.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:1.2.16.858.2.10001442.67430.20261007103112.1" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
+  ] ;
+  fhir:DocumentReference.status [ fhir:value "current"] ;
+  fhir:DocumentReference.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:6821000179104 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "6821000179104" ] ;
-       fhir:display [ fhir:v "hoja de consulta no urgente centralizada - policlínica" ]
-     ] )
-  ] ; # 
-  fhir:category ( [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "6821000179104" ] ;
+       fhir:Coding.display [ fhir:value "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)" ]
+     ]
+  ] ;
+  fhir:DocumentReference.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:34108-1 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "34108-1" ] ;
-       fhir:display [ fhir:v "hoja de consulta no urgente" ]
-     ] )
-  ] ) ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:date [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ; # 
-  fhir:author ( [
-     fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
-     fhir:reference [ fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ] ;
-     fhir:type [
-       fhir:v "PractitionerRole"^^xsd:anyURI ;
-       fhir:l fhir:PractitionerRole
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "34108-1" ]
      ]
-  ] ) ; # 
-  fhir:custodian [
-     fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
-     fhir:reference [ fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
-  ] ; # 
-  fhir:description [ fhir:v "Consulta ambulatoria de medicina general por palpitaciones; diagnóstico de hipertensión arterial."] ; # 
-  fhir:securityLabel ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/v3-Confidentiality"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/v3-Confidentiality>
-       ] ;
-       fhir:code [ fhir:v "N" ] ;
-       fhir:display [ fhir:v "normal" ]
-     ] )
-  ] ) ; # 
-  fhir:content ( [
-     fhir:attachment [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-binary-resource-id"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-binary-resource-id>
-         ] ;
-         fhir:value [
-           a fhir:Reference ;
-           fhir:l <https://asse.example.org/fhir/Binary/hcen-cda-consulta-no-urgente> ;
-           fhir:reference [ fhir:v "https://asse.example.org/fhir/Binary/hcen-cda-consulta-no-urgente" ]
+  ] ;
+  fhir:DocumentReference.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:DocumentReference.date [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ;
+  fhir:DocumentReference.author [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ] ;
+     fhir:Reference.type [ fhir:value "PractitionerRole" ]
+  ] ;
+  fhir:DocumentReference.custodian [
+     fhir:Reference.reference [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
+  ] ;
+  fhir:DocumentReference.description [ fhir:value "Consulta ambulatoria de medicina general por palpitaciones; diagnóstico de hipertensión arterial."] ;
+  fhir:DocumentReference.securityLabel [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-Confidentiality" ] ;
+       fhir:Coding.code [ fhir:value "N" ] ;
+       fhir:Coding.display [ fhir:value "Normal" ]
+     ]
+  ] ;
+  fhir:DocumentReference.content [
+     fhir:index 0 ;
+     fhir:DocumentReference.content.attachment [
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-binary-resource-id" ] ;
+         fhir:Extension.valueReference [
+           fhir:link <https://asse.example.org/fhir/Binary/hcen-cda-consulta-no-urgente> ;
+           fhir:Reference.reference [ fhir:value "https://asse.example.org/fhir/Binary/hcen-cda-consulta-no-urgente" ]
          ]
-       ] ) ;
-       fhir:contentType [ fhir:v "application/fhir+json" ] ;
-       fhir:language [ fhir:v "es-UY" ] ;
-       fhir:url [
-         fhir:v "https://asse.example.org/fhir/Bundle/hcen-cnu-medicina-general-bundle"^^xsd:anyURI ;
-         fhir:l <https://asse.example.org/fhir/Bundle/hcen-cnu-medicina-general-bundle>
        ] ;
-       fhir:title [ fhir:v "Consulta no urgente" ] ;
-       fhir:creation [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime ]
+       fhir:Attachment.contentType [ fhir:value "application/fhir+json" ] ;
+       fhir:Attachment.language [ fhir:value "es-UY" ] ;
+       fhir:Attachment.url [ fhir:value "https://asse.example.org/fhir/Bundle/hcen-cnu-medicina-general-bundle" ] ;
+       fhir:Attachment.title [ fhir:value "Consulta no urgente" ] ;
+       fhir:Attachment.creation [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime ]
      ] ;
-     fhir:format [
-       fhir:system [
-         fhir:v "http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode"^^xsd:anyURI ;
-         fhir:l <http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode>
-       ] ;
-       fhir:code [ fhir:v "urn:ihe:iti:xds:2017:mimeTypeSufficient" ] ;
-       fhir:display [ fhir:v "mimeType Sufficient" ]
+     fhir:DocumentReference.content.format [
+       fhir:Coding.system [ fhir:value "http://ihe.net/fhir/ihe.formatcode.fhir/CodeSystem/formatcode" ] ;
+       fhir:Coding.code [ fhir:value "urn:ihe:iti:xds:2017:mimeTypeSufficient" ] ;
+       fhir:Coding.display [ fhir:value "MimeType Sufficient" ]
      ]
-  ] ) ; # 
-  fhir:context [
-     fhir:period [
-       fhir:start [ fhir:v "2026-10-07T10:05:00-03:00"^^xsd:dateTime ] ;
-       fhir:end [ fhir:v "2026-10-07T10:25:00-03:00"^^xsd:dateTime ]
+  ] ;
+  fhir:DocumentReference.context [
+     fhir:DocumentReference.context.period [
+       fhir:Period.start [ fhir:value "2026-10-07T10:05:00-03:00"^^xsd:dateTime ] ;
+       fhir:Period.end [ fhir:value "2026-10-07T10:25:00-03:00"^^xsd:dateTime ]
      ] ;
-     fhir:facilityType [
-       fhir:coding ( [
+     fhir:DocumentReference.context.facilityType [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a sct:33022008 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "33022008" ] ;
-         fhir:display [ fhir:v "Hospital-based outpatient department" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "33022008" ] ;
+         fhir:Coding.display [ fhir:value "Departamento de atención ambulatoria dependiente de institución hospitalaria" ]
+       ]
      ] ;
-     fhir:practiceSetting [
-       fhir:coding ( [
+     fhir:DocumentReference.context.practiceSetting [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a sct:700232004 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "700232004" ] ;
-         fhir:display [ fhir:v "servicio de medicina general" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "700232004" ] ;
+         fhir:Coding.display [ fhir:value "Servicio de medicina general" ]
+       ]
      ] ;
-     fhir:sourcePatientInfo [
-       fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-       fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+     fhir:DocumentReference.context.sourcePatientInfo [
+       fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
      ]
-  ] . # 
+  ] .
 
 <urn:uuid:ba023622-991f-56c4-9a01-d5ba5fc437cd> a fhir:Bundle ;
-  fhir:id [ fhir:v "hcen-cnu-medicina-general-bundle"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:identifier [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] ; # 
-  fhir:type [ fhir:v "document"] ; # 
-  fhir:timestamp [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ; # 
-  fhir:entry ( [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb"^^xsd:anyURI ;
-       fhir:l <urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb>
-     ] ;
-     fhir:resource ( <urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df"^^xsd:anyURI ;
-       fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df>
-     ] ;
-     fhir:resource ( <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856"^^xsd:anyURI ;
-       fhir:l <urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856>
-     ] ;
-     fhir:resource ( <urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f"^^xsd:anyURI ;
-       fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f>
-     ] ;
-     fhir:resource ( <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f"^^xsd:anyURI ;
-       fhir:l <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f>
-     ] ;
-     fhir:resource ( <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb"^^xsd:anyURI ;
-       fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb>
-     ] ;
-     fhir:resource ( <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f"^^xsd:anyURI ;
-       fhir:l <urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f>
-     ] ;
-     fhir:resource ( <urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae"^^xsd:anyURI ;
-       fhir:l <urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae>
-     ] ;
-     fhir:resource ( <urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052"^^xsd:anyURI ;
-       fhir:l <urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052>
-     ] ;
-     fhir:resource ( <urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a"^^xsd:anyURI ;
-       fhir:l <urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a>
-     ] ;
-     fhir:resource ( <urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93"^^xsd:anyURI ;
-       fhir:l <urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93>
-     ] ;
-     fhir:resource ( <urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac"^^xsd:anyURI ;
-       fhir:l <urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac>
-     ] ;
-     fhir:resource ( <urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "urn:uuid:79e57a47-caf1-554e-8243-07111da97309"^^xsd:anyURI ;
-       fhir:l <urn:uuid:79e57a47-caf1-554e-8243-07111da97309>
-     ] ;
-     fhir:resource ( <urn:uuid:79e57a47-caf1-554e-8243-07111da97309> )
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "hcen-cnu-medicina-general-bundle"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-consulta-no-urgente-bundle>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:Bundle.identifier [
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "document"] ;
+  fhir:Bundle.timestamp [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f>
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb>
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f>
+  ], [
+     fhir:index 7 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae>
+  ], [
+     fhir:index 8 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052>
+  ], [
+     fhir:index 9 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a>
+  ], [
+     fhir:index 10 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93>
+  ], [
+     fhir:index 11 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac>
+  ], [
+     fhir:index 12 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:79e57a47-caf1-554e-8243-07111da97309" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:79e57a47-caf1-554e-8243-07111da97309>
+  ] .
 
 <urn:uuid:4ad984ad-02c3-5b18-8a04-90139a241ccb> a fhir:Composition ;
-  fhir:id [ fhir:v "hcen-cnu-composicion"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Hoja de Consulta No Urgente</b> — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.</p><p>Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).</p><p>Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:identifier [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:type [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-composicion"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/uy-consulta-no-urgente>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Hoja de Consulta No Urgente</b> — documento final, 07/10/2026 10:31 (UTC-03:00). Confidencialidad: normal.</p><p>Paciente: María Laura González Pereira, CI 45000001. Profesional: Martín Andrés Rodríguez Silva (medicina general). Institución: Administración de los Servicios de Salud del Estado (ASSE).</p><p>Motivo de consulta: palpitaciones. Diagnóstico: hipertensión arterial (confirmado). Procedimientos: electrocardiograma (resultado normal) y medición de presión arterial, 158/96 mmHg (resultado anormal). Indicaciones: dieta hiposódica; enalapril 10 mg, 1 comprimido vía oral cada 12 horas durante 30 días. Control: 06/11/2026.</p></div>"
+  ] ;
+  fhir:Composition.identifier [
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.2.10001442.67430.20261007103112.1" ]
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:34108-1 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "34108-1" ] ;
-       fhir:display [ fhir:v "hoja de consulta no urgente" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:encounter [
-     fhir:l <urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856> ;
-     fhir:reference [ fhir:v "urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856" ]
-  ] ; # 
-  fhir:date [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ; # 
-  fhir:author ( [
-     fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
-     fhir:reference [ fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
-  ] ) ; # 
-  fhir:title [ fhir:v "Consulta no urgente"] ; # 
-  fhir:confidentiality [ fhir:v "N"] ; # 
-  fhir:custodian [
-     fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
-     fhir:reference [ fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
-  ] ; # 
-  fhir:section ( [
-     fhir:title [ fhir:v "Motivos de consulta" ] ;
-     fhir:code [
-       fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "34108-1" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:Composition.encounter [
+     fhir:Reference.reference [ fhir:value "urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ;
+  fhir:Composition.author [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "Consulta no urgente"] ;
+  fhir:Composition.confidentiality [ fhir:value "N"] ;
+  fhir:Composition.custodian [
+     fhir:Reference.reference [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
+  ] ;
+  fhir:Composition.section [
+     fhir:index 0 ;
+     fhir:Composition.section.title [ fhir:value "Motivos de consulta" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:10154-3 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "10154-3" ] ;
-         fhir:display [ fhir:v "Motivo de consulta" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "10154-3" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Palpitaciones de una semana de evolución.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Palpitaciones de una semana de evolución.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f> ;
-       fhir:reference [ fhir:v "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f" ]
-     ] )
-  ] [
-     fhir:title [ fhir:v "Diagnósticos" ] ;
-     fhir:code [
-       fhir:coding ( [
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Composition.section.title [ fhir:value "Diagnósticos" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:11450-4 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "11450-4" ] ;
-         fhir:display [ fhir:v "Diagnostico" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "11450-4" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae> ;
-       fhir:reference [ fhir:v "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae" ]
-     ] )
-  ] [
-     fhir:title [ fhir:v "Procedimientos relevantes realizados" ] ;
-     fhir:code [
-       fhir:coding ( [
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Composition.section.title [ fhir:value "Procedimientos relevantes realizados" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:47519-4 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "47519-4" ] ;
-         fhir:display [ fhir:v "Procedimientos relevantes realizados" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "47519-4" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal. Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052> ;
-       fhir:reference [ fhir:v "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052" ]
-     ] [
-       fhir:l <urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a> ;
-       fhir:reference [ fhir:v "urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a" ]
-     ] )
-  ] [
-     fhir:title [ fhir:v "Tratamiento no farmacológico indicado al final de la asistencia" ] ;
-     fhir:code [
-       fhir:coding ( [
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:Composition.section.title [ fhir:value "Tratamiento no farmacológico indicado al final de la asistencia" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a sct:258081000179106 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "258081000179106" ] ;
-         fhir:display [ fhir:v "Tratamiento no farmacológico indicado al final de la asistencia" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "258081000179106" ] ;
+         fhir:Coding.display [ fhir:value "Sección correspondiente a tratamiento no farmacológico indicado al final de la asistencia (elemento de registro)" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Dieta hiposódica.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Dieta hiposódica.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93> ;
-       fhir:reference [ fhir:v "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93" ]
-     ] )
-  ] [
-     fhir:title [ fhir:v "Tratamiento farmacológico indicado al final de la asistencia" ] ;
-     fhir:code [
-       fhir:coding ( [
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:Composition.section.title [ fhir:value "Tratamiento farmacológico indicado al final de la asistencia" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:29305-0 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "29305-0" ] ;
-         fhir:display [ fhir:v "Tratamiento farmacológico indicado al final de la asistencia" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "29305-0" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac> ;
-       fhir:reference [ fhir:v "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac" ]
-     ] )
-  ] [
-     fhir:title [ fhir:v "Instrucciones de seguimiento" ] ;
-     fhir:code [
-       fhir:coding ( [
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:Composition.section.title [ fhir:value "Instrucciones de seguimiento" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:18776-5 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "18776-5" ] ;
-         fhir:display [ fhir:v "Instrucciones de seguimiento" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "18776-5" ]
+       ]
      ] ;
-     fhir:text [
-       fhir:status [ fhir:v "generated" ] ;
-       fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"
      ] ;
-     fhir:entry ( [
-       fhir:l <urn:uuid:79e57a47-caf1-554e-8243-07111da97309> ;
-       fhir:reference [ fhir:v "urn:uuid:79e57a47-caf1-554e-8243-07111da97309" ]
-     ] )
-  ] ) . # 
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:79e57a47-caf1-554e-8243-07111da97309" ]
+     ]
+  ] .
 
 <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> a fhir:Patient, fhir:Patient ;
-  fhir:id [ fhir:v "hcen-paciente-gonzalez"], [ fhir:v "hcen-paciente-gonzalez"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
-     ] )
-  ], [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"], [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"^^rdf:XMLLiteral ]
-  ], [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Patient_hcen-paciente-gonzalez\"> </a><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           fhir:system [
-             fhir:v "http://hl7.org/fhir/administrative-gender"^^xsd:anyURI ;
-             fhir:l <http://hl7.org/fhir/administrative-gender>
-           ] ;
-           fhir:code [ fhir:v "female" ] ;
-           fhir:display [ fhir:v "Female" ]
-         ] )
-       ]
-     ] [
-       fhir:url [
-         fhir:v "type"^^xsd:anyURI ;
-         fhir:l fhir:type
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           a loinc:76689-9 ;
-           fhir:system [
-             fhir:v "http://loinc.org"^^xsd:anyURI ;
-             fhir:l <http://loinc.org>
-           ] ;
-           fhir:code [ fhir:v "76689-9" ] ;
-           fhir:display [ fhir:v "Sex assigned at birth" ]
-         ] )
-       ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender>
+  fhir:Resource.id [ fhir:value "hcen-paciente-gonzalez"], [ fhir:value "hcen-paciente-gonzalez"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
      ]
-  ] [
-     fhir:extension ( [
-       fhir:url [
-         fhir:v "value"^^xsd:anyURI ;
-         fhir:l fhir:value
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           fhir:system [
-             fhir:v "http://hl7.org/fhir/administrative-gender"^^xsd:anyURI ;
-             fhir:l <http://hl7.org/fhir/administrative-gender>
-           ] ;
-           fhir:code [ fhir:v "female" ] ;
-           fhir:display [ fhir:v "Female" ]
-         ] )
-       ]
-     ] [
-       fhir:url [
-         fhir:v "type"^^xsd:anyURI ;
-         fhir:l fhir:type
-       ] ;
-       fhir:value [
-         a fhir:CodeableConcept ;
-         fhir:coding ( [
-           a loinc:76689-9 ;
-           fhir:system [
-             fhir:v "http://loinc.org"^^xsd:anyURI ;
-             fhir:l <http://loinc.org>
-           ] ;
-           fhir:code [ fhir:v "76689-9" ] ;
-           fhir:display [ fhir:v "Sex assigned at birth" ]
-         ] )
-       ]
-     ] ) ;
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender>
+  ], [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-patient>
      ]
-  ] ) ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "MR" ] ;
-         fhir:display [ fhir:v "Medical record number" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.999999.72768.1"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.999999.72768.1>
-     ] ;
-     fhir:value [ fhir:v "1873455" ]
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "NI" ] ;
-         fhir:display [ fhir:v "National unique individual identifier" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.10000675.68909"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.68909>
-     ] ;
-     fhir:value [ fhir:v "45000001" ]
-  ] [
-     fhir:use [ fhir:v "usual" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "MR" ] ;
-         fhir:display [ fhir:v "Medical record number" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.999999.72768.1"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.999999.72768.1>
-     ] ;
-     fhir:value [ fhir:v "1873455" ]
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "NI" ] ;
-         fhir:display [ fhir:v "National unique individual identifier" ]
-       ] )
-     ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.10000675.68909"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.68909>
-     ] ;
-     fhir:value [ fhir:v "45000001" ]
-  ] ) ; # 
-  fhir:active [ fhir:v true], [ fhir:v true] ; # 
-  fhir:name ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "María Laura González Pereira" ] ;
-     fhir:family [
-       fhir:v "González Pereira" ;
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "González"
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"], [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"
+  ], [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Patient_hcen-paciente-gonzalez\"> </a><p><b>María Laura González Pereira</b></p><p>MRN: 1873455 (dominio urn:oid:2.16.858.2.999999.72768.1). Cédula de identidad: 45000001.</p><p>Sexo asignado al nacer: femenino. Sexo administrativo: femenino.</p><p>Fecha de nacimiento: 1987-03-14.</p><p>Teléfono móvil: +598 98 456 000. Correo electrónico: maria.gonzalez@example.com.</p><p>Dirección: Av. Brasil 2765, POCITOS, MONTEVIDEO, Montevideo, 11300, URY.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://hl7.org/fhir/administrative-gender" ] ;
+           fhir:Coding.code [ fhir:value "female" ] ;
+           fhir:Coding.display [ fhir:value "Female" ]
          ]
-       ] [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Pereira"
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "type" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           a loinc:76689-9 ;
+           fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+           fhir:Coding.code [ fhir:value "76689-9" ] ;
+           fhir:Coding.display [ fhir:value "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:" ]
          ]
-       ] )
+       ]
      ] ;
-     fhir:given ( [ fhir:v "María" ] [ fhir:v "Laura" ] )
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "María Laura González Pereira" ] ;
-     fhir:family [
-       fhir:v "González Pereira" ;
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "González"
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "value" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://hl7.org/fhir/administrative-gender" ] ;
+           fhir:Coding.code [ fhir:value "female" ] ;
+           fhir:Coding.display [ fhir:value "Female" ]
          ]
-       ] [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Pereira"
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "type" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           a loinc:76689-9 ;
+           fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+           fhir:Coding.code [ fhir:value "76689-9" ]
          ]
-       ] )
+       ]
      ] ;
-     fhir:given ( [ fhir:v "María" ] [ fhir:v "Laura" ] )
-  ] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 98 456 000" ] ;
-     fhir:use [ fhir:v "mobile" ]
-  ] [
-     fhir:system [ fhir:v "email" ] ;
-     fhir:value [ fhir:v "maria.gonzalez@example.com" ] ;
-     fhir:use [ fhir:v "home" ]
-  ] [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 98 456 000" ] ;
-     fhir:use [ fhir:v "mobile" ]
-  ] [
-     fhir:system [ fhir:v "email" ] ;
-     fhir:value [ fhir:v "maria.gonzalez@example.com" ] ;
-     fhir:use [ fhir:v "home" ]
-  ] ) ; # 
-  fhir:gender [ fhir:v "female"], [ fhir:v "female"] ; # 
-  fhir:birthDate [ fhir:v "1987-03-14"^^xsd:date], [ fhir:v "1987-03-14"^^xsd:date] ; # 
-  fhir:address ( [
-     fhir:use [ fhir:v "home" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:line ( [ fhir:v "Av. Brasil 2765" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:district [ fhir:v "POCITOS" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:postalCode [ fhir:v "11300" ] ;
-     fhir:country [ fhir:v "URY" ]
-  ] [
-     fhir:use [ fhir:v "home" ] ;
-     fhir:type [ fhir:v "physical" ] ;
-     fhir:line ( [ fhir:v "Av. Brasil 2765" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:district [ fhir:v "POCITOS" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:postalCode [ fhir:v "11300" ] ;
-     fhir:country [ fhir:v "URY" ]
-  ] ) . # 
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender" ]
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "MR" ] ;
+         fhir:Coding.display [ fhir:value "Medical record number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.999999.72768.1" ] ;
+     fhir:Identifier.value [ fhir:value "1873455" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "NI" ] ;
+         fhir:Coding.display [ fhir:value "National unique individual identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.10000675.68909" ] ;
+     fhir:Identifier.value [ fhir:value "45000001" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "MR" ] ;
+         fhir:Coding.display [ fhir:value "Medical record number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.999999.72768.1" ] ;
+     fhir:Identifier.value [ fhir:value "1873455" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "NI" ] ;
+         fhir:Coding.display [ fhir:value "National unique individual identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.10000675.68909" ] ;
+     fhir:Identifier.value [ fhir:value "45000001" ]
+  ] ;
+  fhir:Patient.active [ fhir:value "true"^^xsd:boolean], [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "María Laura González Pereira" ] ;
+     fhir:HumanName.family [
+       fhir:value "González Pereira" ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "González" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Pereira" ]
+       ]
+     ] ;
+     fhir:HumanName.given [
+       fhir:value "María" ;
+       fhir:index 0
+     ], [
+       fhir:value "Laura" ;
+       fhir:index 1
+     ]
+  ], [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "María Laura González Pereira" ] ;
+     fhir:HumanName.family [
+       fhir:value "González Pereira" ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "González" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Pereira" ]
+       ]
+     ] ;
+     fhir:HumanName.given [
+       fhir:value "María" ;
+       fhir:index 0
+     ], [
+       fhir:value "Laura" ;
+       fhir:index 1
+     ]
+  ] ;
+  fhir:Patient.telecom [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 98 456 000" ] ;
+     fhir:ContactPoint.use [ fhir:value "mobile" ]
+  ], [
+     fhir:index 1 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "maria.gonzalez@example.com" ] ;
+     fhir:ContactPoint.use [ fhir:value "home" ]
+  ], [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 98 456 000" ] ;
+     fhir:ContactPoint.use [ fhir:value "mobile" ]
+  ], [
+     fhir:index 1 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "maria.gonzalez@example.com" ] ;
+     fhir:ContactPoint.use [ fhir:value "home" ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "female"], [ fhir:value "female"] ;
+  fhir:Patient.birthDate [ fhir:value "1987-03-14"^^xsd:date], [ fhir:value "1987-03-14"^^xsd:date] ;
+  fhir:Patient.address [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "home" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Brasil 2765" ;
+       fhir:index 0
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.district [ fhir:value "POCITOS" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.postalCode [ fhir:value "11300" ] ;
+     fhir:Address.country [ fhir:value "URY" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "home" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Brasil 2765" ;
+       fhir:index 0
+     ] ;
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.district [ fhir:value "POCITOS" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.postalCode [ fhir:value "11300" ] ;
+     fhir:Address.country [ fhir:value "URY" ]
+  ] .
 
 <urn:uuid:d3aeded4-2fa7-594f-8095-f2dd32467856> a fhir:Encounter ;
-  fhir:id [ fhir:v "hcen-cnu-encuentro"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "finished"] ; # 
-  fhir:class [
-     fhir:system [
-       fhir:v "http://terminology.hl7.org/CodeSystem/v3-ActCode"^^xsd:anyURI ;
-       fhir:l <http://terminology.hl7.org/CodeSystem/v3-ActCode>
-     ] ;
-     fhir:code [ fhir:v "AMB" ] ;
-     fhir:display [ fhir:v "ambulatory" ]
-  ] ; # 
-  fhir:type ( [
-     fhir:coding ( [
-       a sct:6821000179104 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "6821000179104" ] ;
-       fhir:display [ fhir:v "hoja de consulta no urgente centralizada - policlínica" ]
-     ] )
-  ] ) ; # 
-  fhir:serviceType [
-     fhir:coding ( [
-       a sct:700232004 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "700232004" ] ;
-       fhir:display [ fhir:v "servicio de medicina general" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:participant ( [
-     fhir:period [
-       fhir:start [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime ]
-     ] ;
-     fhir:individual [
-       fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
-       fhir:reference [ fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
+  fhir:Resource.id [ fhir:value "hcen-cnu-encuentro"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-encounter>
      ]
-  ] ) ; # 
-  fhir:period [
-     fhir:start [ fhir:v "2026-10-07T10:05:00-03:00"^^xsd:dateTime ] ;
-     fhir:end [ fhir:v "2026-10-07T10:25:00-03:00"^^xsd:dateTime ]
-  ] ; # 
-  fhir:serviceProvider [
-     fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
-     fhir:reference [ fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
-  ] . # 
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Consulta ambulatoria en policlínica de medicina general de ASSE, 07/10/2026 de 10:05 a 10:25.</p></div>"
+  ] ;
+  fhir:Encounter.status [ fhir:value "finished"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "AMB" ] ;
+     fhir:Coding.display [ fhir:value "Ambulatory" ]
+  ] ;
+  fhir:Encounter.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:6821000179104 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "6821000179104" ] ;
+       fhir:Coding.display [ fhir:value "Hoja de consulta no urgente centralizada - policlínica (elemento de registro)" ]
+     ]
+  ] ;
+  fhir:Encounter.serviceType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:700232004 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "700232004" ] ;
+       fhir:Coding.display [ fhir:value "Servicio de medicina general" ]
+     ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:Encounter.participant [
+     fhir:index 0 ;
+     fhir:Encounter.participant.period [
+       fhir:Period.start [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime ]
+     ] ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.reference [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
+     ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2026-10-07T10:05:00-03:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2026-10-07T10:25:00-03:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Encounter.serviceProvider [
+     fhir:Reference.reference [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ]
+  ] .
 
 <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> a fhir:PractitionerRole, fhir:PractitionerRole ;
-  fhir:id [ fhir:v "hcen-rol-medicina-general-rodriguez-asse"], [ fhir:v "hcen-rol-medicina-general-rodriguez-asse"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role>
-     ] )
+  fhir:Resource.id [ fhir:value "hcen-rol-medicina-general-rodriguez-asse"], [ fhir:value "hcen-rol-medicina-general-rodriguez-asse"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role>
+     ]
   ], [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"], [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner-role>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"], [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"
   ], [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"PractitionerRole_hcen-rol-medicina-general-rodriguez-asse\"> </a><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:active [ fhir:v true], [ fhir:v true] ; # 
-  fhir:period [
-     fhir:start [ fhir:v "2018-03-01"^^xsd:date ]
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"PractitionerRole_hcen-rol-medicina-general-rodriguez-asse\"> </a><p>Martín Andrés Rodríguez Silva ejerce como médico general, especialidad medicina general, en la Administración de los Servicios de Salud del Estado (ASSE) desde el 01/03/2018.</p></div>"
+  ] ;
+  fhir:PractitionerRole.active [ fhir:value "true"^^xsd:boolean], [ fhir:value "true"^^xsd:boolean] ;
+  fhir:PractitionerRole.period [
+     fhir:Period.start [ fhir:value "2018-03-01"^^xsd:date ]
   ], [
-     fhir:start [ fhir:v "2018-03-01"^^xsd:date ]
-  ] ; # 
-  fhir:practitioner [
-     fhir:l <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> ;
-     fhir:reference [ fhir:v "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
-     fhir:display [ fhir:v "Martín Andrés Rodríguez Silva" ]
+     fhir:Period.start [ fhir:value "2018-03-01"^^xsd:date ]
+  ] ;
+  fhir:PractitionerRole.practitioner [
+     fhir:Reference.reference [ fhir:value "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
+     fhir:Reference.display [ fhir:value "Martín Andrés Rodríguez Silva" ]
   ], [
-     fhir:l <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> ;
-     fhir:reference [ fhir:v "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
-     fhir:display [ fhir:v "Martín Andrés Rodríguez Silva" ]
-  ] ; # 
-  fhir:organization [
-     fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
-     fhir:reference [ fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
-     fhir:display [ fhir:v "ASSE" ]
+     fhir:Reference.reference [ fhir:value "urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f" ] ;
+     fhir:Reference.display [ fhir:value "Martín Andrés Rodríguez Silva" ]
+  ] ;
+  fhir:PractitionerRole.organization [
+     fhir:Reference.reference [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
+     fhir:Reference.display [ fhir:value "ASSE" ]
   ], [
-     fhir:l <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> ;
-     fhir:reference [ fhir:v "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
-     fhir:display [ fhir:v "ASSE" ]
-  ] ; # 
-  fhir:code ( [
-     fhir:coding ( [
+     fhir:Reference.reference [ fhir:value "urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb" ] ;
+     fhir:Reference.display [ fhir:value "ASSE" ]
+  ] ;
+  fhir:PractitionerRole.code [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:59058001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "59058001" ] ;
-       fhir:display [ fhir:v "médico general" ]
-     ] )
-  ] [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "59058001" ] ;
+       fhir:Coding.display [ fhir:value "Médico general" ]
+     ]
+  ], [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:59058001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "59058001" ] ;
-       fhir:display [ fhir:v "médico general" ]
-     ] )
-  ] ) ; # 
-  fhir:specialty ( [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "59058001" ] ;
+       fhir:Coding.display [ fhir:value "Médico general" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.specialty [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:394802001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "394802001" ] ;
-       fhir:display [ fhir:v "medicina general" ]
-     ] )
-  ] [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "394802001" ] ;
+       fhir:Coding.display [ fhir:value "Medicina general" ]
+     ]
+  ], [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:394802001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "394802001" ] ;
-       fhir:display [ fhir:v "medicina general" ]
-     ] )
-  ] ) . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "394802001" ] ;
+       fhir:Coding.display [ fhir:value "Medicina general" ]
+     ]
+  ] .
 
 <urn:uuid:305d79a0-aba1-5405-b05d-e9faf310ff4f> a fhir:Practitioner, fhir:Practitioner ;
-  fhir:id [ fhir:v "hcen-profesional-rodriguez"], [ fhir:v "hcen-profesional-rodriguez"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner>
-     ] )
+  fhir:Resource.id [ fhir:value "hcen-profesional-rodriguez"], [ fhir:value "hcen-profesional-rodriguez"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner>
+     ]
   ], [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"], [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-practitioner>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"], [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"
   ], [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Practitioner_hcen-profesional-rodriguez\"> </a><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "NI" ] ;
-         fhir:display [ fhir:v "National unique individual identifier" ]
-       ] )
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Practitioner_hcen-profesional-rodriguez\"> </a><p><b>Martín Andrés Rodríguez Silva</b></p><p>Cédula de identidad: 38700001.</p><p>Sexo administrativo: masculino.</p></div>"
+  ] ;
+  fhir:Practitioner.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "NI" ] ;
+         fhir:Coding.display [ fhir:value "National unique individual identifier" ]
+       ]
      ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.10000675.68909"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.68909>
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.10000675.68909" ] ;
+     fhir:Identifier.value [ fhir:value "38700001" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "NI" ] ;
+         fhir:Coding.display [ fhir:value "National unique individual identifier" ]
+       ]
      ] ;
-     fhir:value [ fhir:v "38700001" ]
-  ] [
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "NI" ] ;
-         fhir:display [ fhir:v "National unique individual identifier" ]
-       ] )
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.858.2.10000675.68909" ] ;
+     fhir:Identifier.value [ fhir:value "38700001" ]
+  ] ;
+  fhir:Practitioner.active [ fhir:value "true"^^xsd:boolean], [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Practitioner.name [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "Martín Andrés Rodríguez Silva" ] ;
+     fhir:HumanName.family [
+       fhir:value "Rodríguez Silva" ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Rodríguez" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Silva" ]
+       ]
      ] ;
-     fhir:system [
-       fhir:v "urn:oid:2.16.858.2.10000675.68909"^^xsd:anyURI ;
-       fhir:l <urn:oid:2.16.858.2.10000675.68909>
+     fhir:HumanName.given [
+       fhir:value "Martín" ;
+       fhir:index 0
+     ], [
+       fhir:value "Andrés" ;
+       fhir:index 1
      ] ;
-     fhir:value [ fhir:v "38700001" ]
-  ] ) ; # 
-  fhir:active [ fhir:v true], [ fhir:v true] ; # 
-  fhir:name ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "Martín Andrés Rodríguez Silva" ] ;
-     fhir:family [
-       fhir:v "Rodríguez Silva" ;
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Rodríguez"
-         ]
-       ] [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Silva"
-         ]
-       ] )
+     fhir:HumanName.prefix [
+       fhir:value "Dr." ;
+       fhir:index 0
+     ]
+  ], [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "Martín Andrés Rodríguez Silva" ] ;
+     fhir:HumanName.family [
+       fhir:value "Rodríguez Silva" ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Rodríguez" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido" ] ;
+         fhir:Extension.valueString [ fhir:value "Silva" ]
+       ]
      ] ;
-     fhir:given ( [ fhir:v "Martín" ] [ fhir:v "Andrés" ] ) ;
-     fhir:prefix ( [ fhir:v "Dr." ] )
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "Martín Andrés Rodríguez Silva" ] ;
-     fhir:family [
-       fhir:v "Rodríguez Silva" ;
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-primer-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Rodríguez"
-         ]
-       ] [
-         fhir:url [
-           fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido"^^xsd:anyURI ;
-           fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/ext-segundo-apellido>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Silva"
-         ]
-       ] )
+     fhir:HumanName.given [
+       fhir:value "Martín" ;
+       fhir:index 0
+     ], [
+       fhir:value "Andrés" ;
+       fhir:index 1
      ] ;
-     fhir:given ( [ fhir:v "Martín" ] [ fhir:v "Andrés" ] ) ;
-     fhir:prefix ( [ fhir:v "Dr." ] )
-  ] ) ; # 
-  fhir:gender [ fhir:v "male"], [ fhir:v "male"] . # 
+     fhir:HumanName.prefix [
+       fhir:value "Dr." ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Practitioner.gender [ fhir:value "male"], [ fhir:value "male"] .
 
 <urn:uuid:c37642a5-8630-5132-8e16-d01f456114bb> a fhir:Organization, fhir:Organization ;
-  fhir:id [ fhir:v "hcen-organizacion-asse"], [ fhir:v "hcen-organizacion-asse"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization>
-     ] )
+  fhir:Resource.id [ fhir:value "hcen-organizacion-asse"], [ fhir:value "hcen-organizacion-asse"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization>
+     ]
   ], [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"], [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"^^rdf:XMLLiteral ]
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-organization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"], [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"
   ], [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Organization_hcen-organizacion-asse\"> </a><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "XX" ] ;
-         fhir:display [ fhir:v "Organization identifier" ]
-       ] )
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><a name=\"Organization_hcen-organizacion-asse\"> </a><p><b>Administración de los Servicios de Salud del Estado (ASSE)</b></p><p>Identificador de la institución: urn:oid:2.16.858.0.0.2.1.</p><p>Tipo: prestador de servicios de salud.</p><p>Dirección: Av. Luis Alberto de Herrera 3326, MONTEVIDEO, Montevideo, URY.</p><p>Teléfono: +598 2486 5008.</p></div>"
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "XX" ] ;
+         fhir:Coding.display [ fhir:value "Organization identifier" ]
+       ]
      ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.0.0.2.1" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "XX" ] ;
+         fhir:Coding.display [ fhir:value "Organization identifier" ]
+       ]
      ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.0.0.2.1" ]
-  ] [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:type [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
-         ] ;
-         fhir:code [ fhir:v "XX" ] ;
-         fhir:display [ fhir:v "Organization identifier" ]
-       ] )
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.858.0.0.2.1" ]
+  ] ;
+  fhir:Organization.active [ fhir:value "true"^^xsd:boolean], [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Organization.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/organization-type" ] ;
+       fhir:Coding.code [ fhir:value "prov" ] ;
+       fhir:Coding.display [ fhir:value "Healthcare Provider" ]
+     ]
+  ], [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/organization-type" ] ;
+       fhir:Coding.code [ fhir:value "prov" ] ;
+       fhir:Coding.display [ fhir:value "Healthcare Provider" ]
+     ]
+  ] ;
+  fhir:Organization.name [ fhir:value "Administración de los Servicios de Salud del Estado"], [ fhir:value "Administración de los Servicios de Salud del Estado"] ;
+  fhir:Organization.alias [
+     fhir:value "ASSE" ;
+     fhir:index 0
+  ], [
+     fhir:value "ASSE" ;
+     fhir:index 0
+  ] ;
+  fhir:Organization.telecom [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 2486 5008" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ], [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "phone" ] ;
+     fhir:ContactPoint.value [ fhir:value "+598 2486 5008" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ] ;
+  fhir:Organization.address [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "work" ] ;
+     fhir:Address.type [ fhir:value "both" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Luis Alberto de Herrera 3326" ;
+       fhir:index 0
      ] ;
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.country [ fhir:value "URY" ]
+  ], [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "work" ] ;
+     fhir:Address.type [ fhir:value "both" ] ;
+     fhir:Address.line [
+       fhir:value "Av. Luis Alberto de Herrera 3326" ;
+       fhir:index 0
      ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.858.0.0.2.1" ]
-  ] ) ; # 
-  fhir:active [ fhir:v true], [ fhir:v true] ; # 
-  fhir:type ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/organization-type"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/organization-type>
-       ] ;
-       fhir:code [ fhir:v "prov" ] ;
-       fhir:display [ fhir:v "Healthcare Provider" ]
-     ] )
-  ] [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/organization-type"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/organization-type>
-       ] ;
-       fhir:code [ fhir:v "prov" ] ;
-       fhir:display [ fhir:v "Healthcare Provider" ]
-     ] )
-  ] ) ; # 
-  fhir:name [ fhir:v "Administración de los Servicios de Salud del Estado"], [ fhir:v "Administración de los Servicios de Salud del Estado"] ; # 
-  fhir:alias ( [ fhir:v "ASSE"] [ fhir:v "ASSE"] ) ; # 
-  fhir:telecom ( [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 2486 5008" ] ;
-     fhir:use [ fhir:v "work" ]
-  ] [
-     fhir:system [ fhir:v "phone" ] ;
-     fhir:value [ fhir:v "+598 2486 5008" ] ;
-     fhir:use [ fhir:v "work" ]
-  ] ) ; # 
-  fhir:address ( [
-     fhir:use [ fhir:v "work" ] ;
-     fhir:type [ fhir:v "both" ] ;
-     fhir:line ( [ fhir:v "Av. Luis Alberto de Herrera 3326" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:country [ fhir:v "URY" ]
-  ] [
-     fhir:use [ fhir:v "work" ] ;
-     fhir:type [ fhir:v "both" ] ;
-     fhir:line ( [ fhir:v "Av. Luis Alberto de Herrera 3326" ] ) ;
-     fhir:city [ fhir:v "MONTEVIDEO" ] ;
-     fhir:state [ fhir:v "Montevideo" ] ;
-     fhir:country [ fhir:v "URY" ]
-  ] ) . # 
+     fhir:Address.city [ fhir:value "MONTEVIDEO" ] ;
+     fhir:Address.state [ fhir:value "Montevideo" ] ;
+     fhir:Address.country [ fhir:value "URY" ]
+  ] .
 
 <urn:uuid:d32d3745-8992-5610-84e2-93a3f8c3bf0f> a fhir:Condition ;
-  fhir:id [ fhir:v "hcen-cnu-motivo-consulta"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Motivo de consulta: palpitaciones.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:category ( [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-motivo-consulta"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-motivo-consulta>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Motivo de consulta: palpitaciones.</p></div>"
+  ] ;
+  fhir:Condition.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:7611000179107 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "7611000179107" ] ;
-       fhir:display [ fhir:v "motivo de consulta" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "7611000179107" ] ;
+       fhir:Coding.display [ fhir:value "Descripción del motivo de consulta (entidad observable)" ]
+     ]
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:80313002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "80313002" ] ;
-       fhir:display [ fhir:v "palpitaciones (hallazgo)" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "80313002" ] ;
+       fhir:Coding.display [ fhir:value "Palpitaciones" ]
+     ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] .
 
 <urn:uuid:e01dd019-2ad3-5940-8510-736ee69241ae> a fhir:Condition ;
-  fhir:id [ fhir:v "hcen-cnu-diagnostico"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:clinicalStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/condition-clinical"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/condition-clinical>
-       ] ;
-       fhir:code [ fhir:v "active" ] ;
-       fhir:display [ fhir:v "Active" ]
-     ] )
-  ] ; # 
-  fhir:verificationStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/condition-ver-status"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/condition-ver-status>
-       ] ;
-       fhir:code [ fhir:v "confirmed" ] ;
-       fhir:display [ fhir:v "Confirmed" ]
-     ] )
-  ] ; # 
-  fhir:category ( [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-diagnostico"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-diagnostico>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Hipertensión arterial. Estado: activo. Certeza: confirmado.</p></div>"
+  ] ;
+  fhir:Condition.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ] ;
+       fhir:Coding.display [ fhir:value "Active" ]
+     ]
+  ] ;
+  fhir:Condition.verificationStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-ver-status" ] ;
+       fhir:Coding.code [ fhir:value "confirmed" ] ;
+       fhir:Coding.display [ fhir:value "Confirmed" ]
+     ]
+  ] ;
+  fhir:Condition.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:439401001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "439401001" ] ;
-       fhir:display [ fhir:v "Diagnostico" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "439401001" ] ;
+       fhir:Coding.display [ fhir:value "Diagnóstico" ]
+     ]
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:38341003 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "38341003" ] ;
-       fhir:display [ fhir:v "hipertensión arterial (trastorno)" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "38341003" ] ;
+       fhir:Coding.display [ fhir:value "Hipertensión arterial" ]
+     ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] .
 
 <urn:uuid:1f6e2271-6967-56d1-8f40-92c75263b052> a fhir:Procedure ;
-  fhir:id [ fhir:v "hcen-cnu-procedimiento-ecg"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "completed"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-procedimiento-ecg"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Electrocardiograma: resultado normal.</p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:29303009 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "29303009" ] ;
-       fhir:display [ fhir:v "procedimiento electrocardiográfico (procedimiento)" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:outcome [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "29303009" ] ;
+       fhir:Coding.display [ fhir:value "Procedimiento electrocardiográfico" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:Procedure.outcome [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:280413001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "280413001" ] ;
-       fhir:display [ fhir:v "resultado normal" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "280413001" ] ;
+       fhir:Coding.display [ fhir:value "Resultado normal" ]
+     ]
+  ] .
 
 <urn:uuid:3a63c17a-f6c8-5192-b4e8-d90dd6c8ae0a> a fhir:Procedure ;
-  fhir:id [ fhir:v "hcen-cnu-procedimiento-presion-arterial"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "completed"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-procedimiento-presion-arterial"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-procedimiento>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Medición de presión arterial: 158/96 mmHg, resultado anormal.</p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:46973005 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "46973005" ] ;
-       fhir:display [ fhir:v "medir la presión arterial (procedimiento)" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:outcome [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "46973005" ] ;
+       fhir:Coding.display [ fhir:value "Medir la presión arterial" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:Procedure.outcome [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:280415008 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "280415008" ] ;
-       fhir:display [ fhir:v "resultado anormal" ]
-     ] )
-  ] ; # 
-  fhir:note ( [
-     fhir:text [ fhir:v "PA 158/96 mmHg en brazo izquierdo, en reposo." ]
-  ] ) . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "280415008" ] ;
+       fhir:Coding.display [ fhir:value "Resultado anormal" ]
+     ]
+  ] ;
+  fhir:Procedure.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "PA 158/96 mmHg en brazo izquierdo, en reposo." ]
+  ] .
 
 <urn:uuid:17a272a7-ab8b-5131-a4de-725ec45d9f93> a fhir:ServiceRequest ;
-  fhir:id [ fhir:v "hcen-cnu-indicacion-dieta"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Indicación: dieta hiposódica.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:intent [ fhir:v "plan"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-indicacion-dieta"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Indicación: dieta hiposódica.</p></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "active"] ;
+  fhir:ServiceRequest.intent [ fhir:value "plan"] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:386619000 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "386619000" ] ;
-       fhir:display [ fhir:v "Low sodium diet" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:patientInstruction [ fhir:v "Reducir el consumo de sal y evitar alimentos procesados"] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "386619000" ] ;
+       fhir:Coding.display [ fhir:value "Dieta hiposódica" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:ServiceRequest.patientInstruction [ fhir:value "Reducir el consumo de sal y evitar alimentos procesados"] .
 
 <urn:uuid:4510b9b1-c659-5994-a515-f31d10b24eac> a fhir:MedicationRequest ;
-  fhir:id [ fhir:v "hcen-cnu-prescripcion-enalapril"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:intent [ fhir:v "order"] ; # 
-  fhir:medication [
-     a fhir:CodeableConcept ;
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "hcen-cnu-prescripcion-enalapril"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-medication-request>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Enalapril maleato 10 mg comprimido: 1 comprimido vía oral cada 12 horas durante 30 días.</p></div>"
+  ] ;
+  fhir:MedicationRequest.status [ fhir:value "active"] ;
+  fhir:MedicationRequest.intent [ fhir:value "order"] ;
+  fhir:MedicationRequest.medicationCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:318853004 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:code [ fhir:v "318853004" ] ;
-       fhir:display [ fhir:v "Enalapril maleate 10 mg oral tablet" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:authoredOn [ fhir:v "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ; # 
-  fhir:requester [
-     fhir:l <urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f> ;
-     fhir:reference [ fhir:v "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
-  ] ; # 
-  fhir:dosageInstruction ( [
-     fhir:text [ fhir:v "1 comprimido vía oral cada 12 horas durante 30 días" ] ;
-     fhir:timing [
-       fhir:repeat [
-         fhir:bounds [
-           a fhir:Duration ;
-           fhir:value [ fhir:v "30"^^xsd:decimal ] ;
-           fhir:unit [ fhir:v "días" ] ;
-           fhir:system [
-             fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-             fhir:l <http://unitsofmeasure.org>
-           ] ;
-           fhir:code [ fhir:v "d" ]
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "318853004" ] ;
+       fhir:Coding.display [ fhir:value "Maleato de enalapril 10 mg comprimido oral" ]
+     ]
+  ] ;
+  fhir:MedicationRequest.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:MedicationRequest.authoredOn [ fhir:value "2026-10-07T10:31:12-03:00"^^xsd:dateTime] ;
+  fhir:MedicationRequest.requester [
+     fhir:Reference.reference [ fhir:value "urn:uuid:f1a2d39f-9f67-5dbd-8679-ba35101f920f" ]
+  ] ;
+  fhir:MedicationRequest.dosageInstruction [
+     fhir:index 0 ;
+     fhir:Dosage.text [ fhir:value "1 comprimido vía oral cada 12 horas durante 30 días" ] ;
+     fhir:Dosage.timing [
+       fhir:Timing.repeat [
+         fhir:Timing.repeat.boundsDuration [
+           fhir:Quantity.value [ fhir:value "30"^^xsd:decimal ] ;
+           fhir:Quantity.unit [ fhir:value "días" ] ;
+           fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+           fhir:Quantity.code [ fhir:value "d" ]
          ] ;
-         fhir:frequency [ fhir:v "1"^^xsd:positiveInteger ] ;
-         fhir:period [ fhir:v "12"^^xsd:decimal ] ;
-         fhir:periodUnit [ fhir:v "h" ]
+         fhir:Timing.repeat.frequency [ fhir:value "1"^^xsd:positiveInteger ] ;
+         fhir:Timing.repeat.period [ fhir:value "12"^^xsd:decimal ] ;
+         fhir:Timing.repeat.periodUnit [ fhir:value "h" ]
        ]
      ] ;
-     fhir:route [
-       fhir:coding ( [
-         fhir:system [
-           fhir:v "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration"^^xsd:anyURI ;
-           fhir:l <http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration>
-         ] ;
-         fhir:code [ fhir:v "PO" ] ;
-         fhir:display [ fhir:v "Swallow, oral" ]
-       ] )
-     ] ;
-     fhir:doseAndRate ( [
-       fhir:dose [
-         a fhir:Quantity ;
-         fhir:value [ fhir:v "1"^^xsd:decimal ] ;
-         fhir:unit [ fhir:v "comprimido" ]
+     fhir:Dosage.route [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" ] ;
+         fhir:Coding.code [ fhir:value "PO" ] ;
+         fhir:Coding.display [ fhir:value "Swallow, oral" ]
        ]
-     ] )
-  ] ) . # 
+     ] ;
+     fhir:Dosage.doseAndRate [
+       fhir:index 0 ;
+       fhir:Dosage.doseAndRate.doseQuantity [
+         fhir:Quantity.value [ fhir:value "1"^^xsd:decimal ] ;
+         fhir:Quantity.unit [ fhir:value "comprimido" ]
+       ]
+     ]
+  ] .
 
 <urn:uuid:79e57a47-caf1-554e-8243-07111da97309> a fhir:ServiceRequest ;
-  fhir:id [ fhir:v "hcen-cnu-seguimiento"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request"^^xsd:anyURI ;
-       fhir:l <http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request>
-     ] )
-  ] ; # 
-  fhir:language [ fhir:v "es-UY"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:intent [ fhir:v "plan"] ; # 
-  fhir:subject [
-     fhir:l <urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df> ;
-     fhir:reference [ fhir:v "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
-  ] ; # 
-  fhir:occurrence [
-     a fhir:DateTime ;
-     fhir:v "2026-11-06"^^xsd:date
-  ] ; # 
-  fhir:patientInstruction [ fhir:v "Concurrir a control el 06/11/2026 con el registro domiciliario de presión arterial"] . # 
+  fhir:Resource.id [ fhir:value "hcen-cnu-seguimiento"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.hcen.gub.uy/StructureDefinition/hcen-service-request>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "es-UY"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Control en policlínica de medicina general el 06/11/2026 con registro domiciliario de presión arterial.</p></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "active"] ;
+  fhir:ServiceRequest.intent [ fhir:value "plan"] ;
+  fhir:ServiceRequest.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:62e9ddfe-dc50-538b-8767-93f14cfef7df" ]
+  ] ;
+  fhir:ServiceRequest.occurrenceDateTime [ fhir:value "2026-11-06"^^xsd:date] ;
+  fhir:ServiceRequest.patientInstruction [ fhir:value "Concurrir a control el 06/11/2026 con el registro domiciliario de presión arterial"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.hcen.gub.uy/Bundle/hcen-provide-document-bundle-cnu-asse.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

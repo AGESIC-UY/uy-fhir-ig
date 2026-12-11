@@ -7,7 +7,7 @@
   </meta>
   <language value="es"/>
   <text>
-    <status value="generated"/>
+    <status value="generated"/><div xml:lang="es-UY" xmlns="http://www.w3.org/1999/xhtml" lang="es-UY"><p>Vendaje de extremidad superior. Resultado: normal. Paciente sedado durante el procedimiento.</p></div>
   </text>
   <status value="completed"/>
   <code>
@@ -24,7 +24,7 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="280413001"/>
-      <display value="resultado normal"/>
+      <display value="Resultado normal"/>
     </coding>
   </outcome>
   <note>

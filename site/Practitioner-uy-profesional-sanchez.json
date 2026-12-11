@@ -7,7 +7,7 @@
   "language" : "es-UY",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p><b>Dr. Juan Pedro Sánchez Martínez</b></p><p>Identificador nacional único: 38700001 (dominio urn:oid:2.16.858.1.858.68909).</p><p>Correo electrónico: juan.sanchez@example.org</p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p><b>Dr. Juan Pedro Sánchez Martínez</b></p><p>Identificador nacional único: 38700001 (dominio urn:oid:2.16.858.1.858.68909).</p><p>Correo electrónico: juan.sanchez@example.org</p></div>"
   },
   "identifier" : [{
     "type" : {

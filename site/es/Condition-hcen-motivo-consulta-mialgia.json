@@ -6,13 +6,14 @@
   },
   "language" : "es",
   "text" : {
-    "status" : "generated"
+    "status" : "generated",
+    "div" : "<div xml:lang=\"es-UY\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\"><p>Motivo de consulta: mialgia.</p></div>"
   },
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "7611000179107",
-      "display" : "motivo de consulta"
+      "display" : "Descripción del motivo de consulta (entidad observable)"
     }]
   }],
   "code" : {
