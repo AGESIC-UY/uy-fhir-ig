@@ -23,7 +23,7 @@ module UYProfileLocalization
   }.freeze
 
   # En la vista de elementos clave el Publisher añade, tachado, el texto del perfil base.
-  STRUCK = /<(?:span|div) style="[^"]*line-through[^"]*">/.freeze
+  STRUCK = /<(?:span|div)\b[^>]*(?:line-through|class=["'][^"']*\bremovedStyle\b)[^>]*>/.freeze
 
   @applied = 0
   @pages = 0

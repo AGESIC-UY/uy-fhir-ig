@@ -9,7 +9,7 @@ Context: Patient
 * extension[value].value[x] from VSSexoBiologico (extensible)
 
 * extension[type] 1..1
-* extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex assigned at birth"
+* extension[type].valueCodeableConcept = http://loinc.org#76689-9
 
 * . ^short = "Sexo al nacer del paciente"
 * . ^definition = "Sexo asignado al nacer del paciente, según lo informado por el paciente o su representante legal, independientemente de su identidad de género actual."

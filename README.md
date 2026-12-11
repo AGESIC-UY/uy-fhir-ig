@@ -1,32 +1,18 @@
 # Guía de Implementación FHIR de Uruguay
 
-Guía FHIR R4 (4.0.1) que reúne la base nacional **Core Uruguay** y las especificaciones de interoperabilidad con la **Historia Clínica Electrónica Nacional (HCEN)** en una única publicación.
+Repositorio de la **Guía de Implementación FHIR de Uruguay**, basada en **FHIR R4 (4.0.1)**. Reúne **Core Uruguay** (definiciones nacionales reutilizables) y las especificaciones de interoperabilidad con la **Historia Clínica Electrónica Nacional (HCEN)** en una sola guía.
 
-El proyecto está en **borrador de desarrollo**.
+**Estado:** borrador de desarrollo (`draft`). Los artefactos y las transacciones descritos no implican por sí mismos un servicio operativo ni una acreditación.
 
-Las fuentes incluyen una primera versión HCEN con recursos y páginas para pacientes, publicación, consulta y recuperación documental. Las [decisiones de incorporación HCEN](docs/hcen-primera-version.md) registran diferencias con el ODS y contratos pendientes.
+Este README está dirigido a **personas que desarrollan y mantienen la guía**. Las instrucciones para agentes y las decisiones de diseño están en [`docs/AGENTS.md`](docs/AGENTS.md).
 
-## Releases
+## Preparar el entorno
 
-Actualmente la Guía se encuentra en la versión **borrador 0.2.0**. En la sección de releases se pueden encontrar y descargar los siguientes insumos:
-- `full-ig.zip`: Archivo comprimido que contiene la Guía en su totalidad (incluyendo el sitio html)
-- `package.tgz`: Archivo con las definciones de la Guía. Es el paquete que se le pasa al Validador FHIR para que valide contra esta Guía.
+Se requieren Git, Java, Node.js, [SUSHI](https://fshschool.org/docs/sushi/), Ruby, Jekyll y **HL7 IG Publisher**. Deben estar disponibles en el `PATH`, salvo el archivo `publisher.jar`, que puede resolverse desde `input-cache/`, el directorio padre o `FHIR_PUBLISHER_HOME`.
 
-## Requisitos
+Como referencia se han usado **Java 21, Node.js 24 y SUSHI 3.21.1**; no son versiones mínimas garantizadas ni todas las herramientas tienen una versión fijada en el repositorio.
 
-Las herramientas deben estar disponibles en el `PATH`:
-
-| Herramienta | Uso |
-| --- | --- |
-| Git | Control de versiones |
-| Java | Ejecución de HL7 IG Publisher |
-| Node.js y SUSHI | Compilación de FHIR Shorthand (FSH) |
-| Ruby y Jekyll | Generación del sitio HTML |
-| HL7 IG Publisher | Generación de recursos, validación y publicación local |
-
-Como referencia del entorno de desarrollo se han utilizado Java 21, Node.js 24 y SUSHI 3.20.0. No constituyen una declaración de versiones mínimas compatibles. El repositorio no fija todas las versiones de las herramientas.
-
-Comprobar la instalación desde PowerShell:
+En PowerShell, comprobar:
 
 ```powershell
 java -version
@@ -36,7 +22,11 @@ ruby --version
 jekyll --version
 ```
 
-El script de compilación busca `publisher.jar` en `input-cache/` o en la raíz del repositorio. Se necesita acceso a Internet para descargar el Publisher, las dependencias y la plantilla, y para consultar el servidor terminológico.
+La descarga del Publisher, la plantilla y las dependencias, así como la validación terminológica remota, requieren conectividad. En entornos institucionales, **CrowdStrike** puede bloquear descargas y provocar fallos del build.
+
+El repositorio conserva Publisher **3.0.11**. Los modos de build usan `https://tx.fhir.org` por defecto; `notx` debe seleccionarse expresamente para omitir la terminología remota.
+
+Después de compilar, los scripts aplican las traducciones de presentación con Jekyll y actualizan `full-ig.zip`. Si Publisher se ejecuta directamente con Java, completar esa etapa con `.\_build.bat jekyll` o `bash ./_build.sh jekyll`. No cambia los recursos FHIR ni los paquetes `.tgz`; véase [Traducciones](docs/textos-en-espanol.md).
 
 ## Inicio rápido
 
@@ -72,27 +62,44 @@ Revisar el resultado en `output/es/index.html` y el reporte en `output/qa.html`.
 
 En shell, los modos se pasan a `bash ./_build.sh`, por ejemplo `bash ./_build.sh notx`. Incluso `notx` puede necesitar Internet para otros componentes.
 
-## Estructura del repositorio
+## Dónde hacer cada cambio
 
-```text
-.
-├── README.md
-├── sushi-config.yaml      # Identidad, dependencias, idioma, menú y páginas
-├── ig.ini                 # Configuración de entrada y plantilla del Publisher
-├── _build.bat / _build.sh # Herramientas de compilación
-├── input/
-│   ├── fsh/core-uy/       # Perfiles, tipos de datos, extensiones, terminología y ejemplos
-│   ├── fsh/hcen/          # Recursos de intercambio, ejemplos y capacidades HCEN
-│   ├── pagecontent/       # Páginas editoriales en Markdown
-│   ├── intro-notes/       # Fragmentos opcionales para artefactos
-│   ├── images/            # Imágenes y banners SVG
-│   └── includes/          # Fragmentos de plantilla y estilos propios
-├── custom-template/       # Extensión local de la plantilla FHIR y sus recursos web
-├── scripts/               # Herramientas auxiliares de compilación
-# Generados:
-├── fsh-generated/         # Generado por SUSHI
-├── input-cache/           # Publisher y cachés de compilación
-├── temp/                  # Archivos intermedios
-├── template/              # Plantilla descargada
-└── output/                # Sitio, paquete y reportes generados
-```
+| Qué se modifica | Fuente |
+| --- | --- |
+| Identidad, dependencias, idioma, navegación y páginas | `sushi-config.yaml` |
+| Entrada y plantilla del Publisher | `ig.ini` |
+| Perfiles, extensiones, terminología y ejemplos Core | `input/fsh/core-uy/` |
+| Artefactos HCEN | `input/fsh/hcen/` |
+| Páginas editoriales | `input/pagecontent/` |
+| Textos complementarios de artefactos | `input/intro-notes/` |
+| Estilos, cabecera e imágenes | `input/includes/` e `input/images/` |
+| Traducciones y componentes de publicación | `custom-template/` |
+| Scripts y validaciones auxiliares | `scripts/` y `dev/tools/validation/` |
+
+**No editar como fuente:** `fsh-generated/`, `temp/`, `template/`, `output/` ni los índices generados del buscador. Las exclusiones y excepciones de archivos se controlan en `.gitignore`.
+
+Los ejemplos están en `input/fsh/core-uy/examples/` y `input/fsh/hcen/examples/`. `aux-packages/` contiene paquetes para validadores externos, **no** sustituye las dependencias de `sushi-config.yaml` (ver [`aux-packages/README.md`](aux-packages/README.md)). Las pruebas opcionales se describen en [`dev/tools/validation/README.md`](dev/tools/validation/README.md).
+
+## Verificar antes de un merge request
+
+1. Ejecutar SUSHI si cambian FSH o la configuración y resolver los errores introducidos.
+2. Compilar y revisar las páginas afectadas si cambian contenido, navegación o presentación.
+3. Comprobar `output/qa.html`, incluidos enlaces, errores y advertencias; distinguir problemas preexistentes de los nuevos.
+4. Ejecutar Publisher **con servidor terminológico** cuando cambien perfiles, ejemplos o terminología. Si no se puede, dejar constancia de la limitación; `notx` no acredita conformidad.
+5. Revisar el diff para excluir salidas generadas y ejecutar `git diff --check`.
+
+Trabajar en una rama creada desde `dev` y proponer un **merge request**, documentando alcance (Core/HCEN) y verificaciones realizadas. `main` está protegida y recibe cambios por merge request solamente para cambios de versión **mayor o menor**, según la política documentada.
+
+## Documentación de mantenimiento
+
+| Documento | Contenido |
+| --- | --- |
+| [`docs/AGENTS.md`](docs/AGENTS.md) | Reglas operativas y prioridad de las fuentes para agentes. |
+| [`docs/mantenimiento.md`](docs/mantenimiento.md) | Convenciones del repositorio, edición, generación y comprobaciones específicas. |
+| [`docs/hcen-especificacion.md`](docs/hcen-especificacion.md) | Decisiones HCEN de la primera etapa y contratos pendientes. |
+| [`docs/textos-en-espanol.md`](docs/textos-en-espanol.md) | Origen y proceso de traducción de textos. |
+| [`docs/estilo-visual.md`](docs/estilo-visual.md) | Implementación del diseño visual aprobado. |
+| [`docs/historial/`](docs/historial/) | Registros fechados de cambios y revisiones; no sustituyen las reglas actuales. |
+| [`docs/referencias/`](docs/referencias/) | Documentación de origen, incluida la planilla de recursos HCEN. |
+
+Los procedimientos detallados se mantienen en los documentos enlazados, para evitar duplicar instrucciones en este README.

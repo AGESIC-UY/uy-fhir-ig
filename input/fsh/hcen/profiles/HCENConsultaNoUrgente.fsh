@@ -205,7 +205,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[motivosConsulta].title MS
 * section[motivosConsulta].title ^short = "Título que identifica la sección Motivo de consulta"
 * section[motivosConsulta].title ^definition = "Título que identifica la sección Motivo de consulta."
-* section[motivosConsulta].code = $LOINC#10154-3 "Motivo de consulta" (exactly)
+* section[motivosConsulta].code = $LOINC#10154-3
+* section[motivosConsulta].code.coding 1..1
 * section[motivosConsulta].code ^short = "Código que identifica la sección Motivo de consulta"
 * section[motivosConsulta].code ^definition = "Código que identifica la sección Motivo de consulta."
 * section[motivosConsulta] ^short = "Sección Motivo de consulta"
@@ -223,7 +224,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[diagnosticos].title MS
 * section[diagnosticos].title ^short = "Título que identifica la sección Diagnóstico"
 * section[diagnosticos].title ^definition = "Título que identifica la sección Diagnóstico."
-* section[diagnosticos].code = $LOINC#11450-4 "Diagnostico" (exactly)
+* section[diagnosticos].code = $LOINC#11450-4
+* section[diagnosticos].code.coding 1..1
 * section[diagnosticos].code ^short = "Código que identifica la sección Diagnóstico"
 * section[diagnosticos].code ^definition = "Código que identifica la sección Diagnóstico."
 * section[diagnosticos] ^short = "Sección Diagnóstico"
@@ -241,7 +243,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[procedimientos].title MS
 * section[procedimientos].title ^short = "Título que identifica la sección Procedimientos relevantes realizados"
 * section[procedimientos].title ^definition = "Título que identifica la sección Procedimientos relevantes realizados."
-* section[procedimientos].code = $LOINC#47519-4 "Procedimientos relevantes realizados" (exactly)
+* section[procedimientos].code = $LOINC#47519-4
+* section[procedimientos].code.coding 1..1
 * section[procedimientos].code ^short = "Código que identifica la sección Procedimientos relevantes realizados"
 * section[procedimientos].code ^definition = "Código que identifica la sección Procedimientos relevantes realizados."
 * section[procedimientos] ^short = "Sección Procedimientos relevantes realizados"
@@ -259,7 +262,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[tratamientoNoFarmacologicoRealizado].title MS
 * section[tratamientoNoFarmacologicoRealizado].title ^short = "Título que identifica la sección Tratamiento no farmacológico realizado durante la asistencia"
 * section[tratamientoNoFarmacologicoRealizado].title ^definition = "Título que identifica la sección Tratamiento no farmacológico realizado durante la asistencia."
-* section[tratamientoNoFarmacologicoRealizado].code = $SCT#258071000179109 "Tratamiento no farmacológico realizado durante la asistencia" (exactly)
+* section[tratamientoNoFarmacologicoRealizado].code = $SCT#258071000179109
+* section[tratamientoNoFarmacologicoRealizado].code.coding 1..1
 * section[tratamientoNoFarmacologicoRealizado].code ^short = "Código que identifica la sección Tratamiento no farmacológico realizado durante la asistencia"
 * section[tratamientoNoFarmacologicoRealizado].code ^definition = "Código que identifica la sección Tratamiento no farmacológico realizado durante la asistencia."
 * section[tratamientoNoFarmacologicoRealizado] ^short = "Sección Tratamiento no farmacológico realizado durante la asistencia"
@@ -277,7 +281,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[tratamientoFarmacologicoRealizado].title MS
 * section[tratamientoFarmacologicoRealizado].title ^short = "Título que identifica la sección Tratamiento farmacológico realizado durante la asistencia"
 * section[tratamientoFarmacologicoRealizado].title ^definition = "Título que identifica la sección Tratamiento farmacológico realizado durante la asistencia."
-* section[tratamientoFarmacologicoRealizado].code = $LOINC#19011-6 "Tratamiento farmacológico realizado durante la asistencia" (exactly)
+* section[tratamientoFarmacologicoRealizado].code = $LOINC#19011-6
+* section[tratamientoFarmacologicoRealizado].code.coding 1..1
 * section[tratamientoFarmacologicoRealizado].code ^short = "Código que identifica la sección Tratamiento farmacológico realizado durante la asistencia"
 * section[tratamientoFarmacologicoRealizado].code ^definition = "Código que identifica la sección Tratamiento farmacológico realizado durante la asistencia."
 * section[tratamientoFarmacologicoRealizado] ^short = "Sección Tratamiento farmacológico realizado durante la asistencia"
@@ -295,7 +300,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[tratamientoNoFarmacologicoFinal].title MS
 * section[tratamientoNoFarmacologicoFinal].title ^short = "Título que identifica la sección Tratamiento no farmacológico indicado al final de la asistencia"
 * section[tratamientoNoFarmacologicoFinal].title ^definition = "Título que identifica la sección Tratamiento no farmacológico indicado al final de la asistencia."
-* section[tratamientoNoFarmacologicoFinal].code = $SCT#258081000179106 "Tratamiento no farmacológico indicado al final de la asistencia" (exactly)
+* section[tratamientoNoFarmacologicoFinal].code = $SCT#258081000179106
+* section[tratamientoNoFarmacologicoFinal].code.coding 1..1
 * section[tratamientoNoFarmacologicoFinal].code ^short = "Código que identifica la sección Tratamiento no farmacológico indicado al final de la asistencia"
 * section[tratamientoNoFarmacologicoFinal].code ^definition = "Código que identifica la sección Tratamiento no farmacológico indicado al final de la asistencia."
 * section[tratamientoNoFarmacologicoFinal] ^short = "Sección Tratamiento no farmacológico indicado al final de la asistencia"
@@ -313,7 +319,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[tratamientoFarmacologicoFinal].title MS
 * section[tratamientoFarmacologicoFinal].title ^short = "Título que identifica la sección Tratamiento farmacológico indicado al final de la asistencia"
 * section[tratamientoFarmacologicoFinal].title ^definition = "Título que identifica la sección Tratamiento farmacológico indicado al final de la asistencia."
-* section[tratamientoFarmacologicoFinal].code = $LOINC#29305-0 "Tratamiento farmacológico indicado al final de la asistencia" (exactly)
+* section[tratamientoFarmacologicoFinal].code = $LOINC#29305-0
+* section[tratamientoFarmacologicoFinal].code.coding 1..1
 * section[tratamientoFarmacologicoFinal].code ^short = "Código que identifica la sección Tratamiento farmacológico indicado al final de la asistencia"
 * section[tratamientoFarmacologicoFinal].code ^definition = "Código que identifica la sección Tratamiento farmacológico indicado al final de la asistencia."
 * section[tratamientoFarmacologicoFinal] ^short = "Sección Tratamiento farmacológico indicado al final de la asistencia"
@@ -331,7 +338,8 @@ Description: "Hoja de Consulta No Urgente (CNU) - Documento clínico que represe
 * section[instruccionesSeguimiento].title MS
 * section[instruccionesSeguimiento].title ^short = "Título que identifica la sección Instrucciones de seguimiento"
 * section[instruccionesSeguimiento].title ^definition = "Título que identifica la sección Instrucciones de seguimiento."
-* section[instruccionesSeguimiento].code = $LOINC#18776-5 "Instrucciones de seguimiento" (exactly)
+* section[instruccionesSeguimiento].code = $LOINC#18776-5
+* section[instruccionesSeguimiento].code.coding 1..1
 * section[instruccionesSeguimiento].code ^short = "Código que identifica la sección Instrucciones de seguimiento"
 * section[instruccionesSeguimiento].code ^definition = "Código que identifica la sección Instrucciones de seguimiento."
 * section[instruccionesSeguimiento] ^short = "Sección Instrucciones de seguimiento"

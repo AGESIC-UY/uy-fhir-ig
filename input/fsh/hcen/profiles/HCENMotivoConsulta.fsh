@@ -63,7 +63,8 @@ Description: "Motivo de consulta registrado en la Hoja de Consulta No Urgente (C
 
 * category 1..1
 * category from VSConditionCategoryCNU (extensible)
-* category = $SCT#7611000179107 "motivo de consulta" (exactly)
+* category = $SCT#7611000179107
+* category.coding 1..1
 * category ^short = "Identifica este Condition como un motivo de consulta"
 * category ^definition = "Identifica este Condition como un motivo de consulta"
 
@@ -117,8 +118,8 @@ Description: "Mapeo a HL7 CDA R2, según la columna \"Mapeo CDA\" de la hoja HCE
 * category.coding.code -> "section/entry/observation/code/@code"
 // category.coding.display no se mapea desde @displayName: ese atributo CDA es
 // de uso libre y no normativo (el Diccionario de plantillas solo sugiere un
-// valor por defecto), mientras que category.coding.display está fijado por
-// este perfil. @code/@codeSystem sí identifican la entrada CDA equivalente.
+// valor por defecto). El perfil fija sistema y código. El display puede
+// usar una designación válida. @code/@codeSystem identifican la entrada CDA.
 * code.coding[snomed] -> "section/entry/observation[code/@code='7611000179107']/value"
 * code.coding[snomed].system -> "section/entry/observation/value/@codeSystem"
 * code.coding[snomed].code -> "section/entry/observation/value/@code"

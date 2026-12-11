@@ -97,6 +97,8 @@ for (const definition of definitions) {
   const entries = [];
   const prohibited = (definition.snapshot?.element ?? []).filter((element) => element.max === "0").map((element) => `${element.id}.`);
   for (const element of definition.snapshot?.element ?? []) {
+    // Publisher omite las slices de tipo implícitas en las definiciones publicadas.
+    if (element.extension?.some((ext) => ext.url === "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice" && ext.valueBoolean === true)) continue;
     // El Publisher no muestra los descendientes de un elemento prohibido.
     if (prohibited.some((prefix) => element.id.startsWith(prefix))) continue;
     for (const field of fields) {

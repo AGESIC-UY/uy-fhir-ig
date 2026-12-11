@@ -8,7 +8,7 @@ Usage: #example
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-UY\" xml:lang=\"es-UY\"><p>Fármaco: 1 comprimido de paracetamol 650 mg. Vía de administración: vía oral. Cantidad: 1 comprimido. Frecuencia: cada 8 horas. Tomar con alimentos. Duración: 5 días. Observaciones: suspender en caso de alguna reacción adversa.</p></div>"
 * medicationCodeableConcept.coding[0].system = "http://snomed.info/sct"
 * medicationCodeableConcept.coding[0].code = #"20921000179102"
-* medicationCodeableConcept.coding[0].display = "Paracetamol 650 mg comprimido"
+* medicationCodeableConcept.coding[0].display = "Paracetamol 650 mg comprimido (producto)"
 * subject.reference = "Patient/hcen-paciente-gonzalez"
 * requester.reference = "PractitionerRole/hcen-rol-traumatologia-sousa"
 * note[0].text = "Suspender en caso de alguna reacción adversa"

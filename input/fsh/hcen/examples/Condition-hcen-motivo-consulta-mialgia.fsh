@@ -12,4 +12,4 @@ Usage: #example
 * code.coding[0].display = "Mialgia"
 * category[0].coding[0].code = #"7611000179107"
 * category[0].coding[0].system = "http://snomed.info/sct"
-* category[0].coding[0].display = "motivo de consulta"
+* category[0].coding[0].display = "Descripción del motivo de consulta (entidad observable)"

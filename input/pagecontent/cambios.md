@@ -1,3 +1,21 @@
+## 0.2.1 - 11/12/2026
+
+Esta versión agrega códigos para los Value Sets de Consulta No Urgente y corrige problemas que hacían fallar la validación de algunos recursos y ejemplos.
+
+### Nuevos códigos
+
+- Se agregan 14 códigos a [Motivos de consulta](ValueSet-vs-motivos-consulta.html), 14 a [Diagnósticos](ValueSet-vs-diagnostico-consulta.html), 10 a [Procedimientos](ValueSet-vs-procedimientos.html), 13 a [Medicamentos](ValueSet-vs-medicamentos.html) y 3 a [Vías de administración](ValueSet-vs-via-administracion.html), sin retirar códigos anteriores.
+- Los listados muestran la descripción de cada código sin necesidad de consultar un servidor externo. Las vías de administración también incluyen descripciones en español.
+- Se explica cómo realizar la [validación externa](hcen-terminologia.html#validación-terminológica-externa) con `tx.fhir.org` usando la edición uruguaya de SNOMED CT del 15 de junio de 2026 (`20260615`).
+
+### Correcciones para validar los recursos
+
+- En la [Hoja de Consulta No Urgente](StructureDefinition-uy-consulta-no-urgente.html) y en las categorías de [diagnóstico](StructureDefinition-hcen-diagnostico.html) y [motivo de consulta](StructureDefinition-hcen-motivo-consulta.html), ya no se exige una etiqueta exacta en el `display`. Se sigue exigiendo un único `coding` con el sistema y el código definidos en el perfil.
+- La extensión de [sexo al nacer](StructureDefinition-ext-sexo-al-nacer.html) mantiene el código LOINC `76689-9`, pero deja de exigir una descripción en inglés. Los ejemplos utilizan una descripción en español aceptada por el servidor.
+- Se corrigen las descripciones de algunos códigos en los ejemplos, incluida la de `Composition.type` del ejemplo de traumatología, y se unifica el uso de inicial mayúscula. Los códigos permanecen iguales.
+
+También se mejoran las traducciones de la guía y se actualizan las explicaciones sobre medicamentos y vías de administración.
+
 ## 0.2.0 - 28/10/2026
 
 Esta versión actualiza la identificación de personas y organizaciones, los datos del paciente y la publicación de documentos. Se mantiene FHIR R4 (`4.0.1`), el paquete `fhir.uy`, la base canónica y el estado de borrador.

@@ -13,7 +13,7 @@ Usage: #example
 * onsetPeriod.start = "2016-08-22"
 * category[0].coding[0].code = #"439401001"
 * category[0].coding[0].system = "http://snomed.info/sct"
-* category[0].coding[0].display = "Diagnostico"
+* category[0].coding[0].display = "Diagnóstico"
 * clinicalStatus.coding[0].code = #"active"
 * clinicalStatus.coding[0].system = "http://terminology.hl7.org/CodeSystem/condition-clinical"
 * clinicalStatus.coding[0].display = "Active"

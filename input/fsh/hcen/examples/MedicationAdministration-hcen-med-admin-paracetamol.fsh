@@ -9,7 +9,7 @@ Usage: #example
 * subject.reference = "Patient/hcen-paciente-gonzalez"
 * medicationCodeableConcept.coding[0].system = "http://snomed.info/sct"
 * medicationCodeableConcept.coding[0].code = #"20921000179102"
-* medicationCodeableConcept.coding[0].display = "Paracetamol 650 mg comprimido"
+* medicationCodeableConcept.coding[0].display = "Paracetamol 650 mg comprimido (producto)"
 * performer[0].function.coding[0].system = "http://terminology.hl7.org/CodeSystem/med-admin-perform-function"
 * performer[0].function.coding[0].code = #"performer"
 * performer[0].function.coding[0].display = "Performer"

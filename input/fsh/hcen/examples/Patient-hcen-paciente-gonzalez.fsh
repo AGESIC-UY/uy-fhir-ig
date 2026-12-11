@@ -14,7 +14,7 @@ Usage: #example
 * extension[0].extension[1].url = "type"
 * extension[0].extension[1].valueCodeableConcept.coding[0].system = "http://loinc.org"
 * extension[0].extension[1].valueCodeableConcept.coding[0].code = #"76689-9"
-* extension[0].extension[1].valueCodeableConcept.coding[0].display = "Sex assigned at birth"
+* extension[0].extension[1].valueCodeableConcept.coding[0].display = "Sexo asignado : Paciente:Punto temporal:Tipo:Nominal:"
 * identifier[0].use = #"usual"
 * identifier[0].type.coding[0].system = "http://terminology.hl7.org/CodeSystem/v2-0203"
 * identifier[0].type.coding[0].code = #"MR"

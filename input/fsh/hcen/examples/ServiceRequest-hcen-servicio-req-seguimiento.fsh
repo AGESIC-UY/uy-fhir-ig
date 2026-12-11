@@ -13,4 +13,4 @@ Usage: #example
 * patientInstruction = "Revisión a los 10 días. Referencia al alta: consulta de atención primaria."
 * code.coding[0].system = "http://snomed.info/sct"
 * code.coding[0].code = #"390906007"
-* code.coding[0].display = "Follow-up encounter"
+* code.coding[0].display = "Encuentro para seguimiento"

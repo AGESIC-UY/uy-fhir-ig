@@ -32,14 +32,24 @@ La Hoja de Consulta No Urgente utiliza los siguientes conjuntos específicos:
 | [Tipos de procedimiento](ValueSet-vs-tipo-procedimiento.html) | `HCENProcedimiento.category` | Provisional; contiene un código de ejemplo. |
 | [Procedimientos](ValueSet-vs-procedimientos.html) | `HCENProcedimiento.code` | Listado de códigos de prueba. |
 | [Resultados de procedimiento](ValueSet-vs-resultado-procedimiento.html) | `HCENProcedimiento.outcome` | Lista inicial de resultados SNOMED CT. |
-| [Medicamentos](ValueSet-vs-medicamentos.html) | Medicación solicitada o administrada | Provisional; contiene un código de ejemplo. |
+| [Medicamentos](ValueSet-vs-medicamentos.html) | Medicación solicitada o administrada | Provisional; 13 códigos de prueba y el concepto general de producto medicinal. |
 | [Sitios de administración](ValueSet-vs-sitio-administracion.html) | Sitio anatómico de la dosis | Provisional; contiene un código de ejemplo. |
-| [Vías de administración](ValueSet-vs-via-administracion.html) | Vía de la dosis | Provisional; contiene un código de ejemplo. |
+| [Vías de administración](ValueSet-vs-via-administracion.html) | Vía de la dosis | Provisional; oral, tópica, oftálmica y ótica, con designaciones en español. |
 | [Solicitudes de procedimiento](ValueSet-vs-solicitud-procedimiento.html) | `HCENServiceRequest.code` | Provisional; contiene un código de ejemplo. |
 | [Estados de CNU](ValueSet-vs-composition-status-cnu.html) | `Composition.status` | Subconjunto definido para CNU. |
 | [Confidencialidad de CNU](ValueSet-vs-confidentiality-cnu.html) | `Composition.confidentiality` | Subconjunto definido para CNU. |
 
 `HCENConsultaNoUrgente.type` está fijado a LOINC `34108-1`; no se selecciona mediante VSclassCode.
+
+### Validación terminológica externa
+
+Para validar con Validator CLI 7.0.5, cargar el paquete de la guía y seleccionar la edición uruguaya de SNOMED CT `20260615`:
+
+```sh
+java -jar validator_cli-7.0.5.jar ejemplo.json -version 4.0.1 -ig package.tgz -tx https://tx.fhir.org -sct 5631000179106/version/20260615 -locale es-UY -allow-example-urls
+```
+
+`-allow-example-urls` habilita las URLs ficticias de los ejemplos. La validación requiere conectividad.
 
 ### Tesauro clínico
 

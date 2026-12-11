@@ -4,7 +4,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const outputDir = path.join(projectDir, "output", "es");
+const args = process.argv.slice(2);
+const siteArg = args.indexOf("--site");
+if (siteArg >= 0 && (!args[siteArg + 1] || args[siteArg + 1].startsWith("--"))) throw new Error("--site requiere una carpeta");
+const siteDir = siteArg >= 0 ? path.resolve(args[siteArg + 1]) : path.join(projectDir, "output");
+const outputDir = path.join(siteDir, "es");
 const destination = path.join(outputDir, "assets", "js", "uy-search-index.js");
 const excludedPage = /(^buscar|\.ai|\.definitions|\.mappings|\.profile|\.snapshot|\.examples|\.json|\.xml|\.ttl)\.html$/i;
 

@@ -103,7 +103,7 @@ module UYPresentationLocalization
           tag = token[/\A<([\w:-]+)/, 1]&.downcase
           next token unless tag
           inherited = stack.last && stack.last[:protected]
-          protected = inherited || PROTECTED.include?(tag) || token.match?(/line-through|font-family:\s*monospace|class=["'][^"']*language-/i)
+          protected = inherited || PROTECTED.include?(tag) || token.match?(/line-through|class=["'][^"']*\bremovedStyle\b|font-family:\s*monospace|class=["'][^"']*language-/i)
           result = token
           unless protected
             result = token.gsub(/(\s(?:title|alt|aria-label|placeholder)=)(["'])(.*?)\2/m) do
@@ -129,12 +129,12 @@ module UYPresentationLocalization
       return if page.url.match?(/\A\/qa(?:[.-]|\.html)/)
       return if page.url.end_with?(".ai.html")
       before = @changes
-      page.output = translate(page.output, dictionary(page.site))
-      page.output = binding_headers(page.output)
       notice = page.site.data.dig("local_build_notice", "html")
       if notice
         page.output = page.output.gsub(/(<p\b[^>]*\bid=["']publish-box["'][^>]*>)Publish Box goes here(<\/p>)/) { "#{Regexp.last_match(1)}#{notice}#{Regexp.last_match(2)}" }
       end
+      page.output = translate(page.output, dictionary(page.site))
+      page.output = binding_headers(page.output)
       @pages += 1 if @changes > before
     end
 

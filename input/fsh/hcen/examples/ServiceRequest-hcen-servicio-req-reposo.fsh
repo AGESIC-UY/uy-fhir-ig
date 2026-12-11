@@ -9,7 +9,7 @@ Usage: #example
 * subject.reference = "Patient/hcen-paciente-gonzalez"
 * code.coding[0].system = "http://snomed.info/sct"
 * code.coding[0].code = #"258061000179103"
-* code.coding[0].display = "Indicación/recomendación"
+* code.coding[0].display = "Indicación no farmacológica (entidad observable)"
 * status = #"active"
 * intent = #"plan"
 * patientInstruction = "Hacer reposo durante las próximas 2 semanas"

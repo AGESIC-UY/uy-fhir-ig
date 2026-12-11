@@ -36,6 +36,8 @@ for (const name of await readdir(path.join(root, "output"))) {
   if (/^qa.*\.html$/.test(name)) await cp(path.join(root, "output", name), path.join(reports, name));
   // Jekyll elimina archivos que no están en su fuente; una revisión de texto no
   // debe borrar los paquetes y descargas generados previamente por el Publisher.
-  if (/\.(tgz|zip)$/.test(name)) await cp(path.join(root, "output", name), path.join(pages, name));
+  if (/\.(tgz|zip)$|^expansions\.(json|xml)$|\.manifest\.json$|^sub-package-list\.json$/.test(name)) {
+    await cp(path.join(root, "output", name), path.join(pages, name));
+  }
 }
 console.log("Fuentes de localización sincronizadas para Jekyll.");

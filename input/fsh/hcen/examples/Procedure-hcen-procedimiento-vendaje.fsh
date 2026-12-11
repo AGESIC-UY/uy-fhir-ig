@@ -12,6 +12,6 @@ Usage: #example
 * code.coding[0].display = "Vendaje de extremidad superior"
 * outcome.coding[0].system = "http://snomed.info/sct"
 * outcome.coding[0].code = #"280413001"
-* outcome.coding[0].display = "resultado normal"
+* outcome.coding[0].display = "Resultado normal"
 * note[0].text = "Paciente sedado durante el procedimiento"
 * status = #"completed"

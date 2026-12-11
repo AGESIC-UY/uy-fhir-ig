@@ -6,7 +6,7 @@ El [paquete FHIR de esta compilación](../package.tgz) contiene los recursos de 
 | Identificador | `uy-fhir-ig` |
 | Paquete | `fhir.uy` (identificador de trabajo pendiente de confirmación institucional) |
 | URL canónica base | `http://fhir.hcen.gub.uy` |
-| Versión | `0.2.0` |
+| Versión | `0.2.1` |
 | FHIR | R4 (`4.0.1`) |
 | Estado | Borrador en desarrollo |
 

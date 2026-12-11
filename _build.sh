@@ -108,48 +108,48 @@ function update_scripts_prompt() {
 
 function run_publisher() {
   local extra_flags=("$@")
+  local tx_args=(-tx https://tx.fhir.org) flag
+  for flag in "${extra_flags[@]}"; do
+    if [ "$flag" = "-tx" ]; then tx_args=(); break; fi
+  done
   if [ "$jar_location" != "not_found" ]; then
     echo "jar_location is: $jar_location"
     if [[ "$JAVA_TOOL_OPTIONS" != *"-Dfile.encoding=UTF-8"* ]]; then
       export JAVA_TOOL_OPTIONS+=" -Dfile.encoding=UTF-8"
     fi
-    java $JAVA_OPTS -jar "$jar_location" -ig . "${extra_flags[@]}"
+    java $JAVA_OPTS -jar "$jar_location" -ig . -trust-template custom-template "${tx_args[@]}" "${extra_flags[@]}"
   else
     echo "IG Publisher NOT FOUND in input-cache, parent folder, or FHIR publisher home. Please run update. Aborting..."
   fi
 }
 
 function build_ig() {
-  local args=()
   local publisher_status
-  if [ "$online" = "false" ]; then
-    args+=("-tx" "n/a")
-  fi
-  if run_publisher "${args[@]}" "$@"; then publisher_status=0; else publisher_status=$?; fi
-  generate_search_index
+  if run_publisher "$@"; then publisher_status=0; else publisher_status=$?; fi
+  if [ "$publisher_status" -eq 0 ]; then localize_after_publish "$@" || return $?; fi
   return "$publisher_status"
 }
 
 function build_nosushi() {
   local publisher_status
   if run_publisher -no-sushi "$@"; then publisher_status=0; else publisher_status=$?; fi
-  generate_search_index
+  if [ "$publisher_status" -eq 0 ]; then localize_after_publish "$@" || return $?; fi
   return "$publisher_status"
 }
 
 function build_notx() {
   local publisher_status
   if run_publisher -tx n/a "$@"; then publisher_status=0; else publisher_status=$?; fi
-  generate_search_index
+  if [ "$publisher_status" -eq 0 ]; then localize_after_publish "$@" || return $?; fi
   return "$publisher_status"
 }
 
-function generate_search_index() {
-  if command -v node > /dev/null 2>&1; then
-    node scripts/generate-search-index.mjs
-  else
-    echo "WARNING: Node.js is unavailable; the search index was not generated."
-  fi
+function localize_after_publish() {
+  local flag
+  for flag in "$@"; do
+    case "$flag" in -generation-off|-watch|-v|-help) return 0 ;; esac
+  done
+  jekyll_build
 }
 
 function build_continuous() {
@@ -157,10 +157,12 @@ function build_continuous() {
 }
 
 function jekyll_build() {
-  echo "Running Jekyll build..."
-  node scripts/prepare-presentation-localization.mjs || return 1
-  jekyll build -s temp/pages -d output
-  generate_search_index
+  echo "Localizing site..."
+  node scripts/build-profile-translations.mjs || return $?
+  node scripts/prepare-presentation-localization.mjs || return $?
+  jekyll build -s temp/pages -d output || return $?
+  node scripts/generate-search-index.mjs || return $?
+  java scripts/ArchiveSite.java
 }
 
 function cleanup() {
@@ -183,17 +185,17 @@ extraArgs=()
 if [ $# -gt 0 ]; then
   case "$1" in
     update)  shift; extraArgs=("$@"); update_publisher; exit 0 ;;
-    build)   shift; extraArgs=("$@"); check_internet_connection; build_ig "${extraArgs[@]}"; exit 0 ;;
-    nosushi) shift; extraArgs=("$@"); check_internet_connection; build_nosushi "${extraArgs[@]}"; exit 0 ;;
-    notx)    shift; extraArgs=("$@"); build_notx "${extraArgs[@]}"; exit 0 ;;
-    jekyll)  jekyll_build; exit 0 ;;
+    build)   shift; extraArgs=("$@"); check_internet_connection; build_ig "${extraArgs[@]}"; exit $? ;;
+    nosushi) shift; extraArgs=("$@"); check_internet_connection; build_nosushi "${extraArgs[@]}"; exit $? ;;
+    notx)    shift; extraArgs=("$@"); build_notx "${extraArgs[@]}"; exit $? ;;
+    jekyll)  jekyll_build; exit $? ;;
     clean)   cleanup; exit 0 ;;
     exit)    exit 0 ;;
     *)
       # Unknown first arg - default to build, pass all args through
       extraArgs=("$@")
-      run_publisher "${extraArgs[@]}"
-      exit 0
+      build_ig "${extraArgs[@]}"
+      exit $?
       ;;
   esac
 fi

@@ -10,6 +10,9 @@ IF DEFINED FHIR_PUBLISHER_HOME (
     SET "publisher_home=%USERPROFILE%\.fhir\tools\publisher"
 )
 SET "skipPrompts=false"
+SET "build_status=0"
+SET "localize=true"
+SET "txoption=-tx https://tx.fhir.org"
 SET "upper_path=..\"
 SET "scriptdlroot=https://raw.githubusercontent.com/HL7/ig-publisher-scripts/main"
 SET "build_bat_url=%scriptdlroot%/_build.bat"
@@ -46,13 +49,13 @@ IF EXIST "%input_cache_path%%publisher_jar%" (
 :: Known first arguments select a menu option; anything else is passed through to the publisher
 SET "extraArgs="
 IF "%~1"=="" GOTO showMenu
-IF /I "%~1"=="update" SET "userChoice=1" & GOTO parseExtra
-IF /I "%~1"=="build" SET "userChoice=2" & GOTO parseExtra
-IF /I "%~1"=="nosushi" SET "userChoice=3" & GOTO parseExtra
-IF /I "%~1"=="notx" SET "userChoice=4" & GOTO parseExtra
-IF /I "%~1"=="jekyll" SET "userChoice=5" & GOTO parseExtra
-IF /I "%~1"=="clean" SET "userChoice=6" & GOTO parseExtra
-IF /I "%~1"=="exit" SET "userChoice=0" & GOTO parseExtra
+IF /I "%~1"=="update" (SET "userChoice=1" & GOTO parseExtra)
+IF /I "%~1"=="build" (SET "userChoice=2" & GOTO parseExtra)
+IF /I "%~1"=="nosushi" (SET "userChoice=3" & GOTO parseExtra)
+IF /I "%~1"=="notx" (SET "userChoice=4" & GOTO parseExtra)
+IF /I "%~1"=="jekyll" (SET "userChoice=5" & GOTO parseExtra)
+IF /I "%~1"=="clean" (SET "userChoice=6" & GOTO parseExtra)
+IF /I "%~1"=="exit" (SET "userChoice=0" & GOTO parseExtra)
 :: Unknown first arg - default to build, pass all args through
 SET "userChoice=2"
 GOTO collectArgs
@@ -60,6 +63,8 @@ GOTO collectArgs
 SHIFT
 :collectArgs
 IF "%~1"=="" GOTO executeChoice
+FOR %%f IN (-generation-off -watch -v -help) DO IF /I "%~1"=="%%f" SET "localize=false"
+IF /I "%~1"=="-tx" SET "txoption="
 SET "extraArgs=!extraArgs! %1"
 SHIFT
 GOTO collectArgs
@@ -81,7 +86,6 @@ IF "%online_status%"=="true" (
     ECHO *** WARNING: Working offline - this is not the normal mode.
     ECHO     Some features including terminology rendering will not work.
     ECHO.
-    SET "txoption=-tx n/a"
     SET "latest_version=unknown"
     SET "default_choice=4"
     SET "default_reason=working offline"
@@ -145,11 +149,8 @@ IF "%userChoice%"=="0" EXIT /B
 GOTO endscript
 
 :debugjekyll
-    echo Running Jekyll build...
-    node scripts\prepare-presentation-localization.mjs
-    IF ERRORLEVEL 1 GOTO endscript
-    jekyll build -s temp/pages -d output
-    CALL :generate_search_index
+CALL :localize_site
+SET "build_status=%ERRORLEVEL%"
 GOTO endscript
 
 
@@ -332,8 +333,12 @@ SET JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
 ECHO jar_location is: %jar_location%
 IF NOT "%jar_location%"=="not_found" (
 	ECHO IG Publisher FOUND, Publishing...
-	java %JAVA_OPTS% -jar "%jar_location%" -ig . %txoption% %extraArgs%
-	CALL :generate_search_index
+	java %JAVA_OPTS% -jar "%jar_location%" -ig . -trust-template custom-template %txoption% %extraArgs%
+	SET "build_status=!ERRORLEVEL!"
+	IF "!build_status!"=="0" (
+		CALL :localize_site
+		SET "build_status=!ERRORLEVEL!"
+	)
 ) ELSE (
 	ECHO IG Publisher NOT FOUND in input-cache, parent folder, or FHIR publisher home.  Please run the script and update the publisher.  Aborting...
 )
@@ -349,8 +354,12 @@ SET JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
 :: Debugging statements before running publisher
 ECHO jar_location is: %jar_location%
 IF NOT "%jar_location%"=="not_found" (
-	java %JAVA_OPTS% -jar "%jar_location%" -ig . %txoption% -no-sushi %extraArgs%
-	CALL :generate_search_index
+	java %JAVA_OPTS% -jar "%jar_location%" -ig . -trust-template custom-template %txoption% -no-sushi %extraArgs%
+	SET "build_status=!ERRORLEVEL!"
+	IF "!build_status!"=="0" (
+		CALL :localize_site
+		SET "build_status=!ERRORLEVEL!"
+	)
 ) ELSE (
 	ECHO IG Publisher NOT FOUND in input-cache, parent folder, or FHIR publisher home. Please run the script and update the publisher.  Aborting...
 )
@@ -366,8 +375,12 @@ SET JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
 :: Debugging statements before running publisher
 ECHO jar_location is: %jar_location%
 IF NOT "%jar_location%"=="not_found" (
-	java %JAVA_OPTS% -jar "%jar_location%" -ig . %txoption% %extraArgs%
-	CALL :generate_search_index
+	java %JAVA_OPTS% -jar "%jar_location%" -ig . -trust-template custom-template %txoption% %extraArgs%
+	SET "build_status=!ERRORLEVEL!"
+	IF "!build_status!"=="0" (
+		CALL :localize_site
+		SET "build_status=!ERRORLEVEL!"
+	)
 ) ELSE (
 	ECHO IG Publisher NOT FOUND in input-cache, parent folder, or FHIR publisher home.  Please run the script and update the publisher.  Aborting...
 )
@@ -381,7 +394,7 @@ SET JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
 
 ECHO jar_location is: %jar_location%
 IF NOT "%jar_location%"=="not_found" (
-	java %JAVA_OPTS% -jar "%jar_location%" -ig . %txoption% -watch %extraArgs%
+	java %JAVA_OPTS% -jar "%jar_location%" -ig . -trust-template custom-template %txoption% -watch %extraArgs%
 ) ELSE (
 	ECHO IG Publisher NOT FOUND in input-cache, parent folder, or FHIR publisher home.  Please run the script and update the publisher.  Aborting...
 )
@@ -389,13 +402,17 @@ IF NOT "%jar_location%"=="not_found" (
 GOTO endscript
 
 
-:generate_search_index
-where node >nul 2>&1
-IF ERRORLEVEL 1 (
-    ECHO WARNING: Node.js is unavailable; the search index was not generated.
-    EXIT /B 0
-)
+:localize_site
+IF "%localize%"=="false" EXIT /B 0
+node scripts\build-profile-translations.mjs
+IF ERRORLEVEL 1 EXIT /B %ERRORLEVEL%
+node scripts\prepare-presentation-localization.mjs
+IF ERRORLEVEL 1 EXIT /B %ERRORLEVEL%
+CALL jekyll build -s temp/pages -d output
+IF ERRORLEVEL 1 EXIT /B %ERRORLEVEL%
 node scripts\generate-search-index.mjs
+IF ERRORLEVEL 1 EXIT /B %ERRORLEVEL%
+java scripts\ArchiveSite.java
 EXIT /B %ERRORLEVEL%
 
 
@@ -405,3 +422,4 @@ EXIT /B %ERRORLEVEL%
 IF NOT "%skipPrompts%"=="true" (
   PAUSE
 )
+EXIT /B %build_status%

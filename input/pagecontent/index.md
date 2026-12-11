@@ -40,6 +40,6 @@ El bloque **Guía HCEN** parte de esas definiciones y se concentra en un caso de
 
 ### Estado de la guía
 
-La versión **0.2.0** es un **borrador de desarrollo**. Incluye un Core inicial y una primera versión HCEN con las cuatro transacciones principales documentadas. Algunos contratos operativos de HCEN siguen pendientes de definición.
+La versión **0.2.1** es un **borrador de desarrollo**. Incluye un Core inicial y una primera versión HCEN con las cuatro transacciones principales documentadas. Algunos contratos operativos de HCEN siguen pendientes de definición.
 
 También están disponibles las [descargas](descargas.html) y el [historial de cambios](cambios.html).
